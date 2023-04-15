@@ -2,7 +2,7 @@
 {
     internal class Program
     {
-        static void Main(string[] args)
+        static void Main()
         {
             //https://en.wikipedia.org/wiki/List_of_Unicode_characters
 

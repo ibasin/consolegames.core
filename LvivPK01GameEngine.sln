@@ -11,23 +11,25 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Games", "Games", "{FD86B364
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bomber", "Games\Bomber\Bomber.csproj", "{782DCF1A-DF42-4165-9BD5-CA43AF79DDA8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Breakout", "Games\Breakout\Breakout.csproj", "{4AC44C69-AB09-419B-95B4-1DC14A47D85A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Breakout", "Games\Breakout\Breakout.csproj", "{4AC44C69-AB09-419B-95B4-1DC14A47D85A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PingPong", "Games\PingPong\PingPong.csproj", "{F2BDDF97-7134-4360-A089-CD3BC07B4D10}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PingPong", "Games\PingPong\PingPong.csproj", "{F2BDDF97-7134-4360-A089-CD3BC07B4D10}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Snake", "Games\Snake\Snake.csproj", "{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Snake", "Games\Snake\Snake.csproj", "{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SpaceInvaders", "Games\SpaceInvaders\SpaceInvaders.csproj", "{FEB63BAB-6DBC-4C8E-A761-AEF4D96182AE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tanks", "Games\Tanks\Tanks.csproj", "{4F0F5F86-CC9F-43E2-B638-800D4EF23D63}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tanks", "Games\Tanks\Tanks.csproj", "{4F0F5F86-CC9F-43E2-B638-800D4EF23D63}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tetris", "Games\Tetris\Tetris.csproj", "{1DF932C7-D32E-4129-A7D7-97CE6F3F3721}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tetris", "Games\Tetris\Tetris.csproj", "{1DF932C7-D32E-4129-A7D7-97CE6F3F3721}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsteroidDodge", "Games\AsteroidDodge\AsteroidDodge.csproj", "{78266914-12C0-4D4A-9835-0E87F38721D5}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AsteroidDodge", "Games\AsteroidDodge\AsteroidDodge.csproj", "{78266914-12C0-4D4A-9835-0E87F38721D5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Minesweeper", "Games\Minesweeper\Minesweeper.csproj", "{79DF7AF3-1DC8-4EBF-8228-73B02EEA7B7F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Minesweeper", "Games\Minesweeper\Minesweeper.csproj", "{79DF7AF3-1DC8-4EBF-8228-73B02EEA7B7F}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Warfare", "Games\Warfare\Warfare.csproj", "{20FAE250-BD96-454D-A8CB-29D412B3D200}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CentipedeTimmy", "Games\CentipedeTimmy\CentipedeTimmy.csproj", "{5B4BA057-A5B7-4C48-B512-018AD0037DDC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -79,6 +81,10 @@ Global
 		{20FAE250-BD96-454D-A8CB-29D412B3D200}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{20FAE250-BD96-454D-A8CB-29D412B3D200}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{20FAE250-BD96-454D-A8CB-29D412B3D200}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B4BA057-A5B7-4C48-B512-018AD0037DDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B4BA057-A5B7-4C48-B512-018AD0037DDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B4BA057-A5B7-4C48-B512-018AD0037DDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B4BA057-A5B7-4C48-B512-018AD0037DDC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -95,6 +101,7 @@ Global
 		{78266914-12C0-4D4A-9835-0E87F38721D5} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
 		{79DF7AF3-1DC8-4EBF-8228-73B02EEA7B7F} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
 		{20FAE250-BD96-454D-A8CB-29D412B3D200} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
+		{5B4BA057-A5B7-4C48-B512-018AD0037DDC} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {964312FF-86DB-465D-ADD3-2A16B0DA2C99}

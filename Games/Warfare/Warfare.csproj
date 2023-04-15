@@ -7,4 +7,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\Frameworks\LvivPK01GameEngine\LvivPK01GameEngine.csproj" />
+  </ItemGroup>
+
 </Project>

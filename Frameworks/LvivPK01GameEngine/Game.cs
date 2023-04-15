@@ -67,7 +67,7 @@
         #endregion
 
         #region Properties
-        public static Random Rnd { get; set; } = new(Guid.NewGuid().GetHashCode());
+        public static Random Rnd { get; set; } = new();
         public static KeyboardManager KeyboardManager { get; } = new();
 
         public List<GameObject> GameObjects { get; set; } = new();
