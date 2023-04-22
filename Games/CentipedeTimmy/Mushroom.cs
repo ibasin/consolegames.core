@@ -16,26 +16,37 @@ namespace CentipedeTimmy
             Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', ConsoleColor.Black, ConsoleColor.Gray));
             Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', ConsoleColor.Black, ConsoleColor.Gray));
         }
+        public static Mushroom CreateRandom()
+        {
+            var location = new Point(Game.Rnd.Next(Console.WindowWidth - 2 - 3) + 1, Game.Rnd.Next(Console.WindowHeight - 2 - 3 - 3) + 1);
+            return new Mushroom(location);
+        }
         #endregion
 
         #region Overrides
         public override void Update()
         {
-            Location = Location.Move(DirectionEnum.Right, 1);
+            //Location = Location.Move(DirectionEnum.Right);
         }
         public override void Draw()
         {
-            Body.Draw(Location);
+            if (!HasBeenDrawn)
+            {
+                Body.Draw(Location);
+                HasBeenDrawn = true;
+            }
         }
         public override void Erase()
         {
-            Body.Erase(Location, ConsoleColor.Black);
+            if (ToDelete) Body.Erase(Location, ConsoleColor.Black);
         }
         #endregion
 
         #region Properties
-        protected Point Location { get; set; }
-        protected Sprite Body { get; }
+        public Point Location { get; set; }
+        public Sprite Body { get; }
+
+        protected bool HasBeenDrawn { get; set; }
         #endregion
     }
 }
