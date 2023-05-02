@@ -12,11 +12,28 @@ namespace CentipedeTimmy
         }
         #endregion
 
-        #region Properties
+        #region Methods
         public override void Update()
         {
+            if (ToDelete) return;
+
+            var head = Body.Last().Move(CentipedeDirection);
+            
+            //if we hit edge of the screen or a mushroom
+            if (head.Violations.IsInViolation || DoesHitMushroom(head))
+            {
+                head = Body.Last().Move(DirectionEnum.Down);
+                if (CentipedeDirection == DirectionEnum.Left) CentipedeDirection = DirectionEnum.Right;
+                else if (CentipedeDirection == DirectionEnum.Right) CentipedeDirection = DirectionEnum.Left;
+                else throw new Exception("This should never happen");
+            }
+
+            //see if we hit the player
+            var player = CentipedeGame.Current!.Player;
+            if (player.Body.IsCollidingAtLocation(player.Location, head)) throw new GameOverException("Centipede ate you. You lost!");
+
             Body.RemoveAt(0);
-            Body.Add(Body.Last().Move(CentipedeDirection));
+            Body.Add(head);
         }
 
         public override void Draw()
@@ -38,12 +55,25 @@ namespace CentipedeTimmy
                 Console.Write(' ');
             }
         }
+
+        protected bool DoesHitMushroom(Point head)
+        {
+            foreach (var gameObject in CentipedeGame.Current!.GameObjects)
+            {
+                if (gameObject is Mushroom && !gameObject.ToDelete)
+                {
+                    var mushroom = (Mushroom)gameObject;
+                    if (mushroom.Body.IsCollidingAtLocation(mushroom.Location, head)) return true;
+                }
+            }
+            return false;
+        }
         #endregion
 
         #region Properties
         public List<Point> Body { get; }
         
-        protected DirectionEnum CentipedeDirection { get; set; }
+        public DirectionEnum CentipedeDirection { get; set; }
         #endregion
     }
 }

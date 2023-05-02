@@ -21,6 +21,10 @@ namespace CentipedeTimmy
             var location = new Point(Game.Rnd.Next(Console.WindowWidth - 2 - 3) + 1, Game.Rnd.Next(Console.WindowHeight - 2 - 3 - 3) + 1);
             return new Mushroom(location);
         }
+        public static Mushroom GrowFromLocation(Point location)
+        {
+            return new Mushroom(location.Move(DirectionEnum.Left).Move(DirectionEnum.Up, 2));
+        }
         #endregion
 
         #region Overrides

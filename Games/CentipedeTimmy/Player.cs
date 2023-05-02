@@ -15,7 +15,6 @@ namespace CentipedeTimmy
             Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', ConsoleColor.Black, ConsoleColor.Green));
             Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', ConsoleColor.Black, ConsoleColor.Green));
             Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', ConsoleColor.Black, ConsoleColor.Green));
-
         }
         #endregion
 
@@ -45,7 +44,7 @@ namespace CentipedeTimmy
 
                 if (key.Value.Key == ConsoleKey.Spacebar && Cooldown == 0)
                 {
-                    Cooldown = 10;
+                    Cooldown = 4;
 
                     var bullet = new Bullet(Location.Move(DirectionEnum.Right).Move(DirectionEnum.Up));
                     CentipedeGame.Current!.GameObjects.Add(bullet);

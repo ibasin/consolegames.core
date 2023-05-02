@@ -8,6 +8,8 @@ namespace CentipedeTimmy
         public CentipedeGame()
         {
             Current = this;
+
+            IterationSleep = 25;
             
             Console.BackgroundColor = ConsoleColor.Black;
             Console.Clear();
@@ -15,8 +17,8 @@ namespace CentipedeTimmy
             //set up player
             var x = Console.WindowWidth / 2 - 1;
             var y = Console.WindowHeight - 2;
-            var player = new Player(new Point(x, y));
-            GameObjects.Add(player);
+            Player = new Player(new Point(x, y));
+            GameObjects.Add(Player);
 
             //set up mushrooms
             for (var i = 0; i < 15; i++)
@@ -64,6 +66,7 @@ namespace CentipedeTimmy
             centipedeBody.Add(new Point(Console.WindowWidth - 29, 0));
             centipedeBody.Add(new Point(Console.WindowWidth - 30, 0));
             var centipede = new Centipede(centipedeBody, DirectionEnum.Left);
+            CentipedeCount = 1;
             GameObjects.Add(centipede);
         }
         #endregion
@@ -85,6 +88,8 @@ namespace CentipedeTimmy
 
         #region Properties
         public static CentipedeGame? Current { get; private set; }
+        public Player Player { get; private set; }
+        public int CentipedeCount { get; set; }
 
         public override string Name => "Centipede Timmy";
         #endregion

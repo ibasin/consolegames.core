@@ -20,13 +20,53 @@ namespace CentipedeTimmy
 
             foreach (var gameObject in CentipedeGame.Current!.GameObjects)
             {
-                if (gameObject is Mushroom)
+                if (gameObject is Mushroom && !gameObject.ToDelete)
                 {
                     var mushroom = (Mushroom)gameObject;
                     if (mushroom.Body.IsCollidingAtLocation(mushroom.Location, Location))
                     {
-                        ToDelete = true;
                         mushroom.ToDelete = true;
+
+                        ToDelete = true;
+                        return;
+                    }
+                }
+
+                if (gameObject is Centipede && !gameObject.ToDelete)
+                {
+                    var centipede = (Centipede)gameObject;
+
+                    for(var i = 0; i < centipede.Body.Count; i++)
+                    {
+                        var centipedeBodyPoint = centipede.Body[i];
+                        
+                        //if centipede is hit with the bullet
+                        if (centipedeBodyPoint == Location)
+                        {
+                            //grow a mushroom at the location
+                            var mushroom = Mushroom.GrowFromLocation(Location);
+                            CentipedeGame.Current.GameObjects.Add(mushroom);
+
+                            //create a new centipede for the tail
+                            var newCentipede = new Centipede(centipede.Body.GetRange(0, i), centipede.CentipedeDirection);
+                            if (newCentipede.Body.Count > 0)
+                            {
+                                CentipedeGame.Current.GameObjects.Add(newCentipede);
+                                CentipedeGame.Current.CentipedeCount++;
+                            }
+
+                            //cut the tail off our centipede
+                            for (var j = 0; j < i + 1; j++) centipede.Body.RemoveAt(0);
+                            if (centipede.Body.Count <= 0)
+                            {
+                                centipede.ToDelete = true;
+                                CentipedeGame.Current.CentipedeCount--;
+                                if (CentipedeGame.Current.CentipedeCount <= 0) throw new GameOverException("You won!");
+                            }
+
+                            ToDelete = true;
+                            return;
+                        }
                     }
                 }
             }
