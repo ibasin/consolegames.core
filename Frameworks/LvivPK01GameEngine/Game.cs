@@ -27,13 +27,18 @@
                 {
                     //Run keyboard manager
                     KeyboardManager.Update();
-                    
+
                     //Round robin pre-update all game objects
-                    foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
+                    for (var i = 0; i < GameObjects.Count; i++)
+                    {
+                        var gameObject = GameObjects[i];
+                        gameObject.PreUpdate();
+                    }
 
                     //Round robin update all game objects
-                    foreach (var gameObject in GameObjects.ToArray())
+                    for (var i = 0; i < GameObjects.Count; i++)
                     {
+                        var gameObject = GameObjects[i];
                         var tangibleGameObject = gameObject as TangibleGameObject;
 
                         tangibleGameObject?.Erase();
@@ -42,7 +47,11 @@
                     }
 
                     //Round robin post-update all game objects
-                    foreach (var gameObject in GameObjects.ToArray()) gameObject.PostUpdate();
+                    for (var i = 0; i < GameObjects.Count; i++)
+                    {
+                        var gameObject = GameObjects[i];
+                        gameObject.PostUpdate();
+                    }
 
                     //Delete kills
                     foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
