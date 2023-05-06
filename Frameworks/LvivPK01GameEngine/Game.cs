@@ -2,6 +2,7 @@
 {
     public abstract class Game
     {
+        
         #region Methods
         public virtual void Run()
         {
