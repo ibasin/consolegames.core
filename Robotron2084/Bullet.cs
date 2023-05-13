@@ -21,6 +21,29 @@ namespace Robotron2084
 
             if (!location.Violations.IsInViolation) Location = location;
             else ToDelete = true;
+
+            var levelDone = false;
+            foreach (var gameObject in RobotronGame.Current!.GameObjects)
+            {
+                if (gameObject is Grunt)
+                {
+                    var grunt = (Grunt)gameObject;
+                    if (grunt.Body.IsCollidingAtLocation(grunt.Location, Location))
+                    {
+                        RobotronGame.Current.ScoreKeeper.KilledEnemiesCount++;
+                        grunt.ToDelete = true;
+                        ToDelete = true;
+                        if (!AnyGruntsAlive()) levelDone = true;
+                    }
+                }
+            }
+
+            if (levelDone)
+            {
+                RobotronGame.Current.CurrentLevel++;
+                if (RobotronGame.Current.LevelManifests.Count == RobotronGame.Current.CurrentLevel) throw new GameOverException("You won!");
+                RobotronGame.Current.ResetLevel();
+            }
         }
         public override void Draw()
         {
@@ -40,6 +63,17 @@ namespace Robotron2084
                 Location.SetCursorPosition();
                 Console.Write(' ');
             }
+        }
+        #endregion
+
+        #region Methods
+        protected bool AnyGruntsAlive()
+        {
+            foreach (var gameObject in RobotronGame.Current!.GameObjects)
+            {
+                if (gameObject is Grunt && !gameObject.ToDelete) return true;
+            }
+            return false;
         }
         #endregion
 
