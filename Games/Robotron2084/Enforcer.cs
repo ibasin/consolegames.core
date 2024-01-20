@@ -2,20 +2,25 @@
 
 namespace Robotron2084
 {
-    public class Grunt : TangibleGameObject
+    internal class Enforcer : AnimateEnemy
     {
         #region Constructors
-        public Grunt(Point location)
+        public Enforcer (Point location)
         {
             Location = location;
+            IsDestructible = true;
 
-            // @
-            // ᐱ
+            // / \
+            // -+-
+          
             Body = new Sprite();
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '@', ConsoleColor.Yellow));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), 'ᐱ', ConsoleColor.Red));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '/', ConsoleColor.White));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), '\\', ConsoleColor.White));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '-', ConsoleColor.White));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '+', ConsoleColor.Blue));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), '-', ConsoleColor.White));
         }
-        public static Grunt CreateAtRandomLocationAwayFromPlayer(int minSpawnDistance)
+        public static Enforcer CreateAtRandomLocationAwayFromPlayer(int minSpawnDistance)
         {
             while (true)
             {
@@ -25,7 +30,7 @@ namespace Robotron2084
                 var dx = location.X - (player.Location.X + 1);
                 var dy = location.Y - (player.Location.Y + 1);
 
-                if (Math.Sqrt(dx*dx + dy*dy) >= minSpawnDistance) return new Grunt(location);
+                if (Math.Sqrt(dx * dx + dy * dy) >= minSpawnDistance) return new Enforcer(location);
             }
         }
         #endregion
@@ -39,7 +44,7 @@ namespace Robotron2084
 
             if (Body.IsCollidingAtLocation(Location, player.Body, player.Location))
             {
-                throw new GameOverException("You were eaten! You lose!");
+                throw new GameOverException("An Enforcer got you! You lose!");
             }
 
             var dx = Location.X - (player.Location.X + 1);
@@ -78,14 +83,17 @@ namespace Robotron2084
                 MoveCooldown--;
             }
         }
+
         public override void Draw()
         {
             Body.Draw(Location);
         }
+
         public override void Erase()
         {
             Body.Erase(Location, ConsoleColor.Black);
         }
+
         #endregion
 
         #region Properties

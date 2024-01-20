@@ -1,6 +1,6 @@
 ﻿namespace Robotron2084
 {
-    internal class Program
+    public class Program
     {
         static void Main()
         {

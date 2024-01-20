@@ -12,10 +12,13 @@ namespace Robotron2084
 
         public override void Draw()
         {
+            
+            int currentLevel = RobotronGame.Current.CurrentLevel;
+
             Point.Zero.SetCursorPosition();
             Console.ForegroundColor = ConsoleColor.Magenta;
             Console.BackgroundColor = ConsoleColor.Black;
-            Console.Write($"Enemies Killed: {KilledEnemiesCount}");
+            Console.Write($"Level: {currentLevel+1}   Score: {Score}");
         }
 
         public override void Erase()
@@ -25,7 +28,7 @@ namespace Robotron2084
         #endregion
 
         #region Properties
-        public int KilledEnemiesCount { get; set; }
+        public int Score { get; set; }
         #endregion
     }
 }

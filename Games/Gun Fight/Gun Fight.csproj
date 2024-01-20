@@ -3,12 +3,13 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <TargetFramework>net7.0</TargetFramework>
+    <RootNamespace>Gun_Fight</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Frameworks\LvivPK01GameEngine\LvivPK01GameEngine.csproj" />
+    <ProjectReference Include="..\..\Frameworks\LvivPK01GameEngine\LvivPK01GameEngine.csproj" />
   </ItemGroup>
 
 </Project>

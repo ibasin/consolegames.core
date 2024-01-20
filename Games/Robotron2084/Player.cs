@@ -11,13 +11,14 @@ namespace Robotron2084
 
             //  0
             // /O\ 
-            //  ᐱ
+            // / \  ᐱ 
             Body = new Sprite();
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), '0', ConsoleColor.Yellow));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '/', ConsoleColor.Green));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), 'O', ConsoleColor.Green));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), '\\', ConsoleColor.Green));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), 'ᐱ', ConsoleColor.Green));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), '0', ConsoleColor.Red));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '/', ConsoleColor.Red));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), 'O', ConsoleColor.White));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), '\\', ConsoleColor.Red));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 2), '/', ConsoleColor.White));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), '\\', ConsoleColor.White));
         }
         #endregion
 

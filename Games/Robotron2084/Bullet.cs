@@ -4,7 +4,7 @@ namespace Robotron2084
 {
     public class Bullet :TangibleGameObject
     {
-        #region Constrcutors
+        #region Constructors
         public Bullet(Point location, DirectionEnum direction1, DirectionEnum? direction2 = null)
         {
             Location = location;
@@ -30,10 +30,46 @@ namespace Robotron2084
                     var grunt = (Grunt)gameObject;
                     if (grunt.Body.IsCollidingAtLocation(grunt.Location, Location))
                     {
-                        RobotronGame.Current.ScoreKeeper.KilledEnemiesCount++;
+                        RobotronGame.Current.ScoreKeeper.Score += 10;
                         grunt.ToDelete = true;
                         ToDelete = true;
-                        if (!AnyGruntsAlive()) levelDone = true;
+                        if (!AnyDestructibleAnimateEnemiesAlive()) levelDone = true;
+                    }
+                }
+                if (gameObject is Enforcer)
+                {
+                    var enforcer = (Enforcer)gameObject;
+                    if (enforcer.Body.IsCollidingAtLocation(enforcer.Location, Location))
+                    {
+                        RobotronGame.Current.ScoreKeeper.Score += 10;
+                        enforcer.ToDelete = true;
+                        ToDelete = true;
+                        if (!AnyDestructibleAnimateEnemiesAlive()) levelDone = true;
+                    }
+                }
+                else if (gameObject is Hulk)
+                {
+                    var hulk = (Hulk)gameObject;
+                    if (hulk.Body.IsCollidingAtLocation(hulk.Location, Location))
+                    {
+                        RobotronGame.Current.ScoreKeeper.Score += 5;
+
+                        hulk.Erase();
+                        hulk.Location = hulk.Location.Move(Direction1, 3);
+                        if (Direction2 != null) hulk.Location.Move((DirectionEnum)Direction2, 3);
+                        hulk.Draw();
+
+                        ToDelete = true;
+                    }
+                }
+                else if (gameObject is Electrode)
+                {
+                    var electrode = (Electrode)gameObject;
+                    if (electrode.Body.IsCollidingAtLocation(electrode.Location, Location))
+                    {
+                        RobotronGame.Current.ScoreKeeper.Score += 5;
+                        electrode.ToDelete = true;
+                        ToDelete = true;
                     }
                 }
             }
@@ -67,11 +103,18 @@ namespace Robotron2084
         #endregion
 
         #region Methods
-        protected bool AnyGruntsAlive()
+        protected bool AnyDestructibleAnimateEnemiesAlive()
         {
             foreach (var gameObject in RobotronGame.Current!.GameObjects)
             {
-                if (gameObject is Grunt && !gameObject.ToDelete) return true;
+                if (gameObject is AnimateEnemy)
+                {
+                    var animateEnemy = (AnimateEnemy)gameObject;
+                    if (animateEnemy.IsDestructible == true)
+                    { 
+                        if (!gameObject.ToDelete) return true;
+                    }
+                }
             }
             return false;
         }

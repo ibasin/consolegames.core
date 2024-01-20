@@ -9,9 +9,10 @@ namespace Robotron2084
         {
             Current = this;
 
-            LevelManifests.Add(new LevelManifest(1, 30));
-            LevelManifests.Add(new LevelManifest(2, 25));
-            LevelManifests.Add(new LevelManifest(3, 20));
+            LevelManifests.Add(new LevelManifest(3, 1, 0, 0, 30));
+            LevelManifests.Add(new LevelManifest(5, 2, 0, 1, 25));
+            LevelManifests.Add(new LevelManifest(7, 3, 1, 1, 20));
+            LevelManifests.Add(new LevelManifest(7, 4, 1, 2, 20));
 
             ScoreKeeper = new ScoreKeeper();
             GameObjects.Add(ScoreKeeper);
@@ -32,11 +33,37 @@ namespace Robotron2084
             foreach (var gameObject in GameObjects)
             {
                 if (gameObject is Bullet) gameObject.ToDelete = true;
+                if (gameObject is InanimateEnemy)
+                {
+                    var inanimateEnemy = (InanimateEnemy) gameObject;
+                    inanimateEnemy.InternalErase();
+                    gameObject.ToDelete = true;
+                }
+                if (gameObject is AnimateEnemy)
+                {
+                    var animateEnemy = (AnimateEnemy)gameObject;
+                    if (!animateEnemy.IsDestructible) gameObject.ToDelete = true;
+                }
             }
 
             for (var i = 0; i < LevelManifests[CurrentLevel].NumberOfGrunts; i++)
             {
                 GameObjects.Add(Grunt.CreateAtRandomLocationAwayFromPlayer(LevelManifests[CurrentLevel].MinSpawnDistance));
+            }
+
+            for (var i = 0; i < LevelManifests[CurrentLevel].NumberOfEnforcers; i++)
+            {
+                GameObjects.Add(Enforcer.CreateAtRandomLocationAwayFromPlayer(LevelManifests[CurrentLevel].MinSpawnDistance));
+            }
+
+            for (var i = 0; i < LevelManifests[CurrentLevel].NumberOfHulks; i++)
+            {
+                GameObjects.Add(Hulk.CreateAtRandomLocationAwayFromPlayer(LevelManifests[CurrentLevel].MinSpawnDistance));
+            }
+
+            for (var i = 0; i < LevelManifests[CurrentLevel].NumberOfElectrodes; i++)
+            {
+                GameObjects.Add(Electrode.CreateAtRandomLocationAwayFromPlayer(LevelManifests[CurrentLevel].MinSpawnDistance));
             }
         }
         #endregion
