@@ -20,8 +20,15 @@ namespace DotDemo
                 GameObjects.Add(fly);
             }
 
-            //Frog
-            var frog = new Frog(new Point(Console.WindowWidth / 2 - 1, Console.WindowHeight - 10));
+            //Big Insects
+            var spider = new Spider(new Point(Game.Rnd.Next(0, Console.WindowWidth - 4), Game.Rnd.Next(0, Console.WindowHeight - 4)));
+            GameObjects.Add(spider);
+
+            var firefly = new Firefly(new Point(Game.Rnd.Next(0, Console.WindowWidth - 4), Game.Rnd.Next(0, Console.WindowHeight - 4)));
+            GameObjects.Add(firefly);
+
+            //DragonFly
+            var frog = new DragonFly(new Point(Console.WindowWidth / 2 - 1, Console.WindowHeight - 10));
             GameObjects.Add(frog);
         }
         #endregion

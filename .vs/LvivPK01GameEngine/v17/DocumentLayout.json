@@ -3,188 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\magame\\asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\dotdemo\\spider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\spider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\-tronoah-\\lightcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|solutionrelative:games\\-tronoah-\\lightcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\dotdemo\\firefly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\firefly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\magame\\ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\dotdemo\\dragonfly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\dragonfly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\magame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\dotdemo\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\magame\\asteroidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\asteroidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\dotdemo\\biginsect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\biginsect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\-tronoah-\\tronoahgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|solutionrelative:games\\-tronoah-\\tronoahgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\-tronoah-\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|solutionrelative:games\\-tronoah-\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FEB06C1-42AD-468A-8540-9E12209FCEC9}|Games\\Robotron2084\\Robotron2084.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\robotron2084\\scorekeeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FEB06C1-42AD-468A-8540-9E12209FCEC9}|Games\\Robotron2084\\Robotron2084.csproj|solutionrelative:games\\robotron2084\\scorekeeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FEB06C1-42AD-468A-8540-9E12209FCEC9}|Games\\Robotron2084\\Robotron2084.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\robotron2084\\electrode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FEB06C1-42AD-468A-8540-9E12209FCEC9}|Games\\Robotron2084\\Robotron2084.csproj|solutionrelative:games\\robotron2084\\electrode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FEB06C1-42AD-468A-8540-9E12209FCEC9}|Games\\Robotron2084\\Robotron2084.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\robotron2084\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FEB06C1-42AD-468A-8540-9E12209FCEC9}|Games\\Robotron2084\\Robotron2084.csproj|solutionrelative:games\\robotron2084\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\gun fight\\rightplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|solutionrelative:games\\gun fight\\rightplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\gun fight\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|solutionrelative:games\\gun fight\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\games\\frogger\\frog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|solutionrelative:games\\frogger\\frog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\flappybird\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|solutionrelative:games\\flappybird\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\flappybird\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|solutionrelative:games\\flappybird\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\escape room\\spikegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|solutionrelative:games\\escape room\\spikegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\escape room\\spike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|solutionrelative:games\\escape room\\spike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\escape room\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|solutionrelative:games\\escape room\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\escape room\\escapest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|solutionrelative:games\\escape room\\escapest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\escape room\\escaperoomgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|solutionrelative:games\\escape room\\escaperoomgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\frogger\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|solutionrelative:games\\frogger\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\frogger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|solutionrelative:games\\frogger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\frogger\\froggergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|solutionrelative:games\\frogger\\froggergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\frogger\\cargenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|solutionrelative:games\\frogger\\cargenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\games\\frogger\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|solutionrelative:games\\frogger\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{37B2ECF9-AA62-40EE-A963-F975CD04EA97}|Games\\Tron4\\Tron4.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\tron4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37B2ECF9-AA62-40EE-A963-F975CD04EA97}|Games\\Tron4\\Tron4.csproj|solutionrelative:games\\tron4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{37B2ECF9-AA62-40EE-A963-F975CD04EA97}|Games\\Tron4\\Tron4.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\tron4\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37B2ECF9-AA62-40EE-A963-F975CD04EA97}|Games\\Tron4\\Tron4.csproj|solutionrelative:games\\tron4\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\magame\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\magame\\asteroidgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\asteroidgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\flappybird\\barrier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|solutionrelative:games\\flappybird\\barrier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\gun fight\\cactus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|solutionrelative:games\\gun fight\\cactus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\gun fight\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|solutionrelative:games\\gun fight\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60AD385D-38D9-43C0-859B-8C36EEAB2586}|Games\\DungeonFighter\\DungeonFighter.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\dungeonfighter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60AD385D-38D9-43C0-859B-8C36EEAB2586}|Games\\DungeonFighter\\DungeonFighter.csproj|solutionrelative:games\\dungeonfighter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60AD385D-38D9-43C0-859B-8C36EEAB2586}|Games\\DungeonFighter\\DungeonFighter.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\dungeonfighter\\enemytype1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60AD385D-38D9-43C0-859B-8C36EEAB2586}|Games\\DungeonFighter\\DungeonFighter.csproj|solutionrelative:games\\dungeonfighter\\enemytype1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60AD385D-38D9-43C0-859B-8C36EEAB2586}|Games\\DungeonFighter\\DungeonFighter.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\dungeonfighter\\enemygenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60AD385D-38D9-43C0-859B-8C36EEAB2586}|Games\\DungeonFighter\\DungeonFighter.csproj|solutionrelative:games\\dungeonfighter\\enemygenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\games\\gun fight\\cactusgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14983EAE-F276-48A1-9DD8-08F2D14AFAF3}|Games\\Gun Fight\\Gun Fight.csproj|solutionrelative:games\\gun fight\\cactusgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\dotdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\dotdemo\\frog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\frog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\dotdemo\\flydemogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\dotdemo\\flydemogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\flydemogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\dotdemo\\scorekeeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\scorekeeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}|Games\\Snake\\Snake.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\games\\snake\\scorekeeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}|Games\\Snake\\Snake.csproj|solutionrelative:games\\snake\\scorekeeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\dotdemo\\fly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\dotdemo\\fly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}|DotDemo\\DotDemo.csproj|solutionrelative:dotdemo\\fly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\frameworks\\lvivpk01gameengine\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\frameworks\\lvivpk01gameengine\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\users\\ilyab\\documents\\projects\\lvivpk01gameengine\\frameworks\\lvivpk01gameengine\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}|Games\\Snake\\Snake.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\games\\snake\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}|Games\\Snake\\Snake.csproj|solutionrelative:games\\snake\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1DF932C7-D32E-4129-A7D7-97CE6F3F3721}|Games\\Tetris\\Tetris.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\games\\tetris\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1DF932C7-D32E-4129-A7D7-97CE6F3F3721}|Games\\Tetris\\Tetris.csproj|solutionrelative:games\\tetris\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4F0F5F86-CC9F-43E2-B638-800D4EF23D63}|Games\\Tanks\\Tanks.csproj|C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\games\\tanks\\tanksgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4F0F5F86-CC9F-43E2-B638-800D4EF23D63}|Games\\Tanks\\Tanks.csproj|solutionrelative:games\\tanks\\tanksgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -194,596 +46,123 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "LightCycle.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\-TRONOAH-\\LightCycle.cs",
-              "RelativeDocumentMoniker": "Games\\-TRONOAH-\\LightCycle.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\-TRONOAH-\\LightCycle.cs",
-              "RelativeToolTip": "Games\\-TRONOAH-\\LightCycle.cs",
-              "ViewState": "AQIAAE8AAAAAAAAAAAAYwF8AAAAkAAAA",
+              "Title": "Firefly.cs",
+              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Firefly.cs",
+              "RelativeDocumentMoniker": "DotDemo\\Firefly.cs",
+              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Firefly.cs",
+              "RelativeToolTip": "DotDemo\\Firefly.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:58:58.493Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\MaGame\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\Program.cs",
-              "RelativeToolTip": "Games\\MaGame\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAZAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:58:36.408Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AsteroidGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\AsteroidGenerator.cs",
-              "RelativeDocumentMoniker": "Games\\MaGame\\AsteroidGenerator.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\AsteroidGenerator.cs",
-              "RelativeToolTip": "Games\\MaGame\\AsteroidGenerator.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAlAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:58:31.072Z",
+              "WhenOpened": "2024-05-11T15:37:44.967Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Asteroid.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\Asteroid.cs",
-              "RelativeDocumentMoniker": "Games\\MaGame\\Asteroid.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\Asteroid.cs",
-              "RelativeToolTip": "Games\\MaGame\\Asteroid.cs",
-              "ViewState": "AQIAABkAAAAAAAAAAAAYwCoAAAAOAAAA",
+              "Title": "Spider.cs",
+              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Spider.cs",
+              "RelativeDocumentMoniker": "DotDemo\\Spider.cs",
+              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Spider.cs",
+              "RelativeToolTip": "DotDemo\\Spider.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAzAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:58:17.653Z",
+              "WhenOpened": "2024-05-11T15:26:06.126Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TronoahGame.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\-TRONOAH-\\TronoahGame.cs",
-              "RelativeDocumentMoniker": "Games\\-TRONOAH-\\TronoahGame.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\-TRONOAH-\\TronoahGame.cs",
-              "RelativeToolTip": "Games\\-TRONOAH-\\TronoahGame.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAiAAAA",
+              "DocumentIndex": 4,
+              "Title": "BigInsect.cs",
+              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\BigInsect.cs",
+              "RelativeDocumentMoniker": "DotDemo\\BigInsect.cs",
+              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\BigInsect.cs",
+              "RelativeToolTip": "DotDemo\\BigInsect.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABEAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:58:03.426Z",
+              "WhenOpened": "2024-05-11T15:21:47.61Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\-TRONOAH-\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\-TRONOAH-\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\-TRONOAH-\\Program.cs",
-              "RelativeToolTip": "Games\\-TRONOAH-\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAZAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:57:59.118Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ScoreKeeper.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Robotron2084\\ScoreKeeper.cs",
-              "RelativeDocumentMoniker": "Games\\Robotron2084\\ScoreKeeper.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Robotron2084\\ScoreKeeper.cs",
-              "RelativeToolTip": "Games\\Robotron2084\\ScoreKeeper.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAA0AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:57:54.027Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Electrode.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Robotron2084\\Electrode.cs",
-              "RelativeDocumentMoniker": "Games\\Robotron2084\\Electrode.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Robotron2084\\Electrode.cs",
-              "RelativeToolTip": "Games\\Robotron2084\\Electrode.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD4AAAAxAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:57:49.865Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Bullet.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Robotron2084\\Bullet.cs",
-              "RelativeDocumentMoniker": "Games\\Robotron2084\\Bullet.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Robotron2084\\Bullet.cs",
-              "RelativeToolTip": "Games\\Robotron2084\\Bullet.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAYwHAAAAAzAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:57:43.085Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\Gun Fight\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\Program.cs",
-              "RelativeToolTip": "Games\\Gun Fight\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAZAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:57:34.331Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Ship.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\Ship.cs",
-              "RelativeDocumentMoniker": "Games\\MaGame\\Ship.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\Ship.cs",
-              "RelativeToolTip": "Games\\MaGame\\Ship.cs",
-              "ViewState": "AQIAADwAAAAAAAAAAAAYwEwAAAAWAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:05.129Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\FlappyBird\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\FlappyBird\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\FlappyBird\\Program.cs",
-              "RelativeToolTip": "Games\\FlappyBird\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAZAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:45.573Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Spike.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\Spike.cs",
-              "RelativeDocumentMoniker": "Games\\Escape room\\Spike.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\Spike.cs",
-              "RelativeToolTip": "Games\\Escape room\\Spike.cs",
-              "ViewState": "AQIAABAAAAAAAAAAAAAYwCAAAAAnAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:30.644Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\Escape room\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\Program.cs",
-              "RelativeToolTip": "Games\\Escape room\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAZAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:26.062Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Score.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\Score.cs",
-              "RelativeDocumentMoniker": "Games\\Frogger\\Score.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\Score.cs",
-              "RelativeToolTip": "Games\\Frogger\\Score.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:06.137Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\Frogger\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\Program.cs",
-              "RelativeToolTip": "Games\\Frogger\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:05.892Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "FroggerGame.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\FroggerGame.cs",
-              "RelativeDocumentMoniker": "Games\\Frogger\\FroggerGame.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\FroggerGame.cs",
-              "RelativeToolTip": "Games\\Frogger\\FroggerGame.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:05.782Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "CarGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\CarGenerator.cs",
-              "RelativeDocumentMoniker": "Games\\Frogger\\CarGenerator.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\CarGenerator.cs",
-              "RelativeToolTip": "Games\\Frogger\\CarGenerator.cs",
-              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:05.569Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "SpikeGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\SpikeGenerator.cs",
-              "RelativeDocumentMoniker": "Games\\Escape room\\SpikeGenerator.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\SpikeGenerator.cs",
-              "RelativeToolTip": "Games\\Escape room\\SpikeGenerator.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAnAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:04.702Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "RightPlayer.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\RightPlayer.cs",
-              "RelativeDocumentMoniker": "Games\\Gun Fight\\RightPlayer.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\RightPlayer.cs",
-              "RelativeToolTip": "Games\\Gun Fight\\RightPlayer.cs",
-              "ViewState": "AQIAACYAAAAAAAAAAAAYwDYAAABTAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:54:06.348Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Tron4\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\Tron4\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Tron4\\Program.cs",
-              "RelativeToolTip": "Games\\Tron4\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:05.353Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Frog.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\Frog.cs",
-              "RelativeDocumentMoniker": "Games\\Frogger\\Frog.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\Frog.cs",
-              "RelativeToolTip": "Games\\Frogger\\Frog.cs",
-              "ViewState": "AQIAACYAAAAAAAAAAAAYwDoAAAAJAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-01-13T17:03:40.802Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "Bike.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Tron4\\Bike.cs",
-              "RelativeDocumentMoniker": "Games\\Tron4\\Bike.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Tron4\\Bike.cs",
-              "RelativeToolTip": "Games\\Tron4\\Bike.cs",
-              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:05.246Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Bird.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\FlappyBird\\Bird.cs",
-              "RelativeDocumentMoniker": "Games\\FlappyBird\\Bird.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\FlappyBird\\Bird.cs",
-              "RelativeToolTip": "Games\\FlappyBird\\Bird.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAA7AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:54:06.501Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Score.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\Score.cs",
-              "RelativeDocumentMoniker": "Games\\MaGame\\Score.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\Score.cs",
-              "RelativeToolTip": "Games\\MaGame\\Score.cs",
-              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:05.02Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "EscapeRoomGame.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\EscapeRoomGame.cs",
-              "RelativeDocumentMoniker": "Games\\Escape room\\EscapeRoomGame.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\EscapeRoomGame.cs",
-              "RelativeToolTip": "Games\\Escape room\\EscapeRoomGame.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAZAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:55:58.565Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Escapest.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\Escapest.cs",
-              "RelativeDocumentMoniker": "Games\\Escape room\\Escapest.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Escape room\\Escapest.cs",
-              "RelativeToolTip": "Games\\Escape room\\Escapest.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAANAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:04.586Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "AsteroidGame.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\AsteroidGame.cs",
-              "RelativeDocumentMoniker": "Games\\MaGame\\AsteroidGame.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\MaGame\\AsteroidGame.cs",
-              "RelativeToolTip": "Games\\MaGame\\AsteroidGame.cs",
-              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:04.914Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "Barrier.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\FlappyBird\\Barrier.cs",
-              "RelativeDocumentMoniker": "Games\\FlappyBird\\Barrier.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\FlappyBird\\Barrier.cs",
-              "RelativeToolTip": "Games\\FlappyBird\\Barrier.cs",
-              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:04.803Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "Cactus.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\Cactus.cs",
-              "RelativeDocumentMoniker": "Games\\Gun Fight\\Cactus.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\Cactus.cs",
-              "RelativeToolTip": "Games\\Gun Fight\\Cactus.cs",
-              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:04.479Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "Bullet.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\Bullet.cs",
-              "RelativeDocumentMoniker": "Games\\Gun Fight\\Bullet.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\Bullet.cs",
-              "RelativeToolTip": "Games\\Gun Fight\\Bullet.cs",
-              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:56:04.355Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Car.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\Car.cs",
-              "RelativeDocumentMoniker": "Games\\Frogger\\Car.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Frogger\\Car.cs",
-              "RelativeToolTip": "Games\\Frogger\\Car.cs",
-              "ViewState": "AQIAAEAAAAAAAAAAAAAAAEAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-01-13T17:03:11.495Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\DungeonFighter\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\DungeonFighter\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\DungeonFighter\\Program.cs",
-              "RelativeToolTip": "Games\\DungeonFighter\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAZAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:55:47.464Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "EnemyType1.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\DungeonFighter\\EnemyType1.cs",
-              "RelativeDocumentMoniker": "Games\\DungeonFighter\\EnemyType1.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\DungeonFighter\\EnemyType1.cs",
-              "RelativeToolTip": "Games\\DungeonFighter\\EnemyType1.cs",
-              "ViewState": "AQIAAB4AAAAAAAAAAAAAACwAAAAhAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:53:52.521Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "CactusGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\CactusGenerator.cs",
-              "RelativeDocumentMoniker": "Games\\Gun Fight\\CactusGenerator.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Gun Fight\\CactusGenerator.cs",
-              "RelativeToolTip": "Games\\Gun Fight\\CactusGenerator.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:53:49.514Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "EnemyGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\DungeonFighter\\EnemyGenerator.cs",
-              "RelativeDocumentMoniker": "Games\\DungeonFighter\\EnemyGenerator.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\DungeonFighter\\EnemyGenerator.cs",
-              "RelativeToolTip": "Games\\DungeonFighter\\EnemyGenerator.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAuAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-11T13:53:39.223Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "ScoreKeeper.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\ScoreKeeper.cs",
-              "RelativeDocumentMoniker": "DotDemo\\ScoreKeeper.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\ScoreKeeper.cs",
-              "RelativeToolTip": "DotDemo\\ScoreKeeper.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA4AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T15:55:25.237Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "ScoreKeeper.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Snake\\ScoreKeeper.cs",
-              "RelativeDocumentMoniker": "Games\\Snake\\ScoreKeeper.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Snake\\ScoreKeeper.cs",
-              "RelativeToolTip": "Games\\Snake\\ScoreKeeper.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T15:54:18.65Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "Frog.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Frog.cs",
-              "RelativeDocumentMoniker": "DotDemo\\Frog.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Frog.cs",
-              "RelativeToolTip": "DotDemo\\Frog.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC4AAABlAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T15:25:26.871Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
               "Title": "Fly.cs",
               "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Fly.cs",
               "RelativeDocumentMoniker": "DotDemo\\Fly.cs",
               "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Fly.cs",
               "RelativeToolTip": "DotDemo\\Fly.cs",
-              "ViewState": "AQIAABsAAAAAAAAAAAAqwDEAAAAAAAAA",
+              "ViewState": "AQIAABoAAAAAAAAAAAAowCMAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T14:43:14.355Z"
+              "WhenOpened": "2024-05-11T15:15:22.213Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Snake\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\Snake\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Snake\\Program.cs",
-              "RelativeToolTip": "Games\\Snake\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAJAAAA",
+              "DocumentIndex": 3,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Bullet.cs",
+              "RelativeDocumentMoniker": "DotDemo\\Bullet.cs",
+              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Bullet.cs",
+              "RelativeToolTip": "DotDemo\\Bullet.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAmwCoAAAAaAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T14:42:42.242Z"
+              "WhenOpened": "2024-05-11T14:56:39.715Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Tetris\\Program.cs",
-              "RelativeDocumentMoniker": "Games\\Tetris\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Tetris\\Program.cs",
-              "RelativeToolTip": "Games\\Tetris\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T14:42:18.36Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 8,
               "Title": "Game.cs",
               "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Frameworks\\LvivPK01GameEngine\\Game.cs",
               "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\Game.cs",
               "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Frameworks\\LvivPK01GameEngine\\Game.cs",
               "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\Game.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEUAAAAhAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEkAAAA3AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T14:40:13.558Z"
+              "WhenOpened": "2024-05-11T14:34:07.287Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 5,
               "Title": "FlyDemoGame.cs",
               "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\FlyDemoGame.cs",
               "RelativeDocumentMoniker": "DotDemo\\FlyDemoGame.cs",
               "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\FlyDemoGame.cs",
               "RelativeToolTip": "DotDemo\\FlyDemoGame.cs",
-              "ViewState": "AQIAAAsAAAAAAAAAAAAAAA0AAAAiAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAjAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T14:39:26.991Z"
+              "WhenOpened": "2024-05-11T14:33:54.81Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "TanksGame.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Tanks\\TanksGame.cs",
-              "RelativeDocumentMoniker": "Games\\Tanks\\TanksGame.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Games\\Tanks\\TanksGame.cs",
-              "RelativeToolTip": "Games\\Tanks\\TanksGame.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAhAAAA",
+              "DocumentIndex": 7,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Frameworks\\LvivPK01GameEngine\\Point.cs",
+              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\Point.cs",
+              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\Frameworks\\LvivPK01GameEngine\\Point.cs",
+              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\Point.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHsAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T14:38:33.245Z"
+              "WhenOpened": "2024-05-11T14:24:28.24Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Program.cs",
-              "RelativeDocumentMoniker": "DotDemo\\Program.cs",
-              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\Program.cs",
-              "RelativeToolTip": "DotDemo\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAZAAAA",
+              "DocumentIndex": 2,
+              "Title": "DragonFly.cs",
+              "DocumentMoniker": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\DragonFly.cs",
+              "RelativeDocumentMoniker": "DotDemo\\DragonFly.cs",
+              "ToolTip": "C:\\Users\\ilyab\\Documents\\Projects\\LvivPK01GameEngine\\DotDemo\\DragonFly.cs",
+              "RelativeToolTip": "DotDemo\\DragonFly.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAmwCoAAABVAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-04T14:37:13.255Z",
+              "WhenOpened": "2024-05-11T14:13:51.459Z",
               "EditorCaption": ""
             }
           ]
