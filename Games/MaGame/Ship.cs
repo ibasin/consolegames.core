@@ -1,12 +1,11 @@
 ﻿using LvivPK01GameEngine;
-using System.Security.AccessControl;
 
 namespace Asteroids
 {
     public class Ship : TangibleGameObject 
     {
         #region Constructor
-        public Ship(Point location) : base() 
+        public Ship(Point location)
         {
             Location = location;
         }
@@ -75,7 +74,7 @@ namespace Asteroids
                 case DirectionEnum.Right:
                 {
                     Console.WriteLine("ᐅ");
-                    ///directionChecker = 2;
+                    //directionChecker = 2;
                     break;
                 }
                 case DirectionEnum.Up:

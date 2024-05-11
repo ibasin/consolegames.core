@@ -60,7 +60,7 @@ namespace Robotron2084
         public Point Location { get; private set; }
         public Sprite Body { get; set; }
 
-        protected bool HasBeenDrawn { get; set; } = false;
+        protected bool HasBeenDrawn { get; set; }
         #endregion
 
     }

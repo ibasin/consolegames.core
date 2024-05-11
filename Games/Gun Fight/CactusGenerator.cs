@@ -1,9 +1,4 @@
 ﻿using LvivPK01GameEngine;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Gun_Fight
 {
@@ -19,7 +14,7 @@ namespace Gun_Fight
                     var cactus = Cactus.CreateRandom();
                     if (!GunFightGame.Current!.IsCollidingWithOtherCactus(cactus))
                     {
-                        GunFightGame.Current!.GameObjects.Add(cactus);
+                        GunFightGame.Current.GameObjects.Add(cactus);
                         break;
                     }
                 }

@@ -1,10 +1,4 @@
 ﻿using LvivPK01GameEngine;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Reflection;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace FredFrogger
 {
@@ -58,7 +52,9 @@ namespace FredFrogger
                     if (Body.IsFullyValidAtLocation(location)) Location = location;
                 }
 
-                while (FredFroggerGame.KeyboardManager.ReadKey() != null);
+                while (Game.KeyboardManager.ReadKey() != null)
+                {
+                }
             }
         }
         public override void Draw()

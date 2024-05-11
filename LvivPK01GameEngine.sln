@@ -49,6 +49,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tron4", "Games\Tron4\Tron4.
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FredFrogger", "Games\Frogger\FredFrogger.csproj", "{6823BA13-8ED7-4688-BF30-49684CF1BBE4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotDemo", "DotDemo\DotDemo.csproj", "{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -139,6 +141,10 @@ Global
 		{6823BA13-8ED7-4688-BF30-49684CF1BBE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6823BA13-8ED7-4688-BF30-49684CF1BBE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6823BA13-8ED7-4688-BF30-49684CF1BBE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -165,6 +171,7 @@ Global
 		{75898E60-91DC-4A47-98E9-1C5220C1EF36} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
 		{37B2ECF9-AA62-40EE-A963-F975CD04EA97} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
 		{6823BA13-8ED7-4688-BF30-49684CF1BBE4} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
+		{F1DF8E1B-848B-4CD7-A050-1BCF39334AF7} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {964312FF-86DB-465D-ADD3-2A16B0DA2C99}

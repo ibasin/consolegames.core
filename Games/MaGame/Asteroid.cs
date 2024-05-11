@@ -5,7 +5,7 @@ namespace Asteroids
     public class Asteroid : TangibleGameObject
     {
         #region Constructor
-        public Asteroid(Point location) : base()
+        public Asteroid(Point location)
         {
             Location = location;
             X = Location.X;
@@ -39,7 +39,8 @@ namespace Asteroids
         #region Overrides
         public override void Update()
         {
-            var key = AsteroidGame.KeyboardManager.PeekKey();
+            Game.KeyboardManager.PeekKey();
+            //var key = Game.KeyboardManager.PeekKey();
 
             X += VX;
             Y += VY;

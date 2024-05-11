@@ -9,8 +9,8 @@ namespace DungeonFighter
         {
             Location = location;
             Body = new Sprite();
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '0', ConsoleColor.Yellow, ConsoleColor.Black));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '"', ConsoleColor.Red,ConsoleColor.Black));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '0', ConsoleColor.Yellow));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '"', ConsoleColor.Red));
 
             DungeonFighterGame.Current!.Enemies.Add(this);
         }
@@ -35,20 +35,20 @@ namespace DungeonFighter
             {
                 Cooldown = 8;
 
-                var stepAmount = Game.Rnd.Next(2,3);
-                var randomizer = Game.Rnd.NextDouble();
+                //var stepAmount = Game.Rnd.Next(2,3);
+                //var randomizer = Game.Rnd.NextDouble();
                 var dX = player.Location.X - Location.X;
                 var dY = player.Location.Y - Location.Y;
                 
                 if (Math.Abs(dX) > Math.Abs(dY))
                 {
-                    if (dX >= 0) { Location = Location.Move(DirectionEnum.Right); }
-                    else if (dX < 0) { Location = Location.Move(DirectionEnum.Left); }
+                    if (dX >= 0) Location = Location.Move(DirectionEnum.Right);
+                    else Location = Location.Move(DirectionEnum.Left);
                 }
                 else 
                 {
-                    if (dY >= 0) { Location = Location.Move(DirectionEnum.Down); }
-                    else if (dY < 0) { Location = Location.Move(DirectionEnum.Up); }
+                    if (dY >= 0) Location = Location.Move(DirectionEnum.Down);
+                    else Location = Location.Move(DirectionEnum.Up);
                 }
 
                 if (Location.Violations.IsInViolation) Location = Location.CorrectViolations();

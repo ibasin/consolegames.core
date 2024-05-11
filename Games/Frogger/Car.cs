@@ -1,12 +1,4 @@
 ﻿using LvivPK01GameEngine;
-using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Linq;
-using System.Reflection;
-using System.Reflection.Metadata;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace FredFrogger
 {
@@ -49,7 +41,7 @@ namespace FredFrogger
             else ToDelete = true;
 
             var frog = FredFroggerGame.Current!.Frog;
-            if (MySprite.IsCollidingAtLocation(Location, frog.Body, frog.Location)) throw new GameOverException("You lose");
+            if (MySprite.IsCollidingAtLocation(Location, frog.Body, frog.Location)) throw new GameOverException($"You lose. Your score was {FredFroggerGame.Current.Score.Iteration}");
         }
 
         public override void Draw()

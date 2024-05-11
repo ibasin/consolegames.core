@@ -52,7 +52,7 @@ namespace Gun_Fight
                 {
                     Game.KeyboardManager.ReadKey();
                     var location = Location.Move(DirectionEnum.Up);
-                    if (Body.IsFullyValidAtLocation(location)) Location = location; ;
+                    if (Body.IsFullyValidAtLocation(location)) Location = location;
                 }
                 if (key.Value.Key == ConsoleKey.DownArrow)
                 {
@@ -65,7 +65,7 @@ namespace Gun_Fight
                     Game.KeyboardManager.ReadKey();
                     Cooldown = 20;
 
-                    var bullet = new Bullet(Location.Move(DirectionEnum.Left, 1).Move(DirectionEnum.Down, 3), DirectionEnum.Left);
+                    var bullet = new Bullet(Location.Move(DirectionEnum.Left).Move(DirectionEnum.Down, 3), DirectionEnum.Left);
                     GunFightGame.Current!.GameObjects.Add(bullet);
                 }
             }

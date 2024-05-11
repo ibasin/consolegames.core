@@ -8,7 +8,7 @@ namespace Asteroids
         {
             if (Game.Rnd.NextDouble() < 1.0/20.0)
             {
-                AsteroidGame.Current.GameObjects.Add(Asteroid.CreateAtRandomLocation());
+                AsteroidGame.Current!.GameObjects.Add(Asteroid.CreateAtRandomLocation());
             }
         }
     }

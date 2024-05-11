@@ -16,7 +16,7 @@ namespace _TRONOAH_
         #endregion
 
         #region Properties
-        public static TronoahGame Current { get; protected set; }
+        public static TronoahGame? Current { get; protected set; }
         public override string Name => "TRONOAH";
 
         public LightCycle Player1 { get; }

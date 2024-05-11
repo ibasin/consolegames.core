@@ -30,7 +30,7 @@ namespace Escape_room
 
         public override void Update()
         {
-            if (EscapeRoomGame.Current.Escapest.Location.X == Location.X && EscapeRoomGame.Current.Escapest.Location.Y >= Console.WindowHeight - Height)
+            if (EscapeRoomGame.Current!.Escapest.Location.X == Location.X && EscapeRoomGame.Current.Escapest.Location.Y >= Console.WindowHeight - Height)
             {
                  throw new GameOverException("You Lose!");
             }

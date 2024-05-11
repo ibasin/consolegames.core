@@ -1,5 +1,4 @@
 ﻿using LvivPK01GameEngine;
-using System.Runtime.ExceptionServices;
 
 namespace FlappyBird
 {

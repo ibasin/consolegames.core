@@ -1,9 +1,4 @@
 ﻿using LvivPK01GameEngine;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace FredFrogger
 {
@@ -14,7 +9,7 @@ namespace FredFrogger
         {
             if (Game.Rnd.NextDouble() < FredFroggerGame.Current!.Score.Iteration/500.00)
             {
-                var location = new Point(Console.WindowWidth - 3, Game.Rnd.Next(Console.WindowHeight));
+                var location = new Point(Console.WindowWidth - 14, Game.Rnd.Next(Console.WindowHeight));
                 FredFroggerGame.Current.GameObjects.Add(new Car(location));
             }
         }

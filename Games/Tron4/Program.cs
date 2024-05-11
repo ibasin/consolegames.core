@@ -1,6 +1,4 @@
-﻿using System.Security.Cryptography.X509Certificates;
-
-namespace Tron4
+﻿namespace Tron4
 {
     class Program
     {

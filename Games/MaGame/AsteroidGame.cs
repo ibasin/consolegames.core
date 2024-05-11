@@ -1,5 +1,4 @@
-﻿using Asteroids;
-using LvivPK01GameEngine;
+﻿using LvivPK01GameEngine;
 
 namespace Asteroids
 {

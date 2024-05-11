@@ -1,10 +1,7 @@
-﻿using Escape_room;
-using LvivPK01GameEngine;
-using Microsoft.CodeAnalysis;
-using System.Drawing;
+﻿using LvivPK01GameEngine;
 using Point = LvivPK01GameEngine.Point;
 
-namespace Escape
+namespace Escape_room
 {
     public class Escapest : TangibleGameObject
     {

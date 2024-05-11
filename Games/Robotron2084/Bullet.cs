@@ -110,7 +110,7 @@ namespace Robotron2084
                 if (gameObject is AnimateEnemy)
                 {
                     var animateEnemy = (AnimateEnemy)gameObject;
-                    if (animateEnemy.IsDestructible == true)
+                    if (animateEnemy.IsDestructible)
                     { 
                         if (!gameObject.ToDelete) return true;
                     }

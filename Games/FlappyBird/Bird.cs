@@ -1,7 +1,4 @@
 ﻿using LvivPK01GameEngine;
-using System.Buffers;
-using System.Security.Cryptography.X509Certificates;
-using System.Xml.Serialization;
 
 namespace FlappyBird
 {
@@ -17,7 +14,7 @@ namespace FlappyBird
             Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), ' ', ConsoleColor.Yellow, ConsoleColor.Yellow));
             Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(3, 0), ' ', ConsoleColor.Yellow, ConsoleColor.Yellow));
             Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(3, 0), '@', ConsoleColor.Red, ConsoleColor.Yellow));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(4, 0), '>', ConsoleColor.Red, ConsoleColor.Black));
+            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(4, 0), '>', ConsoleColor.Red));
             #endregion
 
             #region Location
@@ -57,7 +54,7 @@ namespace FlappyBird
         #endregion
         public Point Location { get; protected set; }
         public Sprite Body { get; }
-        public double VerticalSpeed { get; protected set; } = 0;
+        public double VerticalSpeed { get; protected set; }
 
         public const double VerticalAccel = 0.2;
 

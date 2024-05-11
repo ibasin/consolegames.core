@@ -93,7 +93,7 @@ namespace _TRONOAH_
         }
         public LightCycle GetOtherPlayer()
         {
-            if (TronoahGame.Current.Player1 == this) return TronoahGame.Current.Player2;
+            if (TronoahGame.Current!.Player1 == this) return TronoahGame.Current.Player2;
             else return TronoahGame.Current.Player1;
         }
         #endregion
