@@ -18,3 +18,5 @@ sqlite3/
 *.vsidx
 /.vs/ProjectEvaluation/lvivpk01gameengine.metadata.v6.1
 /.vs/ProjectEvaluation/lvivpk01gameengine.projects.v6.1
+/.vs/LvivPK01GameEngine/v17/DocumentLayout.json
+/.vs/LvivPK01GameEngine/v17/DocumentLayout.backup.json
