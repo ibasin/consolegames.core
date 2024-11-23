@@ -2,39 +2,47 @@
 
 namespace Y3Demo;
 
-//  ᗑ
-// ᗕ0ᗒ
-//  ᗐ
-
 public class Star : TangibleGameObject
 {
     #region Constructors
-    public Star(int x, int y)
+    public Star(Point location)
     {
-        X = x; 
-        Y = y;
+        Location = location;
+
+        //  ᗑ
+        // ᗕ0ᗒ
+        //  ᗐ
+        Body = new Sprite();
+
+        Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), 'ᗑ', ConsoleColor.Gray));
+        
+        Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), 'ᗕ', ConsoleColor.Gray));
+        Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '0', ConsoleColor.Blue));
+        Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), 'ᗒ', ConsoleColor.Gray));
+
+        Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), 'ᗐ', ConsoleColor.Gray));
     }
     #endregion
 
     #region Overrides
     public override void Update()
     {
-        X++;
+        var newLocation = Location.Move(DirectionEnum.Right);
+        if (!newLocation.Violations.IsInViolation) Location = newLocation;
     }
     public override void Draw()
     {
-        Console.SetCursorPosition(X, Y);
-        Console.Write("0");
+        Body.Draw(Location);
     }
     public override void Erase()
     {
-        Console.SetCursorPosition(X, Y);
-        Console.Write(" ");
+        Body.Erase(Location, ConsoleColor.Black);
     }
     #endregion
 
     #region Properties
-    public int X { get; set; }
-    public int Y { get; set; }
+    public Point Location { get; set; }
+
+    public Sprite Body { get; set; }
     #endregion
 }
