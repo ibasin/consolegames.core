@@ -27,8 +27,31 @@ public class Star : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var newLocation = Location.Move(DirectionEnum.Right);
-        if (!newLocation.Violations.IsInViolation) Location = newLocation;
+        var key = Game.KeyboardManager.ReadKey();
+        Point newLocation;
+        if (key != null)
+        {
+            if (key.Value.Key == ConsoleKey.RightArrow)
+            {
+                newLocation = Location.Move(DirectionEnum.Right);
+                if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
+            }
+            else if (key.Value.Key == ConsoleKey.LeftArrow)
+            {
+                newLocation = Location.Move(DirectionEnum.Left);
+                if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
+            }
+            else if (key.Value.Key == ConsoleKey.UpArrow)
+            {
+                newLocation = Location.Move(DirectionEnum.Up);
+                if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
+            }
+            else if (key.Value.Key == ConsoleKey.DownArrow)
+            {
+                newLocation = Location.Move(DirectionEnum.Down);
+                if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
+            }
+        }
     }
     public override void Draw()
     {

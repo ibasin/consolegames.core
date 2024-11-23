@@ -7,7 +7,8 @@ public class StarGame : Game
     #region Constrcutors
     public StarGame()
     {
-        var star = new Star(new Point(0, Console.WindowHeight / 2 - 3/2));
+        var sizeStar = new Star(Point.Zero);
+        var star = new Star(new Point(Console.WindowWidth / 2 - sizeStar.Body.Size.X / 2, Console.WindowHeight / 2 - sizeStar.Body.Size.Y/2));
         GameObjects.Add(star);
     }
     #endregion
