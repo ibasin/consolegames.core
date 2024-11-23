@@ -1,10 +1,12 @@
-﻿namespace Y3Demo
+﻿namespace Y3Demo;
+
+public class Program
 {
-    internal class Program
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-        }
+        Console.OutputEncoding = System.Text.Encoding.Unicode;
+        new StarGame().Run();
+
+        //Console.WriteLine("ᗕ0ᗒ");
     }
 }
