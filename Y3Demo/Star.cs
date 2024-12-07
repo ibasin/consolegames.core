@@ -14,12 +14,15 @@ public class Star : TangibleGameObject
         //  ᗐ
         Body = new Sprite();
 
+        //Line 1
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), 'ᗑ', ConsoleColor.Gray));
         
+        //Line 2
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), 'ᗕ', ConsoleColor.Gray));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '0', ConsoleColor.Blue));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), 'ᗒ', ConsoleColor.Gray));
 
+        //Line 3
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), 'ᗐ', ConsoleColor.Gray));
     }
     #endregion
@@ -28,29 +31,16 @@ public class Star : TangibleGameObject
     public override void Update()
     {
         var key = Game.KeyboardManager.ReadKey();
-        Point newLocation;
         if (key != null)
         {
-            if (key.Value.Key == ConsoleKey.RightArrow)
-            {
-                newLocation = Location.Move(DirectionEnum.Right);
-                if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
-            }
-            else if (key.Value.Key == ConsoleKey.LeftArrow)
-            {
-                newLocation = Location.Move(DirectionEnum.Left);
-                if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
-            }
-            else if (key.Value.Key == ConsoleKey.UpArrow)
-            {
-                newLocation = Location.Move(DirectionEnum.Up);
-                if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
-            }
-            else if (key.Value.Key == ConsoleKey.DownArrow)
-            {
-                newLocation = Location.Move(DirectionEnum.Down);
-                if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
-            }
+            var newLocation = Location;
+
+            if (key.Value.Key == ConsoleKey.RightArrow) newLocation = Location.Move(DirectionEnum.Right);
+            if (key.Value.Key == ConsoleKey.LeftArrow) newLocation = Location.Move(DirectionEnum.Left);
+            if (key.Value.Key == ConsoleKey.UpArrow) newLocation = Location.Move(DirectionEnum.Up);
+            if (key.Value.Key == ConsoleKey.DownArrow) newLocation = Location.Move(DirectionEnum.Down);
+
+            if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
         }
     }
     public override void Draw()
