@@ -14,6 +14,15 @@
             if (key != null) KeyBuffer.RemoveAt(0);
             return key;
         }
+        public int ClearBuffer()
+        {
+            var counter = 0;
+            while (Game.KeyboardManager.ReadKey() != null)
+            {
+                counter++;
+            }
+            return counter;
+        }
         #endregion
 
         #region Overrides

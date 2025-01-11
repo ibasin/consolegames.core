@@ -42,6 +42,28 @@ public class Star : TangibleGameObject
 
             if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
         }
+        Game.KeyboardManager.ClearBuffer();
+
+        //this version is when you want to process all keypresses 
+        //while (true)
+        //{
+        //    var key = Game.KeyboardManager.ReadKey();
+        //    if (key != null)
+        //    {
+        //        var newLocation = Location;
+
+        //        if (key.Value.Key == ConsoleKey.RightArrow) newLocation = Location.Move(DirectionEnum.Right);
+        //        if (key.Value.Key == ConsoleKey.LeftArrow) newLocation = Location.Move(DirectionEnum.Left);
+        //        if (key.Value.Key == ConsoleKey.UpArrow) newLocation = Location.Move(DirectionEnum.Up);
+        //        if (key.Value.Key == ConsoleKey.DownArrow) newLocation = Location.Move(DirectionEnum.Down);
+
+        //        if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
+        //    }
+        //    else
+        //    {
+        //        break;
+        //    }
+        //}
     }
     public override void Draw()
     {

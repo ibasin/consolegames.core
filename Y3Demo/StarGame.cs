@@ -4,7 +4,7 @@ namespace Y3Demo;
 
 public class StarGame : Game
 {
-    #region Constrcutors
+    #region Constructors
     public StarGame()
     {
         var sizeStar = new Star(Point.Zero);
