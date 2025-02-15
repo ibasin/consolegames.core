@@ -15,7 +15,7 @@ namespace Bomber
         }
         #endregion
         
-        #region Overrdies
+        #region Overrides
         public override void Update()
         {
             Vy += G;

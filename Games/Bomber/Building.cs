@@ -14,7 +14,7 @@ namespace Bomber
         }
         #endregion
         
-        #region Overrdies
+        #region Overrides
         public override void Update()
         {
            //do nothing

@@ -55,7 +55,7 @@
         }
         #endregion
 
-        #region Overrdies
+        #region Overrides
         public override string ToString()
         {
             return $"({X},{Y})";
