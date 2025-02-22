@@ -23,7 +23,10 @@ public class SpaceInvadersGame : Game
     #endregion
 
     #region Overrides
-    public static SpaceInvadersGame? Current { get; private set; }
     public override string Name => "Space Invaders 2";
+    #endregion
+
+    #region Properties
+    public static SpaceInvadersGame? Current { get; private set; }
     #endregion
 }

@@ -47,7 +47,7 @@ public class PlayerShip : TangibleGameObject
                 SpaceInvadersGame.Current!.GameObjects.Add(missile1);
 
                 var missile2 = new Missile(Location.Move(DirectionEnum.Down).Move(DirectionEnum.Right, 4), DirectionEnum.Up);
-                SpaceInvadersGame.Current!.GameObjects.Add(missile2);
+                SpaceInvadersGame.Current.GameObjects.Add(missile2);
 
                 MissileCooldown = 4;
             }
