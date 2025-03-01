@@ -31,7 +31,16 @@ public class EnemyShip : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        
+        var random = Random.Shared.Next(150) + 1;
+
+        Point location = Location;
+        if (random > 0 && random <= 5) location = location.Move(DirectionEnum.Up);
+        if (random > 5 && random <= 25) location = location.Move(DirectionEnum.Down);
+        if (random > 25 && random <= 50) location = location.Move(DirectionEnum.Left);
+        if (random > 50 && random <= 75) location = location.Move(DirectionEnum.Right);
+        if (random > 75 && random <= 150) location = location; //stay in place
+
+        if (Body.IsFullyValidAtLocation(location)) Location = location;
     }
     public override void Draw()
     {

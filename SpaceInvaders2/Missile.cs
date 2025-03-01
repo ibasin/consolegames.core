@@ -39,6 +39,7 @@ public class Missile : TangibleGameObject
                 {
                     ToDelete = true;
                     enemy.ToDelete = true;
+                    EnemySpawner.EnemiesCount--;
                 }
             }
         }

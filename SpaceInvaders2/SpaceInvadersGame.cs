@@ -13,12 +13,12 @@ public class SpaceInvadersGame : Game
 
         var playerShip = new PlayerShip(Point.Zero);
         playerShip.Location = new Point(Console.WindowWidth / 2 - playerShip.Body.Size.X / 2, Console.WindowHeight - playerShip.Body.Size.Y - 2);
-
-        var enemyShip = new EnemyShip(Point.Zero);
-        enemyShip.Location = new Point(Console.WindowWidth / 2 - playerShip.Body.Size.X / 2, 2);
-
         GameObjects.Add(playerShip);
-        GameObjects.Add(enemyShip);
+
+        var enemySpawner = new EnemySpawner();
+        GameObjects.Add(enemySpawner);
+
+        //IterationSleep = 250;
     }
     #endregion
 
