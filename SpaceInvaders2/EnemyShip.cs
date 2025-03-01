@@ -38,7 +38,7 @@ public class EnemyShip : TangibleGameObject
         if (random > 5 && random <= 25) location = location.Move(DirectionEnum.Down);
         if (random > 25 && random <= 50) location = location.Move(DirectionEnum.Left);
         if (random > 50 && random <= 75) location = location.Move(DirectionEnum.Right);
-        if (random > 75 && random <= 150) location = location; //stay in place
+        //if (random > 75 && random <= 150) location = location; //stay in place
 
         if (Body.IsFullyValidAtLocation(location)) Location = location;
     }
