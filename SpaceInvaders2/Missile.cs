@@ -1,4 +1,5 @@
 ﻿using LvivPK01GameEngine;
+using System;
 
 namespace SpaceInvaders2;
 
@@ -40,20 +41,30 @@ public class Missile : TangibleGameObject
                     ToDelete = true;
                     enemy.ToDelete = true;
                     EnemySpawner.EnemiesCount--;
+                    ScoreKeeper.DeadEnemiesCount++;
+                }
+            }
+
+            if (gameObject is PlayerShip)
+            {
+                var player = (PlayerShip)gameObject;
+                if (player.Body.IsCollidingAtLocation(player.Location, Location))
+                {
+                    throw new GameOverException($"You got shot by an enemy missile! Score {ScoreKeeper.DeadEnemiesCount}");
                 }
             }
         }
     }
     public override void Draw()
     {
-        Location.SetCursorPosition();
+        Location.CorrectViolations().SetCursorPosition();
         Console.ForegroundColor = ConsoleColor.White;
         Console.BackgroundColor = ConsoleColor.Black;
         Console.Write("|");
     }
     public override void Erase()
     {
-        Location.SetCursorPosition();
+        Location.CorrectViolations().SetCursorPosition();
         Console.BackgroundColor = ConsoleColor.Black;
         Console.Write(" ");
     }

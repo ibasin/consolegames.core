@@ -31,6 +31,17 @@ public class EnemyShip : TangibleGameObject
     #region Overrides
     public override void Update()
     {
+        MissileCooldown--;
+        if (MissileCooldown < 0) MissileCooldown = 0;
+
+        if (MissileCooldown == 0 && Random.Shared.Next(100) <= 4)
+        {
+            var missile = new Missile(Location.Move(DirectionEnum.Down, 4).Move(DirectionEnum.Right, 2), DirectionEnum.Down);
+            SpaceInvadersGame.Current!.GameObjects.Add(missile);
+
+            MissileCooldown = 4;
+        }
+
         var random = Random.Shared.Next(150) + 1;
 
         Point location = Location;
@@ -40,7 +51,35 @@ public class EnemyShip : TangibleGameObject
         if (random > 50 && random <= 75) location = location.Move(DirectionEnum.Right);
         //if (random > 75 && random <= 150) location = location; //stay in place
 
+        if (location.Move(DirectionEnum.Down, 2).Violations.YPlusViolation) throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}");
+
         if (Body.IsFullyValidAtLocation(location)) Location = location;
+        
+        foreach (var gameObject in SpaceInvadersGame.Current!.GameObjects)
+        {
+            if (gameObject is EnemyShip && !ReferenceEquals(this, gameObject))
+            {
+                var otherEnemy = (EnemyShip)gameObject;
+                if (otherEnemy.Body.IsCollidingAtLocation(otherEnemy.Location, Body, Location))
+                {
+                    ToDelete = true;
+                    otherEnemy.ToDelete = true;
+                    EnemySpawner.EnemiesCount -= 2;
+                    ScoreKeeper.DeadEnemiesCount += 2;
+                }
+            }
+
+            if (gameObject is PlayerShip)
+            {
+                var player = (PlayerShip)gameObject;
+                if (player.Body.IsCollidingAtLocation(player.Location, Body, Location))
+                {
+                    ScoreKeeper.DeadEnemiesCount++;
+                    throw new GameOverException($"You collided with an enemy! Score {ScoreKeeper.DeadEnemiesCount}");
+                }
+            }
+        }
+
     }
     public override void Draw()
     {

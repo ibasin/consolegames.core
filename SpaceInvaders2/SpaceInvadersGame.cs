@@ -18,6 +18,9 @@ public class SpaceInvadersGame : Game
         var enemySpawner = new EnemySpawner();
         GameObjects.Add(enemySpawner);
 
+        var scoreKeeper = new ScoreKeeper();
+        GameObjects.Add(scoreKeeper);
+
         //IterationSleep = 250;
     }
     #endregion
