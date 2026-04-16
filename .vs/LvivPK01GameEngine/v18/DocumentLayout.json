@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Projects\\consolegames.core\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|c:\\projects\\consolegames.core\\raylibgames\\spaceinvaders3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|solutionrelative:raylibgames\\spaceinvaders3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|c:\\projects\\consolegames.core\\raylibgames\\spaceinvaders3\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|solutionrelative:raylibgames\\spaceinvaders3\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|c:\\projects\\consolegames.core\\raylibgames\\spaceinvaders3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|solutionrelative:raylibgames\\spaceinvaders3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BC2743FF-883C-E5F7-9C26-B2F05F944BC0}|Games\\Y3Demo\\Y3Demo.csproj|c:\\projects\\consolegames.core\\games\\y3demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -118,7 +118,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
@@ -200,26 +200,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "SpaceInvadersGame.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\RayLibGames\\SpaceInvaders3\\SpaceInvadersGame.cs",
               "RelativeDocumentMoniker": "RayLibGames\\SpaceInvaders3\\SpaceInvadersGame.cs",
               "ToolTip": "C:\\Projects\\consolegames.core\\RayLibGames\\SpaceInvaders3\\SpaceInvadersGame.cs",
               "RelativeToolTip": "RayLibGames\\SpaceInvaders3\\SpaceInvadersGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-16T22:47:29.838Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\RayLibGames\\SpaceInvaders3\\Program.cs",
               "RelativeDocumentMoniker": "RayLibGames\\SpaceInvaders3\\Program.cs",
               "ToolTip": "C:\\Projects\\consolegames.core\\RayLibGames\\SpaceInvaders3\\Program.cs",
               "RelativeToolTip": "RayLibGames\\SpaceInvaders3\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-16T22:49:14.76Z",
               "EditorCaption": ""
