@@ -8,7 +8,7 @@ public class DragonFly : TangibleGameObject
     public DragonFly(Point location)
     {
         Location = location;
-        Body = new Sprite();
+        Body = new ConsoleSprite();
 
         var wingColor = ConsoleColor.Gray;
         var bodyColor = ConsoleColor.Green;
@@ -85,6 +85,6 @@ public class DragonFly : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
     #endregion
 }

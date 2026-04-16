@@ -13,24 +13,24 @@ public class Player : TangibleGameObject
         // "
         var foreground = ConsoleColor.Red;
         var background = ConsoleColor.Black;
-        RightBody = new Sprite();
+        RightBody = new ConsoleSprite();
         RightBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), '0', foreground, background));
         RightBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '▇', foreground, background));
         RightBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), '"', foreground, background));
 
-        LeftBody = new Sprite();
+        LeftBody = new ConsoleSprite();
         LeftBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), '0', foreground, background));
         LeftBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '▇', foreground, background));
         LeftBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), '"', foreground, background));
 
-        DownBody = new Sprite();
+        DownBody = new ConsoleSprite();
         DownBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), '0', foreground, background));
         DownBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '{', foreground, background));
         DownBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '▇', foreground, background));
         DownBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), '}', foreground, background));
         DownBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), '"', foreground, background));
 
-        UpBody = new Sprite();
+        UpBody = new ConsoleSprite();
         UpBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), 'O', foreground, background));
         UpBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '{', foreground, background));
         UpBody.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '▇', foreground, background));
@@ -103,11 +103,11 @@ public class Player : TangibleGameObject
     #endregion
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; set; }
-    public Sprite UpBody { get; }
-    public Sprite DownBody { get; }
-    public Sprite RightBody { get; }
-    public Sprite LeftBody { get; }
+    public ConsoleSprite Body { get; set; }
+    public ConsoleSprite UpBody { get; }
+    public ConsoleSprite DownBody { get; }
+    public ConsoleSprite RightBody { get; }
+    public ConsoleSprite LeftBody { get; }
     public DirectionEnum Direction { get; set; }
     protected int Cooldown { get; set; }
     #endregion

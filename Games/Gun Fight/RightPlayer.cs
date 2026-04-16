@@ -9,7 +9,7 @@ public class RightPlayer : TangibleGameObject
     {
         Location = location;
 
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), ' ', ConsoleColor.Black, ConsoleColor.Yellow));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', ConsoleColor.Black, ConsoleColor.Yellow));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', ConsoleColor.Black, ConsoleColor.Yellow));
@@ -74,7 +74,7 @@ public class RightPlayer : TangibleGameObject
     
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
         
     protected int Cooldown { get; set; }
     #endregion

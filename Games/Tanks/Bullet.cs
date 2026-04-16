@@ -9,7 +9,7 @@ public class Bullet : TangibleGameObject
     {
         Location = location;
 
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0,0), '-', ConsoleColor.Red));
     }
     #endregion
@@ -32,6 +32,6 @@ public class Bullet : TangibleGameObject
 
     #region Properties
     protected Point Location { get; set; }
-    protected Sprite Body { get; }
+    protected ConsoleSprite Body { get; }
     #endregion
 }

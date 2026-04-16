@@ -9,7 +9,7 @@ public class Escapest : TangibleGameObject
     public Escapest()
     {
         Location = new Point(25, 0);
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(Point.Zero, '@', ConsoleColor.White));
         Velocity = 0;
     }
@@ -77,7 +77,7 @@ public class Escapest : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
     protected int Velocity { get; set; }
     protected int Acceleration => 1;
     protected int SleepCount { get; set; }

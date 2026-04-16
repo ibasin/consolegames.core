@@ -10,7 +10,7 @@ public class Electrode : InanimateEnemy
         Location = location;
 
         // #
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '#', ConsoleColor.Red));
     }
 
@@ -58,7 +58,7 @@ public class Electrode : InanimateEnemy
 
     #region Properties
     public Point Location { get; private set; }
-    public Sprite Body { get; set; }
+    public ConsoleSprite Body { get; set; }
 
     protected bool HasBeenDrawn { get; set; }
     #endregion

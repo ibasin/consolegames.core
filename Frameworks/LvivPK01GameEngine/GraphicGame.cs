@@ -1,0 +1,24 @@
+﻿using Raylib_cs;
+
+namespace LvivPK01GameEngine;
+
+public abstract class GraphicGame : Game
+{
+    #region Constructors
+    protected GraphicGame(string name, int width, int height) : base(name)
+    {
+        WindowWidth = width;
+        WindowHeight = height;
+        Raylib.InitWindow(width, height, name);
+    }
+    #endregion
+
+    #region Overrides
+    public override void Dispose()
+    {
+        Raylib.CloseWindow();
+    }
+    public override int WindowWidth { get; }
+    public override int WindowHeight { get; }
+    #endregion
+}

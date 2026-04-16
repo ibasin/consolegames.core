@@ -9,7 +9,7 @@ public class Frog : TangibleGameObject
     {
         Location = location;
 
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1,0), '*', ConsoleColor.Black, ConsoleColor.DarkGreen));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '*', ConsoleColor.Black, ConsoleColor.DarkGreen));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 2), '*', ConsoleColor.Black, ConsoleColor.DarkGreen));
@@ -69,7 +69,7 @@ public class Frog : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; set; }
+    public ConsoleSprite Body { get; set; }
 
     protected int Cooldown { get; set; }
     #endregion

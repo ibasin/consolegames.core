@@ -9,7 +9,7 @@ public class Cursor : TangibleGameObject
     {
         Location = Point.Zero;
 
-        CursorSprite = new Sprite();
+        CursorSprite = new ConsoleSprite();
         CursorSprite.PointsWithCharAndColor.Add(new PointWithCharAndColor(Point.Zero, 'C', ConsoleColor.White, ConsoleColor.Green));
     }
     #endregion
@@ -104,6 +104,6 @@ public class Cursor : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite CursorSprite { get; }
+    public ConsoleSprite CursorSprite { get; }
     #endregion
 }

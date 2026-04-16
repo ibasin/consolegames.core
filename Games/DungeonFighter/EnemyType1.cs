@@ -8,7 +8,7 @@ public class EnemyType1 : TangibleGameObject
     public EnemyType1(Point location) 
     {
         Location = location;
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '0', ConsoleColor.Yellow));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '"', ConsoleColor.Red));
 
@@ -59,6 +59,6 @@ public class EnemyType1 : TangibleGameObject
     #region Properties
     protected int Cooldown { get; set; } = 8;
     public Point Location { get; set; }
-    public Sprite Body { get; set; }
+    public ConsoleSprite Body { get; set; }
     #endregion
 }

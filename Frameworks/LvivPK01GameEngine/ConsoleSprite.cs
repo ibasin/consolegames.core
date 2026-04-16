@@ -1,6 +1,6 @@
 ﻿namespace LvivPK01GameEngine;
 
-public class Sprite
+public class ConsoleSprite
 {
     #region EmbeddedType
     public enum ConsumptionConflictResolutionEnum
@@ -10,7 +10,7 @@ public class Sprite
     #endregion
 
     #region Methods
-    public void ConsumeOtherSprite(Point myLocation, Sprite other, Point otherLocation, ConsumptionConflictResolutionEnum resolution = ConsumptionConflictResolutionEnum.ThrowException)
+    public void ConsumeOtherSprite(Point myLocation, ConsoleSprite other, Point otherLocation, ConsumptionConflictResolutionEnum resolution = ConsumptionConflictResolutionEnum.ThrowException)
     {
         var locationDelta = myLocation - otherLocation;
         foreach (var otherPointWithCharAndColor in other.PointsWithCharAndColor)
@@ -86,7 +86,7 @@ public class Sprite
         }
         return false;
     }
-    public bool IsCollidingAtLocation(Point myLocation, Sprite otherSprite, Point otherSpriteLocation)
+    public bool IsCollidingAtLocation(Point myLocation, ConsoleSprite otherSprite, Point otherSpriteLocation)
     {
         foreach (var myPointWithCharAndColor in PointsWithCharAndColor)
         {
@@ -125,4 +125,29 @@ public class Sprite
     #region Properties
     public List<PointWithCharAndColor> PointsWithCharAndColor { get; protected set; } = new();
     #endregion
+}
+
+public class GraphicSprite
+{
+    public bool Draw(Point location)
+    {
+        var result = true;
+        foreach (var pointWithCharAndColor in PointsWithCharAndColor)
+        {
+            var pointResult = pointWithCharAndColor.Draw(location);
+            result &= pointResult;
+        }
+        return result;
+    }
+    public bool Erase(Point location, ConsoleColor bgColor)
+    {
+        var result = true;
+        foreach (var pointWithCharAndColor in PointsWithCharAndColor)
+        {
+            var pointResult = pointWithCharAndColor.Erase(location, bgColor);
+            result &= pointResult;
+        }
+        return result;
+    }
+
 }

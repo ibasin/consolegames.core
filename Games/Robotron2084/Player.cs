@@ -12,7 +12,7 @@ public class Player : TangibleGameObject
         //  0
         // /O\ 
         // / \  ᐱ 
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), '0', ConsoleColor.Red));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '/', ConsoleColor.Red));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), 'O', ConsoleColor.White));
@@ -137,6 +137,6 @@ public class Player : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
     #endregion
 }

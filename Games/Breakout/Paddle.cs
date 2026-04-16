@@ -7,8 +7,8 @@ public class Paddle : TangibleGameObject
     #region Constructors
     public Paddle(Point location)
     {
-        //Sprite
-        Body = new Sprite();
+        //ConsoleSprite
+        Body = new ConsoleSprite();
 
         //Do not forget to update HalfWidth property when changing the size of the paddle
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(Point.Zero, ' ', ConsoleColor.Black, ConsoleColor.Cyan));
@@ -88,7 +88,7 @@ public class Paddle : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
     public static int HalfWidth => 5;
     #endregion
 }

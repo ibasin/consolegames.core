@@ -14,7 +14,7 @@ public class Asteroid : TangibleGameObject
         VX = 0.5;
         VY = -1;
 
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '*', ConsoleColor.Black, ConsoleColor.White));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '*', ConsoleColor.Black, ConsoleColor.White));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 2), '*', ConsoleColor.Black, ConsoleColor.Gray));
@@ -75,7 +75,7 @@ public class Asteroid : TangibleGameObject
            
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
 
     public double X { get; set; }
     public double Y { get; set; }

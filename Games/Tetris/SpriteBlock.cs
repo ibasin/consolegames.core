@@ -2,7 +2,7 @@
 
 namespace Tetris;
 
-public class SpriteBlock : Sprite 
+public class SpriteBlock : ConsoleSprite 
 {
     #region Methods
     public int CountFullLines()

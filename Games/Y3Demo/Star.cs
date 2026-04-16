@@ -12,7 +12,7 @@ public class Star : TangibleGameObject
         //  ᗑ
         // ᗕ0ᗒ
         //  ᗐ
-        Body = new Sprite();
+        Body = new ConsoleSprite();
 
         //Line 1
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), 'ᗑ', ConsoleColor.Gray));
@@ -78,6 +78,6 @@ public class Star : TangibleGameObject
     #region Properties
     public Point Location { get; set; }
 
-    public Sprite Body { get; set; }
+    public ConsoleSprite Body { get; set; }
     #endregion
 }

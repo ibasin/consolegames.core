@@ -38,7 +38,7 @@ public class Flag : TangibleGameObject
 
     #region Properties
     public Point Location { get; }
-    public Sprite FlagSprite { get; } = new();
+    public ConsoleSprite FlagSprite { get; } = new();
     public bool FirstDraw { get; set; } = true;
     #endregion
 }

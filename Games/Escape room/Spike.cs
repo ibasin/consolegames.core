@@ -6,7 +6,7 @@ internal class Spike : TangibleGameObject
 {
     public Spike(int height, int xLocation)
     {
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Height = height;
         for (int i = 0; i < height - 1; i++)
         {
@@ -42,7 +42,7 @@ internal class Spike : TangibleGameObject
 
     #region 
     protected Point Location { get; set; }
-    protected Sprite Body { get; }
+    protected ConsoleSprite Body { get; }
     protected int Height { get;  }
     #endregion
 }

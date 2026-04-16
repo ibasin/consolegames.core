@@ -36,6 +36,6 @@ public abstract class BigInsect : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public abstract Sprite Body { get; }
+    public abstract ConsoleSprite Body { get; }
     #endregion
 }

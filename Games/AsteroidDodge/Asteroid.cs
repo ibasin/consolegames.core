@@ -8,7 +8,7 @@ public class Asteroid : TangibleGameObject
     public Asteroid(Point location) 
     {
         Location = location;
-        MySprite = new Sprite();
+        MySprite = new ConsoleSprite();
         MySprite.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), ' ', ConsoleColor.Black, ConsoleColor.Gray));
     }
     #endregion
@@ -35,6 +35,6 @@ public class Asteroid : TangibleGameObject
 
     #region Properties
     protected Point Location { get; set; }
-    protected Sprite MySprite { get; }
+    protected ConsoleSprite MySprite { get; }
     #endregion
 }

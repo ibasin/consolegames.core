@@ -65,7 +65,7 @@ public class Score : TangibleGameObject
     #endregion
 
     #region Properties
-    public Sprite FlagSprite { get; } = new();
+    public ConsoleSprite FlagSprite { get; } = new();
     public Point Location { get; }
     #endregion
 }

@@ -7,8 +7,8 @@ public class Ship : TangibleGameObject
     #region Constructors
     public Ship(Point location)
     {
-        #region Sprite
-        MySprite = new Sprite();
+        #region ConsoleSprite
+        MySprite = new ConsoleSprite();
 
         //Body
         MySprite.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', ConsoleColor.White, ConsoleColor.White));
@@ -75,7 +75,7 @@ public class Ship : TangibleGameObject
 
     #region Properties
     public Point Location { get; protected set; }
-    public Sprite MySprite { get; }
+    public ConsoleSprite MySprite { get; }
     protected bool ShipMovedThisIteration { get; set; }
     protected bool FirstIteration { get; set; } = true;
     #endregion

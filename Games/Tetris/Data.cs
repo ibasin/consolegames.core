@@ -7,34 +7,34 @@ public static class Data
     #region Constructors
     static Data()
     {
-        Shapes = new Sprite[NumOfShapes, 4];
+        Shapes = new ConsoleSprite[NumOfShapes, 4];
 
         #region Line
         {
             const ConsoleColor lineColor = ConsoleColor.Blue;
 
-            var line0 = new Sprite();
+            var line0 = new ConsoleSprite();
             line0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', lineColor, lineColor));
             line0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', lineColor, lineColor));
             line0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', lineColor, lineColor));
             line0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 3), ' ', lineColor, lineColor));
             Shapes[0, 0] = line0;
 
-            var line1 = new Sprite();
+            var line1 = new ConsoleSprite();
             line1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', lineColor, lineColor));
             line1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', lineColor, lineColor));
             line1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', lineColor, lineColor));
             line1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(3, 1), ' ', lineColor, lineColor));
             Shapes[0, 1] = line1;
 
-            var line2 = new Sprite();
+            var line2 = new ConsoleSprite();
             line2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), ' ', lineColor, lineColor));
             line2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', lineColor, lineColor));
             line2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), ' ', lineColor, lineColor));
             line2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 3), ' ', lineColor, lineColor));
             Shapes[0, 2] = line2;
 
-            var line3 = new Sprite();
+            var line3 = new ConsoleSprite();
             line3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', lineColor, lineColor));
             line3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', lineColor, lineColor));
             line3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', lineColor, lineColor));
@@ -47,28 +47,28 @@ public static class Data
         {
             const ConsoleColor squareColor = ConsoleColor.Cyan;
 
-            var square0 = new Sprite();
+            var square0 = new ConsoleSprite();
             square0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', squareColor, squareColor));
             square0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', squareColor, squareColor));
             square0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', squareColor, squareColor));
             square0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), ' ', squareColor, squareColor));
             Shapes[1, 0] = square0;
 
-            var square1 = new Sprite();
+            var square1 = new ConsoleSprite();
             square1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', squareColor, squareColor));
             square1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', squareColor, squareColor));
             square1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', squareColor, squareColor));
             square1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), ' ', squareColor, squareColor));
             Shapes[1, 1] = square1;
 
-            var square2 = new Sprite();
+            var square2 = new ConsoleSprite();
             square2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', squareColor, squareColor));
             square2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', squareColor, squareColor));
             square2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', squareColor, squareColor));
             square2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), ' ', squareColor, squareColor));
             Shapes[1, 2] = square2;
 
-            var square3 = new Sprite();
+            var square3 = new ConsoleSprite();
             square3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', squareColor, squareColor));
             square3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', squareColor, squareColor));
             square3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', squareColor, squareColor));
@@ -81,28 +81,28 @@ public static class Data
         {
             const ConsoleColor lShapeColor = ConsoleColor.Red;
 
-            var lShape0 = new Sprite();
+            var lShape0 = new ConsoleSprite();
             lShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), ' ', lShapeColor, lShapeColor));
             lShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', lShapeColor, lShapeColor));
             lShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', lShapeColor, lShapeColor));
             lShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', lShapeColor, lShapeColor));
             Shapes[2, 0] = lShape0;
 
-            var lShape1 = new Sprite();
+            var lShape1 = new ConsoleSprite();
             lShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', lShapeColor, lShapeColor));
             lShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', lShapeColor, lShapeColor));
             lShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', lShapeColor, lShapeColor));
             lShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), ' ', lShapeColor, lShapeColor));
             Shapes[2, 1] = lShape1;
 
-            var lShape2 = new Sprite();
+            var lShape2 = new ConsoleSprite();
             lShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', lShapeColor, lShapeColor));
             lShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', lShapeColor, lShapeColor));
             lShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', lShapeColor, lShapeColor));
             lShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), ' ', lShapeColor, lShapeColor));
             Shapes[2, 2] = lShape2;
 
-            var lShape3 = new Sprite();
+            var lShape3 = new ConsoleSprite();
             lShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', lShapeColor, lShapeColor));
             lShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', lShapeColor, lShapeColor));
             lShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', lShapeColor, lShapeColor));
@@ -115,28 +115,28 @@ public static class Data
         {
             const ConsoleColor jShapeColor = ConsoleColor.Green;
 
-            var jShape0 = new Sprite();
+            var jShape0 = new ConsoleSprite();
             jShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', jShapeColor, jShapeColor));
             jShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', jShapeColor, jShapeColor));
             jShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', jShapeColor, jShapeColor));
             jShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), ' ', jShapeColor, jShapeColor));
             Shapes[3, 0] = jShape0;
 
-            var jShape1 = new Sprite();
+            var jShape1 = new ConsoleSprite();
             jShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', jShapeColor, jShapeColor));
             jShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', jShapeColor, jShapeColor));
             jShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', jShapeColor, jShapeColor));
             jShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), ' ', jShapeColor, jShapeColor));
             Shapes[3, 1] = jShape1;
 
-            var jShape2 = new Sprite();
+            var jShape2 = new ConsoleSprite();
             jShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', jShapeColor, jShapeColor));
             jShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', jShapeColor, jShapeColor));
             jShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', jShapeColor, jShapeColor));
             jShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 2), ' ', jShapeColor, jShapeColor));
             Shapes[3, 2] = jShape2;
 
-            var jShape3 = new Sprite();
+            var jShape3 = new ConsoleSprite();
             jShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), ' ', jShapeColor, jShapeColor));
             jShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', jShapeColor, jShapeColor));
             jShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', jShapeColor, jShapeColor));
@@ -149,28 +149,28 @@ public static class Data
         {
             const ConsoleColor tShapeColor = ConsoleColor.Magenta;
 
-            var tShape0 = new Sprite();
+            var tShape0 = new ConsoleSprite();
             tShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', tShapeColor, tShapeColor));
             tShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', tShapeColor, tShapeColor));
             tShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', tShapeColor, tShapeColor));
             tShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', tShapeColor, tShapeColor));
             Shapes[4, 0] = tShape0;
 
-            var tShape1 = new Sprite();
+            var tShape1 = new ConsoleSprite();
             tShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', tShapeColor, tShapeColor));
             tShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', tShapeColor, tShapeColor));
             tShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', tShapeColor, tShapeColor));
             tShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', tShapeColor, tShapeColor));
             Shapes[4, 1] = tShape1;
 
-            var tShape2 = new Sprite();
+            var tShape2 = new ConsoleSprite();
             tShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', tShapeColor, tShapeColor));
             tShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', tShapeColor, tShapeColor));
             tShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', tShapeColor, tShapeColor));
             tShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', tShapeColor, tShapeColor));
             Shapes[4, 2] = tShape2;
 
-            var tShape3 = new Sprite();
+            var tShape3 = new ConsoleSprite();
             tShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', tShapeColor, tShapeColor));
             tShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', tShapeColor, tShapeColor));
             tShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', tShapeColor, tShapeColor));
@@ -183,28 +183,28 @@ public static class Data
         {
             const ConsoleColor zShapeColor = ConsoleColor.White;
 
-            var zShape0 = new Sprite();
+            var zShape0 = new ConsoleSprite();
             zShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', zShapeColor, zShapeColor));
             zShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', zShapeColor, zShapeColor));
             zShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', zShapeColor, zShapeColor));
             zShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 2), ' ', zShapeColor, zShapeColor));
             Shapes[5, 0] = zShape0;
 
-            var zShape1 = new Sprite();
+            var zShape1 = new ConsoleSprite();
             zShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), ' ', zShapeColor, zShapeColor));
             zShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', zShapeColor, zShapeColor));
             zShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', zShapeColor, zShapeColor));
             zShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', zShapeColor, zShapeColor));
             Shapes[5, 1] = zShape1;
 
-            var zShape2 = new Sprite();
+            var zShape2 = new ConsoleSprite();
             zShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), ' ', zShapeColor, zShapeColor));
             zShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', zShapeColor, zShapeColor));
             zShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', zShapeColor, zShapeColor));
             zShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', zShapeColor, zShapeColor));
             Shapes[5, 2] = zShape2;
 
-            var zShape3 = new Sprite();
+            var zShape3 = new ConsoleSprite();
             zShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', zShapeColor, zShapeColor));
             zShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', zShapeColor, zShapeColor));
             zShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', zShapeColor, zShapeColor));
@@ -217,28 +217,28 @@ public static class Data
         {
             const ConsoleColor sShapeColor = ConsoleColor.Yellow;
 
-            var sShape0 = new Sprite();
+            var sShape0 = new ConsoleSprite();
             sShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), ' ', sShapeColor, sShapeColor));
             sShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', sShapeColor, sShapeColor));
             sShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', sShapeColor, sShapeColor));
             sShape0.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), ' ', sShapeColor, sShapeColor));
             Shapes[6, 0] = sShape0;
 
-            var sShape1 = new Sprite();
+            var sShape1 = new ConsoleSprite();
             sShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', sShapeColor, sShapeColor));
             sShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), ' ', sShapeColor, sShapeColor));
             sShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), ' ', sShapeColor, sShapeColor));
             sShape1.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', sShapeColor, sShapeColor));
             Shapes[6, 1] = sShape1;
 
-            var sShape2 = new Sprite();
+            var sShape2 = new ConsoleSprite();
             sShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', sShapeColor, sShapeColor));
             sShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', sShapeColor, sShapeColor));
             sShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', sShapeColor, sShapeColor));
             sShape2.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), ' ', sShapeColor, sShapeColor));
             Shapes[6, 2] = sShape2;
 
-            var sShape3 = new Sprite();
+            var sShape3 = new ConsoleSprite();
             sShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), ' ', sShapeColor, sShapeColor));
             sShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', sShapeColor, sShapeColor));
             sShape3.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 2), ' ', sShapeColor, sShapeColor));
@@ -250,7 +250,7 @@ public static class Data
     #endregion
 
     #region Properties
-    public static Sprite[,] Shapes { get; }
+    public static ConsoleSprite[,] Shapes { get; }
     public const int NumOfShapes = 7;
     #endregion
 }

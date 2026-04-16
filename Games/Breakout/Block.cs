@@ -7,8 +7,8 @@ public class Block : TangibleGameObject
     #region Constructors
     public Block(Point location, int blockLevel)
     {
-        //Sprite
-        Body = new Sprite();
+        //ConsoleSprite
+        Body = new ConsoleSprite();
         BlockLevel = blockLevel;
         for (var y = 0; y < 3; y++)
         {
@@ -41,7 +41,7 @@ public class Block : TangibleGameObject
             else
             {
                 Newborn = 2;
-                var newSprite = new Sprite();
+                var newSprite = new ConsoleSprite();
                 foreach (var pointWithCharAndColor in Body.PointsWithCharAndColor)
                 {
                     var newPoint = new PointWithCharAndColor(
@@ -117,7 +117,7 @@ public class Block : TangibleGameObject
 
     #region Properties
     public Point Location { get; }
-    public Sprite Body { get; protected set; }
+    public ConsoleSprite Body { get; protected set; }
     public int BlockLevel { get; private set; }
 
     public int Newborn { get; protected set; } = 1;

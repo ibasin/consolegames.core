@@ -7,8 +7,8 @@ public class Tank : TangibleGameObject
     #region Constructors
     public Tank(Point location)
     {
-        #region Sprite
-        Body = new Sprite();
+        #region ConsoleSprite
+        Body = new ConsoleSprite();
 
         //Turret
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2,0), ' ', ConsoleColor.DarkGreen, ConsoleColor.DarkGreen));
@@ -89,7 +89,7 @@ public class Tank : TangibleGameObject
 
     #region Properties
     protected Point Location { get; set; }
-    protected Sprite Body { get; }
+    protected ConsoleSprite Body { get; }
 
     protected int CoolDownCounter { get; set; }
         

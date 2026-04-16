@@ -7,8 +7,8 @@ public class Bird : TangibleGameObject
     #region Constructors
     public Bird(Point location)
     {
-        #region Sprite
-        Body = new Sprite();
+        #region ConsoleSprite
+        Body = new ConsoleSprite();
         //body 
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 0), ' ', ConsoleColor.Yellow, ConsoleColor.Yellow));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), ' ', ConsoleColor.Yellow, ConsoleColor.Yellow));
@@ -53,7 +53,7 @@ public class Bird : TangibleGameObject
 
     #endregion
     public Point Location { get; protected set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
     public double VerticalSpeed { get; protected set; }
 
     public const double VerticalAccel = 0.2;

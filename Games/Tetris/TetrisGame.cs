@@ -16,7 +16,7 @@ public class TetrisGame : ConsoleGame
         BlockLocation = new Point((Console.WindowWidth - Width) / 2, 0);
 
         //Bottom sprite
-        Bottom = new Sprite();
+        Bottom = new ConsoleSprite();
         var bottomY = Console.WindowHeight - 1;
         for (var x = (Console.WindowWidth - Width) / 2; x <= (Console.WindowWidth + Width) / 2; x++)
         {
@@ -25,7 +25,7 @@ public class TetrisGame : ConsoleGame
         Primitives.DrawHorizontalLine(bottomY, (Console.WindowWidth - Width) / 2 - 1, (Console.WindowWidth + Width) / 2 + 1, 'O', ConsoleColor.Gray, ConsoleColor.Gray);
 
         //LeftWall
-        LeftWall = new Sprite();
+        LeftWall = new ConsoleSprite();
         for(var y = 0; y < bottomY; y++)
         {
             LeftWall.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point((Console.WindowWidth - Width) / 2 - 1, y), 'X', ConsoleColor.Black));
@@ -33,7 +33,7 @@ public class TetrisGame : ConsoleGame
         Primitives.DrawVerticalLine((Console.WindowWidth - Width) / 2 - 1, 0, bottomY, ' ', ConsoleColor.Gray, ConsoleColor.Gray);
 
         //Right Wall
-        RightWall = new Sprite();
+        RightWall = new ConsoleSprite();
         for (var y = 0; y < bottomY; y++)
         {
             RightWall.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point((Console.WindowWidth + Width) / 2 + 1, y), 'X', ConsoleColor.Black));
@@ -53,9 +53,9 @@ public class TetrisGame : ConsoleGame
     public SpriteBlock Block { get; set; }
     public Point BlockLocation { get; }
 
-    public Sprite LeftWall { get; set; }
-    public Sprite RightWall { get; set; }
-    public Sprite Bottom { get; set; }
+    public ConsoleSprite LeftWall { get; set; }
+    public ConsoleSprite RightWall { get; set; }
+    public ConsoleSprite Bottom { get; set; }
     #endregion
 
     #region Settings

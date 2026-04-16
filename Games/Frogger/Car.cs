@@ -7,8 +7,8 @@ public class Car : TangibleGameObject
     #region Constructors
     public Car(Point location)
     {
-        #region Sprite
-        MySprite = new Sprite();
+        #region ConsoleSprite
+        MySprite = new ConsoleSprite();
             
         //Body of the car
         MySprite.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), ' ', ConsoleColor.DarkRed, ConsoleColor.DarkRed));
@@ -57,7 +57,7 @@ public class Car : TangibleGameObject
 
     #region Properties
     protected Point Location { get; set; }
-    protected Sprite MySprite { get; set; }
+    protected ConsoleSprite MySprite { get; set; }
     public const int CarHeight = 3;
     #endregion
 }

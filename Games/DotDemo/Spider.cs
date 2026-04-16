@@ -7,7 +7,7 @@ public class Spider : BigInsect
     #region Constructors
     public Spider(Point location) : base(location)
     {
-        Body = new Sprite();
+        Body = new ConsoleSprite();
 
         var color = ConsoleColor.Cyan;
 
@@ -24,6 +24,6 @@ public class Spider : BigInsect
     #endregion
 
     #region Properties
-    public sealed override Sprite Body { get; }
+    public sealed override ConsoleSprite Body { get; }
     #endregion
 }

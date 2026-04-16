@@ -9,7 +9,7 @@ public class Obstacle : TangibleGameObject
     {
         Location = location;
 
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(Point.Zero, ' ', ConsoleColor.Red, ConsoleColor.DarkRed));
     }
     public static Obstacle CreateRandom()
@@ -44,7 +44,7 @@ public class Obstacle : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
 
     protected bool HasBeenDrawn { get; set; }
     #endregion

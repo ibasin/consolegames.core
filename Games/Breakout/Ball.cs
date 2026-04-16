@@ -7,8 +7,8 @@ public class Ball : TangibleGameObject
     #region Constructors
     public Ball(Point location)
     {
-        //Sprite
-        Body = new Sprite();
+        //ConsoleSprite
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(Point.Zero, ' ', ConsoleColor.Black, ConsoleColor.Red));
 
         //Location
@@ -81,7 +81,7 @@ public class Ball : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
 
     public double X { get; set; }
     public double Y { get; set; }

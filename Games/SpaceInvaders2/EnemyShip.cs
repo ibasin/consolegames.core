@@ -9,7 +9,7 @@ public class EnemyShip : TangibleGameObject
     {
         Location = location;
 
-        Body = new Sprite();
+        Body = new ConsoleSprite();
 
         //Line 0
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '<', ConsoleColor.Red));
@@ -93,7 +93,7 @@ public class EnemyShip : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
 
     protected int MissileCooldown { get; set; }
     #endregion

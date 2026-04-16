@@ -8,7 +8,7 @@ public class Plane : TangibleGameObject
     public Plane()
     {
         Location = Point.Zero;
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '@', ConsoleColor.Yellow));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 1), '@', ConsoleColor.Yellow));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), '@', ConsoleColor.Yellow));
@@ -44,6 +44,6 @@ public class Plane : TangibleGameObject
 
     #region Properties
     public Point Location { get; protected set; }
-    public Sprite Body { get; protected set; }
+    public ConsoleSprite Body { get; protected set; }
     #endregion
 }

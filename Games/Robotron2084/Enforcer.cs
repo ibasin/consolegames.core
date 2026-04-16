@@ -13,7 +13,7 @@ internal class Enforcer : AnimateEnemy
         // / \
         // -+-
           
-        Body = new Sprite();
+        Body = new ConsoleSprite();
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '/', ConsoleColor.White));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), '\\', ConsoleColor.White));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '-', ConsoleColor.White));
@@ -98,7 +98,7 @@ internal class Enforcer : AnimateEnemy
 
     #region Properties
     public Point Location { get; set; }
-    public Sprite Body { get; }
+    public ConsoleSprite Body { get; }
 
     public DirectionEnum CurrentDirection { get; set; }
     public int DirectionCooldown { get; set; }

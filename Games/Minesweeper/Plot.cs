@@ -320,7 +320,7 @@ public class Plot : TangibleGameObject
 
     #region Properties
     public Point Location { get; }
-    public Sprite PlotSprite { get; } = new();
+    public ConsoleSprite PlotSprite { get; } = new();
     public bool IsMine { get; set; }
     public bool IsMineAllowed { get; set; } = true;
     public bool IsDug { get; set; }

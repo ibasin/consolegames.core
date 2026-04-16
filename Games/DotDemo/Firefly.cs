@@ -7,7 +7,7 @@ public class Firefly : BigInsect
     #region Constructors
     public Firefly(Point location) : base(location)
     {
-        Body = new Sprite();
+        Body = new ConsoleSprite();
 
         var color = ConsoleColor.Yellow;
 
@@ -22,6 +22,6 @@ public class Firefly : BigInsect
     #endregion
 
     #region Properties
-    public sealed override Sprite Body { get; }
+    public sealed override ConsoleSprite Body { get; }
     #endregion
 }

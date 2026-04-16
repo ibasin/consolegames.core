@@ -43,13 +43,13 @@ public class Building : TangibleGameObject
     public ConsoleColor FgColor { get; }
     public ConsoleColor BgColor { get; }
 
-    public Sprite Body 
+    public ConsoleSprite Body 
     { 
         get
         {
             if (_body == null)
             {
-                _body = new Sprite();
+                _body = new ConsoleSprite();
                 for(var y = TopPoint.Y; y < Console.WindowHeight; y++)
                 {
                     _body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, y - TopPoint.Y), ' ', FgColor, BgColor));
@@ -58,7 +58,7 @@ public class Building : TangibleGameObject
             return _body;
         }
     }
-    public Sprite? _body;
+    public ConsoleSprite? _body;
 
     public int Height 
     { 

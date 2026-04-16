@@ -135,7 +135,7 @@ public class FallingShape : TangibleGameObject
     }
     private int _shapeOrientationIdx;
 
-    public Sprite Sprite => Data.Shapes[ShapeIdx, ShapeOrientationIdx];
+    public ConsoleSprite Sprite => Data.Shapes[ShapeIdx, ShapeOrientationIdx];
     protected int _iteration;
     #endregion
 }

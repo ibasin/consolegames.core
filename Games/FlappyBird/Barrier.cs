@@ -8,7 +8,7 @@ public class Barrier : TangibleGameObject
     public Barrier()
     {
         Location = Point.Zero;
-        Body = new Sprite();
+        Body = new ConsoleSprite();
 
         const int holeSize = 5;
         var topOfTheHole = ConsoleGame.Rnd.Next(2, Console.WindowHeight - 3 - holeSize);
@@ -45,7 +45,7 @@ public class Barrier : TangibleGameObject
 
     #region properties
     public Point Location { get; protected set; }
-    public Sprite Body { get; protected set; }
+    public ConsoleSprite Body { get; protected set; }
     #endregion
 
 }
