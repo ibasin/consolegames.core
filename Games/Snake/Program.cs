@@ -1,10 +1,9 @@
-﻿namespace Snake
+﻿namespace Snake;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new SnakeGame().Run();
-        }
+        new SnakeGame().Run();
     }
 }

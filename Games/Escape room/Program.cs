@@ -1,10 +1,9 @@
-﻿namespace Escape_room
+﻿namespace Escape_room;
+
+internal class Program
 {
-    internal class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new EscapeRoomGame().Run();
-        }
+        new EscapeRoomGame().Run();
     }
 }

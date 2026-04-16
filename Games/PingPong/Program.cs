@@ -1,10 +1,9 @@
-﻿namespace PingPong
+﻿namespace PingPong;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new PingPongGame().Run();
-        }
+        new PingPongGame().Run();
     }
 }

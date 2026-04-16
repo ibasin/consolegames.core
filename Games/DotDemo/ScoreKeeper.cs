@@ -1,17 +1,16 @@
 ﻿using LvivPK01GameEngine;
 
-namespace DotDemo
+namespace DotDemo;
+
+public class ScoreKeeper : GameObject
 {
-    public class ScoreKeeper : GameObject
+    #region Overrides
+    public override void Update()
     {
-        #region Overrides
-        public override void Update()
-        {
-            Console.ForegroundColor = ConsoleColor.DarkGray;
-            Console.BackgroundColor = ConsoleColor.Black;
-            Console.SetCursorPosition(0, 0);
-            Console.Write($"Score: {FlyDemoGame.Current!.Score}");
-        }
-        #endregion
+        Console.ForegroundColor = ConsoleColor.DarkGray;
+        Console.BackgroundColor = ConsoleColor.Black;
+        Console.SetCursorPosition(0, 0);
+        Console.Write($"Score: {FlyDemoGame.Current!.Score}");
     }
+    #endregion
 }

@@ -1,10 +1,9 @@
-﻿namespace Minesweeper
+﻿namespace Minesweeper;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new MinesweeperGame().Run();
-        }
+        new MinesweeperGame().Run();
     }
 }

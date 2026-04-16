@@ -1,10 +1,9 @@
-﻿namespace Tanks
+﻿namespace Tanks;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new TanksGame().Run();
-        }
+        new TanksGame().Run();
     }
 }

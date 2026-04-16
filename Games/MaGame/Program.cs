@@ -1,10 +1,9 @@
-﻿namespace Asteroids
+﻿namespace Asteroids;
+
+internal class Program
 {
-    internal class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new AsteroidGame().Run();
-        }
+        new AsteroidGame().Run();
     }
 }

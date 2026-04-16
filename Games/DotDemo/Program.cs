@@ -1,10 +1,9 @@
-﻿namespace DotDemo
+﻿namespace DotDemo;
+
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new FlyDemoGame().Run();
-        }
+        new FlyDemoGame().Run();
     }
 }

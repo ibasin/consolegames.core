@@ -1,24 +1,23 @@
 ﻿using LvivPK01GameEngine;
 
-namespace FlappyBird
+namespace FlappyBird;
+
+public class BarrierGenerator : GameObject
 {
-    public class BarrierGenerator : GameObject
+    #region Overrides
+    public override void Update()
     {
-        #region Overrides
-        public override void Update()
+        CoolDown--;
+        if (CoolDown <= 0) 
         {
-            CoolDown--;
-            if (CoolDown <= 0) 
-            {
-                FlappyBirdGame.Current!.GameObjects.Add(new Barrier());
+            FlappyBirdGame.Current!.GameObjects.Add(new Barrier());
 
-                CoolDown = 25;
-            }
+            CoolDown = 25;
         }
-        #endregion
-
-        #region Properties
-        protected int CoolDown { get; set; }
-        #endregion
     }
+    #endregion
+
+    #region Properties
+    protected int CoolDown { get; set; }
+    #endregion
 }

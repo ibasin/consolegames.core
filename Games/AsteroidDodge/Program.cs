@@ -1,10 +1,9 @@
-﻿namespace AsteroidDodge
+﻿namespace AsteroidDodge;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new AsteroidDodgeGame().Run();
-        }
+        new AsteroidDodgeGame().Run();
     }
 }

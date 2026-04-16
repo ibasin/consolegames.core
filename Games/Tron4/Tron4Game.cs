@@ -1,46 +1,45 @@
 ﻿using LvivPK01GameEngine;
 
-namespace Tron4
+namespace Tron4;
+
+public class Tron4Game : ConsoleGame
 {
-    public class Tron4Game : ConsoleGame
+    #region Constructors
+    public Tron4Game() : base("Tron4")
     {
-        #region Constructors
-        public Tron4Game() : base("Tron4")
-        {
-            Current = this;
+        Current = this;
             
-            var bike1 = new Bike(ConsoleColor.Green, DirectionEnum.Left, ConsoleKey.UpArrow,ConsoleKey.LeftArrow, ConsoleKey.RightArrow, ConsoleKey.DownArrow);
-            GameObjects.Add(bike1);
+        var bike1 = new Bike(ConsoleColor.Green, DirectionEnum.Left, ConsoleKey.UpArrow,ConsoleKey.LeftArrow, ConsoleKey.RightArrow, ConsoleKey.DownArrow);
+        GameObjects.Add(bike1);
 
-            var bike2 = new Bike(ConsoleColor.Blue, DirectionEnum.Right, ConsoleKey.W, ConsoleKey.A, ConsoleKey.D, ConsoleKey.S);
-            GameObjects.Add(bike2);
+        var bike2 = new Bike(ConsoleColor.Blue, DirectionEnum.Right, ConsoleKey.W, ConsoleKey.A, ConsoleKey.D, ConsoleKey.S);
+        GameObjects.Add(bike2);
 
-            for(var i = 0; i < 5; i++) 
-            {
-                GameObjects.Add(Obstacle.CreateRandom());
-            }
-
-            IterationSleep = 100;
-        }
-        #endregion
-
-        #region Methods
-        public Bike GetOtherBike(Bike me)
+        for(var i = 0; i < 5; i++) 
         {
-            foreach (var gameObject in GameObjects) 
-            { 
-                if (gameObject is Bike)
-                {
-                    var bike = (Bike)gameObject;
-                    if (bike.Color != me.Color) return bike;
-                }
-            }
-            throw new Exception("This should never happen!");
+            GameObjects.Add(Obstacle.CreateRandom());
         }
-        #endregion
 
-        #region Properties
-        public static Tron4Game? Current { get; private set; }
-        #endregion 
+        IterationSleep = 100;
     }
+    #endregion
+
+    #region Methods
+    public Bike GetOtherBike(Bike me)
+    {
+        foreach (var gameObject in GameObjects) 
+        { 
+            if (gameObject is Bike)
+            {
+                var bike = (Bike)gameObject;
+                if (bike.Color != me.Color) return bike;
+            }
+        }
+        throw new Exception("This should never happen!");
+    }
+    #endregion
+
+    #region Properties
+    public static Tron4Game? Current { get; private set; }
+    #endregion 
 }

@@ -1,10 +1,9 @@
-﻿namespace Bomber
+﻿namespace Bomber;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new BomberGame().Run();
-        }
+        new BomberGame().Run();
     }
 }

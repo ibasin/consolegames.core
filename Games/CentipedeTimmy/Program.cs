@@ -1,10 +1,9 @@
-﻿namespace CentipedeTimmy
+﻿namespace CentipedeTimmy;
+
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new CentipedeGame().Run();
-        }
+        new CentipedeGame().Run();
     }
 }

@@ -1,17 +1,16 @@
 ﻿using LvivPK01GameEngine;
 
-namespace SpaceInvaders
+namespace SpaceInvaders;
+
+public class InvaderGenerator : GameObject
 {
-    public class InvaderGenerator : GameObject
+    #region Overrides
+    public override void Update()
     {
-        #region Overrides
-        public override void Update()
+        if (ConsoleGame.Rnd.NextDouble() < 0.05)
         {
-            if (ConsoleGame.Rnd.NextDouble() < 0.05)
-            {
-                SpaceInvadersGame.Current!.GameObjects.Add(new Invader(new Point(ConsoleGame.Rnd.Next(Console.WindowWidth - 1), 0)));
-            }
+            SpaceInvadersGame.Current!.GameObjects.Add(new Invader(new Point(ConsoleGame.Rnd.Next(Console.WindowWidth - 1), 0)));
         }
-        #endregion
     }
+    #endregion
 }

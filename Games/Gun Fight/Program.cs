@@ -1,10 +1,9 @@
-﻿namespace Gun_Fight
+﻿namespace Gun_Fight;
+
+internal class Program
 {
-    internal class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new GunFightGame().Run();
-        }
+        new GunFightGame().Run();
     }
 }

@@ -1,7 +1,6 @@
-﻿namespace LvivPK01GameEngine
+﻿namespace LvivPK01GameEngine;
+
+public class GameOverException : Exception
 {
-    public class GameOverException : Exception
-    {
-        public GameOverException(string msg) : base(msg) { }
-    }
+    public GameOverException(string msg) : base(msg) { }
 }

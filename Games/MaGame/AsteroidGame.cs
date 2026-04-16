@@ -1,28 +1,27 @@
 ﻿using LvivPK01GameEngine;
 
-namespace Asteroids
+namespace Asteroids;
+
+public class AsteroidGame : ConsoleGame
 {
-    public class AsteroidGame : ConsoleGame
+    #region Constructor
+    public AsteroidGame() : base("Asteroids")
     {
-        #region Constructor
-        public AsteroidGame() : base("Asteroids")
-        {
-            Ship = new Ship(new Point(25,25));
-            GameObjects.Add(Ship);
+        Ship = new Ship(new Point(25,25));
+        GameObjects.Add(Ship);
 
-            GameObjects.Add(new AsteroidGenerator());
+        GameObjects.Add(new AsteroidGenerator());
 
-            Score = new Score();
-            GameObjects.Add(Score);
+        Score = new Score();
+        GameObjects.Add(Score);
          
-            Current = this;
-        }
-        #endregion
-
-        #region Properties
-        public static AsteroidGame? Current { get; private set; }
-        public Ship Ship { get; }
-        public Score Score { get; set; }
-        #endregion
+        Current = this;
     }
+    #endregion
+
+    #region Properties
+    public static AsteroidGame? Current { get; private set; }
+    public Ship Ship { get; }
+    public Score Score { get; set; }
+    #endregion
 }

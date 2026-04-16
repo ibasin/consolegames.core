@@ -1,10 +1,9 @@
-﻿namespace FredFrogger
+﻿namespace FredFrogger;
+
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new FredFroggerGame().Run();
-        }
+        new FredFroggerGame().Run();
     }
 }

@@ -1,10 +1,9 @@
-﻿namespace SpaceInvaders
+﻿namespace SpaceInvaders;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new SpaceInvadersGame().Run();
-        }
+        new SpaceInvadersGame().Run();
     }
 }

@@ -1,11 +1,10 @@
-﻿namespace Tron4
+﻿namespace Tron4;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new Tron4Game().Run();
+        new Tron4Game().Run();
              
-        }
     }
 }

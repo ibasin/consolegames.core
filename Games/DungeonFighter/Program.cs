@@ -1,10 +1,9 @@
-﻿namespace DungeonFighter
+﻿namespace DungeonFighter;
+
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new DungeonFighterGame().Run();
-        }
+        new DungeonFighterGame().Run();
     }
 }

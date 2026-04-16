@@ -1,10 +1,9 @@
-﻿namespace Breakout
+﻿namespace Breakout;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new BreakoutGame().Run();
-        }
+        new BreakoutGame().Run();
     }
 }

@@ -1,10 +1,9 @@
-﻿namespace FlappyBird
+﻿namespace FlappyBird;
+
+internal class Program
 {
-    internal class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new FlappyBirdGame().Run();
-        }
+        new FlappyBirdGame().Run();
     }
 }

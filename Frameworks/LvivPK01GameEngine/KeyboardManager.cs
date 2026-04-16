@@ -1,59 +1,58 @@
-﻿namespace LvivPK01GameEngine
-{
-    public class KeyboardManager : GameObject
-    {
-        #region Methods
-        public ConsoleKeyInfo? PeekKey()
-        {
-            if (!KeyBuffer.Any()) return null;
-            return KeyBuffer.First();
-        }
-        public ConsoleKeyInfo? ReadKey()
-        {
-            var key = PeekKey();
-            if (key != null) KeyBuffer.RemoveAt(0);
-            return key;
-        }
-        public int ClearBuffer()
-        {
-            var counter = 0;
-            while (ConsoleGame.KeyboardManager.ReadKey() != null)
-            {
-                counter++;
-            }
-            return counter;
-        }
-        #endregion
+﻿namespace LvivPK01GameEngine;
 
-        #region Overrides
-        public override void Update()
+public class KeyboardManager : GameObject
+{
+    #region Methods
+    public ConsoleKeyInfo? PeekKey()
+    {
+        if (!KeyBuffer.Any()) return null;
+        return KeyBuffer.First();
+    }
+    public ConsoleKeyInfo? ReadKey()
+    {
+        var key = PeekKey();
+        if (key != null) KeyBuffer.RemoveAt(0);
+        return key;
+    }
+    public int ClearBuffer()
+    {
+        var counter = 0;
+        while (ConsoleGame.KeyboardManager.ReadKey() != null)
         {
-            //we can read up to 10 keys per iteration
-            for(var i = 0; i < 10; i++)
-            {
-                if (Console.KeyAvailable) 
-                {
-                    var keyInfo = Console.ReadKey(true);
-                    
-                    if (keyInfo.Key == PauseButton) WaitForUnpause();
-                    else KeyBuffer.Insert(0, keyInfo);
-                }
-            }
+            counter++;
         }
-        protected virtual void WaitForUnpause()
+        return counter;
+    }
+    #endregion
+
+    #region Overrides
+    public override void Update()
+    {
+        //we can read up to 10 keys per iteration
+        for(var i = 0; i < 10; i++)
         {
-            while(true)
+            if (Console.KeyAvailable) 
             {
                 var keyInfo = Console.ReadKey(true);
-                if (keyInfo.Key == PauseButton) break;
-                Thread.Sleep(50);
+                    
+                if (keyInfo.Key == PauseButton) WaitForUnpause();
+                else KeyBuffer.Insert(0, keyInfo);
             }
         }
-        #endregion
-
-        #region Properties
-        protected List<ConsoleKeyInfo> KeyBuffer { get; } = new List<ConsoleKeyInfo>();
-        public ConsoleKey PauseButton { get; set; } = ConsoleKey.Backspace;
-        #endregion
     }
+    protected virtual void WaitForUnpause()
+    {
+        while(true)
+        {
+            var keyInfo = Console.ReadKey(true);
+            if (keyInfo.Key == PauseButton) break;
+            Thread.Sleep(50);
+        }
+    }
+    #endregion
+
+    #region Properties
+    protected List<ConsoleKeyInfo> KeyBuffer { get; } = new List<ConsoleKeyInfo>();
+    public ConsoleKey PauseButton { get; set; } = ConsoleKey.Backspace;
+    #endregion
 }

@@ -1,10 +1,9 @@
-﻿namespace Tetris
+﻿namespace Tetris;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new TetrisGame().Run();
-        }
+        new TetrisGame().Run();
     }
 }

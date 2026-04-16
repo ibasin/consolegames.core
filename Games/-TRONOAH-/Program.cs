@@ -1,10 +1,9 @@
-﻿namespace _TRONOAH_
+﻿namespace _TRONOAH_;
+
+internal class Program
 {
-    internal class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new TronoahGame().Run();
-        }
+        new TronoahGame().Run();
     }
 }

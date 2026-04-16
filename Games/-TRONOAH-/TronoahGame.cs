@@ -1,25 +1,24 @@
 ﻿using LvivPK01GameEngine;
 
-namespace _TRONOAH_
+namespace _TRONOAH_;
+
+public class TronoahGame : ConsoleGame
 {
-    public class TronoahGame : ConsoleGame
+    #region Constructors
+    public TronoahGame() : base("TRONOAH")
     {
-        #region Constructors
-        public TronoahGame() : base("TRONOAH")
-        {
-            Player1 = new LightCycle(ConsoleKey.UpArrow, ConsoleKey.DownArrow, ConsoleKey.LeftArrow, ConsoleKey.RightArrow, new Point(110, 12), DirectionEnum.Left, ConsoleColor.Blue);
-            Player2 = new LightCycle(ConsoleKey.W, ConsoleKey.S, ConsoleKey.A, ConsoleKey.D, new Point(10, 12), DirectionEnum.Right, ConsoleColor.Red);
-            GameObjects.Add(Player1);
-            GameObjects.Add(Player2);
-            Current = this;
-        }
-        #endregion
-
-        #region Properties
-        public static TronoahGame? Current { get; protected set; }
-
-        public LightCycle Player1 { get; }
-        public LightCycle Player2 { get; }
-        #endregion
+        Player1 = new LightCycle(ConsoleKey.UpArrow, ConsoleKey.DownArrow, ConsoleKey.LeftArrow, ConsoleKey.RightArrow, new Point(110, 12), DirectionEnum.Left, ConsoleColor.Blue);
+        Player2 = new LightCycle(ConsoleKey.W, ConsoleKey.S, ConsoleKey.A, ConsoleKey.D, new Point(10, 12), DirectionEnum.Right, ConsoleColor.Red);
+        GameObjects.Add(Player1);
+        GameObjects.Add(Player2);
+        Current = this;
     }
+    #endregion
+
+    #region Properties
+    public static TronoahGame? Current { get; protected set; }
+
+    public LightCycle Player1 { get; }
+    public LightCycle Player2 { get; }
+    #endregion
 }

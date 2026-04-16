@@ -1,10 +1,9 @@
-﻿namespace Robotron2084
+﻿namespace Robotron2084;
+
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new RobotronGame().Run();
-        }
+        new RobotronGame().Run();
     }
 }

@@ -1,19 +1,18 @@
 ﻿using LvivPK01GameEngine;
 
-namespace Escape_room
+namespace Escape_room;
+
+public abstract class TangibleOneSpaceGameObject : TangibleGameObject
 {
-    public abstract class TangibleOneSpaceGameObject : TangibleGameObject
-    {
-        #region Constructors
-        public TangibleOneSpaceGameObject(Point location) => Location = location;
-        #endregion
+    #region Constructors
+    public TangibleOneSpaceGameObject(Point location) => Location = location;
+    #endregion
 
-        #region Methods
+    #region Methods
 
-        #endregion
+    #endregion
 
-        #region Properties
-        public Point Location { get; set; }
-        #endregion
-    }
+    #region Properties
+    public Point Location { get; set; }
+    #endregion
 }
