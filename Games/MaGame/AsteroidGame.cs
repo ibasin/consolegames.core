@@ -2,10 +2,10 @@
 
 namespace Asteroids
 {
-    public class AsteroidGame : Game
+    public class AsteroidGame : ConsoleGame
     {
         #region Constructor
-        public AsteroidGame() 
+        public AsteroidGame() : base("Asteroids")
         {
             Ship = new Ship(new Point(25,25));
             GameObjects.Add(Ship);
@@ -20,8 +20,6 @@ namespace Asteroids
         #endregion
 
         #region Properties
-        public override string Name => "Asteroids";
-
         public static AsteroidGame? Current { get; private set; }
         public Ship Ship { get; }
         public Score Score { get; set; }

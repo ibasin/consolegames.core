@@ -2,10 +2,10 @@
 
 namespace FredFrogger
 {
-    public class FredFroggerGame : Game
+    public class FredFroggerGame : ConsoleGame
     {
         #region Constructors
-        public FredFroggerGame()
+        public FredFroggerGame() : base("Frogger")
         {
             Current = this;
 
@@ -38,10 +38,6 @@ namespace FredFrogger
         public int CarCount { get; set; }
         public Score Score { get; }
         public CarGenerator CarGenerator { get; set; }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Frogger";
         #endregion
     }
 }

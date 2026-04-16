@@ -35,8 +35,8 @@ namespace DungeonFighter
             {
                 Cooldown = 8;
 
-                //var stepAmount = Game.Rnd.Next(2,3);
-                //var randomizer = Game.Rnd.NextDouble();
+                //var stepAmount = ConsoleGame.Rnd.Next(2,3);
+                //var randomizer = ConsoleGame.Rnd.NextDouble();
                 var dX = player.Location.X - Location.X;
                 var dY = player.Location.Y - Location.Y;
                 

@@ -34,7 +34,7 @@ public class PlayerShip : TangibleGameObject
         
         while (true)
         {
-            var key = Game.KeyboardManager.ReadKey();
+            var key = ConsoleGame.KeyboardManager.ReadKey();
             if (key == null) break;
 
             var location = Location;

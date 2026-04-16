@@ -2,10 +2,10 @@
 
 namespace AsteroidDodge
 {
-    public class AsteroidDodgeGame : Game
+    public class AsteroidDodgeGame : ConsoleGame
     {
         #region Constructors
-        public AsteroidDodgeGame()
+        public AsteroidDodgeGame() : base("Asteroid Dodge")
         {
             Ship = new Ship(new Point(Console.WindowWidth / 19 - 16 / 4, Console.WindowHeight - 13));
             GameObjects.Add(Ship);
@@ -17,10 +17,6 @@ namespace AsteroidDodge
             Score = new Score();
             GameObjects.Add(Score);
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Asteroid Dodge";
         #endregion
 
         #region Properties

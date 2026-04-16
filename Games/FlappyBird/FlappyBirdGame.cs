@@ -2,10 +2,10 @@
 
 namespace FlappyBird
 {
-    public class FlappyBirdGame : Game
+    public class FlappyBirdGame : ConsoleGame
     {
         #region constructors
-        public FlappyBirdGame()
+        public FlappyBirdGame() : base("Flappy Bird")
         {
             Current = this;
             
@@ -16,10 +16,6 @@ namespace FlappyBird
             Score = new Score();
             GameObjects.Add(Score);
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Flappy Bird";
         #endregion
 
         #region properties

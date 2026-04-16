@@ -2,10 +2,10 @@
 
 namespace Robotron2084
 {
-    public class RobotronGame : Game
+    public class RobotronGame : ConsoleGame
     {
         #region Constructors
-        public RobotronGame()
+        public RobotronGame() : base("Robotron 2084")
         {
             Current = this;
 
@@ -76,8 +76,6 @@ namespace Robotron2084
 
         public int CurrentLevel { get; set; }
         public List<LevelManifest> LevelManifests { get; } = new List<LevelManifest>();
-
-        public override string Name => "RobotronGame 2084";
         #endregion
     }
 }

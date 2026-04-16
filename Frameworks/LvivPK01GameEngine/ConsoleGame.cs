@@ -1,7 +1,16 @@
-﻿namespace LvivPK01GameEngine
+﻿using Raylib_cs;
+
+namespace LvivPK01GameEngine
 {
     public abstract class Game
     {
+        #region Constructors
+        protected Game(string name)
+        {
+            Name = name;
+        }
+        #endregion
+        
         #region Methods
         public virtual void Run()
         {
@@ -73,7 +82,29 @@
         public List<GameObject> GameObjects { get; set; } = new();
         protected int IterationSleep { get; set; } = 50;
 
-        public abstract string Name { get; }
+        public string Name { get; }
+        #endregion
+    }
+
+    public abstract class ConsoleGame : Game
+    {
+        protected ConsoleGame(string name) : base(name) { }
+    }
+
+    public abstract class GraphicGame : Game, IDisposable
+    {
+        #region Constructors
+        protected GraphicGame(string name, int width, int height) : base(name)
+        {
+            Raylib.InitWindow(width, height, name);
+        }
+        #endregion
+
+        #region IDisposable
+        public void Dispose()
+        {
+            Raylib.CloseWindow();
+        }
         #endregion
     }
 }

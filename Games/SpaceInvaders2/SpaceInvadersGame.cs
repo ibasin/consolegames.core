@@ -2,10 +2,10 @@
 
 namespace SpaceInvaders2;
 
-public class SpaceInvadersGame : Game
+public class SpaceInvadersGame : ConsoleGame
 {
     #region Constructors
-    public SpaceInvadersGame()
+    public SpaceInvadersGame() : base("Space Invaders 2")
     {
         Current = this;
         
@@ -23,10 +23,6 @@ public class SpaceInvadersGame : Game
 
         //IterationSleep = 250;
     }
-    #endregion
-
-    #region Overrides
-    public override string Name => "Space Invaders 2";
     #endregion
 
     #region Properties

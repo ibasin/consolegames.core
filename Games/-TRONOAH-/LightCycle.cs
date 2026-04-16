@@ -21,7 +21,7 @@ namespace _TRONOAH_
         #region Overrides
         public override void Update()
         {
-            var key = Game.KeyboardManager.PeekKey();
+            var key = ConsoleGame.KeyboardManager.PeekKey();
             if (key != null)
             {
                 //if (key.Value.Key == ConsoleKey.W || key.Value.Key == ConsoleKey.A || key.Value.Key == ConsoleKey.S || key.Value.Key == ConsoleKey.D)
@@ -34,7 +34,7 @@ namespace _TRONOAH_
                 else if (key.Value.Key == Left) BikeDirection = DirectionEnum.Left;
                 else return;
 
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
             }
 
             var head = Body.First();

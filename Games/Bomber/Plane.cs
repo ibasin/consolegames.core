@@ -25,7 +25,7 @@ namespace Bomber
             Location = Location.Move(DirectionEnum.Right);
             if (!Body.IsFullyValidAtLocation(Location)) Location = new Point(0, Location.Y + 1);
             if (BomberGame.Current!.Buildings.Any(x => Body.IsCollidingAtLocation(Location, x.TopPoint))) throw new GameOverException("You lost! Your plane hit a building.");
-            var key = Game.KeyboardManager.ReadKey();
+            var key = ConsoleGame.KeyboardManager.ReadKey();
             if (key != null && key.Value.Key == ConsoleKey.Spacebar && BomberGame.Current.GameObjects.All(x => !(x is Bomb)))
             {
                 var bomb = new Bomb(Location.Move(DirectionEnum.Right, 3).Move(DirectionEnum.Down, 2), 1, 0.5, ConsoleColor.White, ConsoleColor.Black);

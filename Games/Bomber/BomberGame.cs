@@ -2,10 +2,10 @@
 
 namespace Bomber
 {
-    public class BomberGame : Game
+    public class BomberGame : ConsoleGame
     {
         #region Constructors
-        public BomberGame()
+        public BomberGame() : base("Bomber")
         {
             Current = this;
             
@@ -20,10 +20,6 @@ namespace Bomber
                 GameObjects.Add(building);
             }
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Bomber";
         #endregion
 
         #region Properties

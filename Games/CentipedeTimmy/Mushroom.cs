@@ -18,7 +18,7 @@ namespace CentipedeTimmy
         }
         public static Mushroom CreateRandom()
         {
-            var location = new Point(Game.Rnd.Next(Console.WindowWidth - 2 - 3) + 1, Game.Rnd.Next(Console.WindowHeight - 2 - 3 - 3) + 1);
+            var location = new Point(ConsoleGame.Rnd.Next(Console.WindowWidth - 2 - 3) + 1, ConsoleGame.Rnd.Next(Console.WindowHeight - 2 - 3 - 3) + 1);
             return new Mushroom(location);
         }
         public static Mushroom GrowFromLocation(Point location)

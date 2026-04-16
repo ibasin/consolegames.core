@@ -87,7 +87,7 @@ namespace Minesweeper
                     MinesweeperGame.GameBegun = true;
                 }
 
-                if (MinesweeperGame.GirdOfPlots[Location.X / 2, Location.Y].IsMine) throw new GameOverException("You blew up a mine. Game Over.");
+                if (MinesweeperGame.GirdOfPlots[Location.X / 2, Location.Y].IsMine) throw new GameOverException("You blew up a mine. ConsoleGame Over.");
 
                 MinesweeperGame.GirdOfPlots[Location.X / 2, Location.Y].SetUpPlotChange();
                 MinesweeperGame.GirdOfPlots[Location.X / 2, Location.Y].NewOrJustDug = true;

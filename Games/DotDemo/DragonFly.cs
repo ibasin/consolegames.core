@@ -28,7 +28,7 @@ namespace DotDemo
         {
             while (true)
             {
-                var key = Game.KeyboardManager.ReadKey();
+                var key = ConsoleGame.KeyboardManager.ReadKey();
                 if (key != null)
                 {
                     Point location = Location;
@@ -68,7 +68,7 @@ namespace DotDemo
                     var bigInsect = (BigInsect)gameObject;
                     if (Body.IsCollidingAtLocation(Location, bigInsect.Body, bigInsect.Location))
                     {
-                        throw new GameOverException("Game over! You lost!");
+                        throw new GameOverException("ConsoleGame over! You lost!");
                     }
                 }
             }

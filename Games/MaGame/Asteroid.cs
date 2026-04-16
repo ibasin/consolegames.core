@@ -39,8 +39,8 @@ namespace Asteroids
         #region Overrides
         public override void Update()
         {
-            Game.KeyboardManager.PeekKey();
-            //var key = Game.KeyboardManager.PeekKey();
+            ConsoleGame.KeyboardManager.PeekKey();
+            //var key = ConsoleGame.KeyboardManager.PeekKey();
 
             X += VX;
             Y += VY;

@@ -16,7 +16,7 @@ namespace Asteroids
         {
             while (true) 
             {
-                var key = Game.KeyboardManager.ReadKey();
+                var key = ConsoleGame.KeyboardManager.ReadKey();
 
                 Cooldown--;
                 if (Cooldown < 0) Cooldown = 0;

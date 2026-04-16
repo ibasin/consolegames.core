@@ -2,10 +2,10 @@
 
 namespace Tanks
 {
-    public class TanksGame : Game
+    public class TanksGame : ConsoleGame
     {
         #region Constructors
-        public TanksGame()
+        public TanksGame() : base("Tanks")
         {
             IterationSleep = 200;
             GameObjects.Add(new Tank(new Point(Console.WindowWidth / 2 - 8 / 2, Console.WindowHeight - Tank.TankHeight - 1)));
@@ -13,10 +13,6 @@ namespace Tanks
             Primitives.DrawHorizontalLine(Console.WindowHeight - 1, 0, Console.WindowWidth - 1, '~', ConsoleColor.Green);
             Current = this;
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Tanks";
         #endregion
 
         #region Properties

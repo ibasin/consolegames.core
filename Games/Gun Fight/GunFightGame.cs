@@ -2,9 +2,9 @@
 
 namespace Gun_Fight
 {
-    public class GunFightGame : Game
+    public class GunFightGame : ConsoleGame
     {
-        public GunFightGame() 
+        public GunFightGame() : base("Gun Fight")
         {
             Current = this;
 
@@ -54,8 +54,6 @@ namespace Gun_Fight
         #endregion
 
         #region Properties
-        public override string Name => "Gun Fight";
-
         public static GunFightGame? Current { get; private set; }
         public LeftPlayer LeftPlayer { get; private set; }
         public RightPlayer RightPlayer { get; private set;}

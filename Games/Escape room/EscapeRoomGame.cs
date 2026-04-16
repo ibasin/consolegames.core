@@ -2,10 +2,10 @@
 
 namespace Escape_room
 {
-    public class EscapeRoomGame : Game
+    public class EscapeRoomGame : ConsoleGame
     {
         #region Constructors
-        public EscapeRoomGame()
+        public EscapeRoomGame() : base("Escape Room")
         {
             Current = this;
             IterationSleep = 30;
@@ -20,7 +20,6 @@ namespace Escape_room
         #region Properties
         public Escapest Escapest { get; }
         public static EscapeRoomGame? Current { get; protected set; }
-        public override string Name => "Escape Room Game";
         //public Point Location { get; set; }
         #endregion
     }

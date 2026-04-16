@@ -52,7 +52,7 @@ namespace FredFrogger
                     if (Body.IsFullyValidAtLocation(location)) Location = location;
                 }
 
-                while (Game.KeyboardManager.ReadKey() != null)
+                while (ConsoleGame.KeyboardManager.ReadKey() != null)
                 {
                 }
             }

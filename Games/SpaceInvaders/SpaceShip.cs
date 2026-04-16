@@ -11,7 +11,7 @@ namespace SpaceInvaders
         #region Overrides
         public override void Update()
         {
-            var key = Game.KeyboardManager.ReadKey();
+            var key = ConsoleGame.KeyboardManager.ReadKey();
             if (key != null)
             {
                 if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(DirectionEnum.Right);

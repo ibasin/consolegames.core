@@ -2,10 +2,10 @@
 
 namespace CentipedeTimmy
 {
-    public class CentipedeGame : Game
+    public class CentipedeGame : ConsoleGame
     {
         #region Constructors
-        public CentipedeGame()
+        public CentipedeGame() : base("Centipide Timmy")
         {
             Current = this;
 
@@ -90,8 +90,6 @@ namespace CentipedeTimmy
         public static CentipedeGame? Current { get; private set; }
         public Player Player { get; private set; }
         public int CentipedeCount { get; set; }
-
-        public override string Name => "Centipede Timmy";
         #endregion
     }
 }

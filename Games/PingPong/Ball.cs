@@ -12,9 +12,9 @@ namespace PingPong
             Y = Math.Round((double)Console.WindowHeight / 2);
             Location = new Point((int)X, (int)Y);
 
-            vx ??= Game.Rnd.Next(1) == 0 ? -1 : 1;
+            vx ??= ConsoleGame.Rnd.Next(1) == 0 ? -1 : 1;
             VX = vx.Value;
-            VY = Game.Rnd.NextDouble()*2.4 - 1.2;
+            VY = ConsoleGame.Rnd.NextDouble()*2.4 - 1.2;
         }
         #endregion
 

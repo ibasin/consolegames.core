@@ -40,28 +40,28 @@ namespace Tron4
         #region Overrides
         public override void Update()
         {
-            var key = Game.KeyboardManager.PeekKey();
+            var key = ConsoleGame.KeyboardManager.PeekKey();
             if (key != null)
             {
                 if (key.Value.Key == Up)
                 {
                     BikeDirection = DirectionEnum.Up;
-                    Game.KeyboardManager.ReadKey();
+                    ConsoleGame.KeyboardManager.ReadKey();
                 }
                 if (key.Value.Key == Left)
                 {
                     BikeDirection = DirectionEnum.Left;
-                    Game.KeyboardManager.ReadKey();
+                    ConsoleGame.KeyboardManager.ReadKey();
                 }
                 if (key.Value.Key == Right)
                 {
                     BikeDirection = DirectionEnum.Right;
-                    Game.KeyboardManager.ReadKey();
+                    ConsoleGame.KeyboardManager.ReadKey();
                 }
                 if (key.Value.Key == Down)
                 {
                     BikeDirection = DirectionEnum.Down;
-                    Game.KeyboardManager.ReadKey();
+                    ConsoleGame.KeyboardManager.ReadKey();
                 }
             }
 
@@ -74,10 +74,10 @@ namespace Tron4
 
             else throw new Exception("Invalid Direction");
 
-            if (newHead.Violations.IsInViolation) throw new GameOverException($"Game Over. {Color} bike ran into a wall.");
-            if (IsPartOfSnake(newHead)) throw new GameOverException($"Game Over. {Color} bike crushed into itself");
+            if (newHead.Violations.IsInViolation) throw new GameOverException($"ConsoleGame Over. {Color} bike ran into a wall.");
+            if (IsPartOfSnake(newHead)) throw new GameOverException($"ConsoleGame Over. {Color} bike crushed into itself");
             var otherBike = Tron4Game.Current!.GetOtherBike(this);
-            if (otherBike.IsPartOfSnake(newHead)) throw new GameOverException($"Game Over. {Color} bike crushed into other bike");
+            if (otherBike.IsPartOfSnake(newHead)) throw new GameOverException($"ConsoleGame Over. {Color} bike crushed into other bike");
 
 
             Body.Insert(0, newHead);

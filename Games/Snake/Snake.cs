@@ -17,7 +17,7 @@ namespace Snake
         #region Overrides
         public override void Update()
         {
-            var key = Game.KeyboardManager.ReadKey();
+            var key = ConsoleGame.KeyboardManager.ReadKey();
             if (key != null)
             {
                 if (key.Value.Key == ConsoleKey.UpArrow) SnakeDirection = DirectionEnum.Up;
@@ -34,8 +34,8 @@ namespace Snake
             else if (SnakeDirection == DirectionEnum.Left) newHead = head.Move(DirectionEnum.Left);
             else throw new Exception("Invalid Direction");
 
-            if (newHead.Violations.IsInViolation) throw new GameOverException($"Game Over. You ran into a wall. Score: {SnakeGame.Score} rabbits.");
-            if (IsPartOfSnake(newHead)) throw new GameOverException($"Game Over. You ate yourself. Score: {SnakeGame.Score} rabbits.");
+            if (newHead.Violations.IsInViolation) throw new GameOverException($"ConsoleGame Over. You ran into a wall. Score: {SnakeGame.Score} rabbits.");
+            if (IsPartOfSnake(newHead)) throw new GameOverException($"ConsoleGame Over. You ate yourself. Score: {SnakeGame.Score} rabbits.");
 
             Body.Insert(0, newHead);
 

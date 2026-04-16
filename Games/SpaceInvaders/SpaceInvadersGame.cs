@@ -2,20 +2,16 @@
 
 namespace SpaceInvaders
 {
-    public class SpaceInvadersGame : Game
+    public class SpaceInvadersGame : ConsoleGame
     {
         #region Constructors
-        public SpaceInvadersGame()
+        public SpaceInvadersGame() : base("Space Invaders")
         {
             Current = this;
             GameObjects.Add(new ScoreKeeper());
             GameObjects.Add(new InvaderGenerator());
             GameObjects.Add(new SpaceShip(new Point(Console.WindowWidth / 2, Console.WindowHeight - 2)));
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Space Invaders";
         #endregion
 
         #region Properties

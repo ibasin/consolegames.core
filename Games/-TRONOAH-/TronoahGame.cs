@@ -2,10 +2,10 @@
 
 namespace _TRONOAH_
 {
-    public class TronoahGame : Game
+    public class TronoahGame : ConsoleGame
     {
         #region Constructors
-        public TronoahGame()
+        public TronoahGame() : base("TRONOAH")
         {
             Player1 = new LightCycle(ConsoleKey.UpArrow, ConsoleKey.DownArrow, ConsoleKey.LeftArrow, ConsoleKey.RightArrow, new Point(110, 12), DirectionEnum.Left, ConsoleColor.Blue);
             Player2 = new LightCycle(ConsoleKey.W, ConsoleKey.S, ConsoleKey.A, ConsoleKey.D, new Point(10, 12), DirectionEnum.Right, ConsoleColor.Red);
@@ -17,7 +17,6 @@ namespace _TRONOAH_
 
         #region Properties
         public static TronoahGame? Current { get; protected set; }
-        public override string Name => "TRONOAH";
 
         public LightCycle Player1 { get; }
         public LightCycle Player2 { get; }

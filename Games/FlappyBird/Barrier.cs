@@ -11,7 +11,7 @@ namespace FlappyBird
             Body = new Sprite();
 
             const int holeSize = 5;
-            var topOfTheHole = Game.Rnd.Next(2, Console.WindowHeight - 3 - holeSize);
+            var topOfTheHole = ConsoleGame.Rnd.Next(2, Console.WindowHeight - 3 - holeSize);
             
             for(var i = 0; i < Console.WindowHeight - 1; i++)
             {
@@ -34,7 +34,7 @@ namespace FlappyBird
         {
             Location = Location.Move(DirectionEnum.Left);
             var bird = FlappyBirdGame.Current!.Bird;
-            if (Body.IsCollidingAtLocation(Location, bird.Body, bird.Location)) throw new GameOverException($"Game Over! Your score was {FlappyBirdGame.Current.Score.Iteration}. Better luck next time!!");
+            if (Body.IsCollidingAtLocation(Location, bird.Body, bird.Location)) throw new GameOverException($"ConsoleGame Over! Your score was {FlappyBirdGame.Current.Score.Iteration}. Better luck next time!!");
 
         }
         public override void Erase()

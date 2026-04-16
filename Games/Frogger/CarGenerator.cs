@@ -7,9 +7,9 @@ namespace FredFrogger
         #region Overrides
         public override void Update()
         {
-            if (Game.Rnd.NextDouble() < FredFroggerGame.Current!.Score.Iteration/500.00)
+            if (ConsoleGame.Rnd.NextDouble() < FredFroggerGame.Current!.Score.Iteration/500.00)
             {
-                var location = new Point(Console.WindowWidth - 14, Game.Rnd.Next(Console.WindowHeight));
+                var location = new Point(Console.WindowWidth - 14, ConsoleGame.Rnd.Next(Console.WindowHeight));
                 FredFroggerGame.Current.GameObjects.Add(new Car(location));
             }
         }

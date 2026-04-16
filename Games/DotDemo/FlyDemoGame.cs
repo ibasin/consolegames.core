@@ -2,10 +2,10 @@
 
 namespace DotDemo
 {
-    public class FlyDemoGame : Game
+    public class FlyDemoGame : ConsoleGame
     {
         #region Constructors
-        public FlyDemoGame()
+        public FlyDemoGame() : base("Fly Demo")
         {
             Current = this;
 
@@ -21,10 +21,10 @@ namespace DotDemo
             }
 
             //Big Insects
-            var spider = new Spider(new Point(Game.Rnd.Next(0, Console.WindowWidth - 4), Game.Rnd.Next(0, Console.WindowHeight - 4)));
+            var spider = new Spider(new Point(ConsoleGame.Rnd.Next(0, Console.WindowWidth - 4), ConsoleGame.Rnd.Next(0, Console.WindowHeight - 4)));
             GameObjects.Add(spider);
 
-            var firefly = new Firefly(new Point(Game.Rnd.Next(0, Console.WindowWidth - 4), Game.Rnd.Next(0, Console.WindowHeight - 4)));
+            var firefly = new Firefly(new Point(ConsoleGame.Rnd.Next(0, Console.WindowWidth - 4), ConsoleGame.Rnd.Next(0, Console.WindowHeight - 4)));
             GameObjects.Add(firefly);
 
             //DragonFly
@@ -34,7 +34,6 @@ namespace DotDemo
         #endregion
 
         #region Properties
-        public override string Name { get; } = "Fly Demo";
         public static FlyDemoGame? Current { get; private set; }
         public int Score { get; set; }
         #endregion

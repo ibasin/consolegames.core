@@ -2,10 +2,10 @@
 
 namespace Breakout
 {
-    public class BreakoutGame : Game
+    public class BreakoutGame : ConsoleGame
     {
         #region Constructors
-        public BreakoutGame()
+        public BreakoutGame() : base("Breakout")
         {
             Paddle = new Paddle(new Point(Console.WindowWidth / 2 - Paddle.HalfWidth, Console.WindowHeight - 2));
             GameObjects.Add(Paddle);
@@ -24,10 +24,6 @@ namespace Breakout
 
             Current = this;
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Breakout";
         #endregion
 
         #region Properties

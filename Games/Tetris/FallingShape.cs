@@ -8,9 +8,9 @@ namespace Tetris
         public FallingShape()
         {
             Location = new Point((Console.WindowWidth - 4)/2, 0);
-            ShapeIdx = Game.Rnd.Next(Data.NumOfShapes);
-            ShapeOrientationIdx = Game.Rnd.Next(4);
-            if (IsCollidingWithSomething()) throw new GameOverException($"Game Over. Score: {TetrisGame.Score}");
+            ShapeIdx = ConsoleGame.Rnd.Next(Data.NumOfShapes);
+            ShapeOrientationIdx = ConsoleGame.Rnd.Next(4);
+            if (IsCollidingWithSomething()) throw new GameOverException($"ConsoleGame Over. Score: {TetrisGame.Score}");
         }
         #endregion
 
@@ -19,10 +19,10 @@ namespace Tetris
         {
             for (var i = 0; i < 4; i++)
             {
-                var key = Game.KeyboardManager.PeekKey();
+                var key = ConsoleGame.KeyboardManager.PeekKey();
                 if (key != null)
                 {
-                    Game.KeyboardManager.ReadKey();
+                    ConsoleGame.KeyboardManager.ReadKey();
                     if (key.Value.Key == ConsoleKey.LeftArrow)
                     {
                         Location = Location.Move(DirectionEnum.Left);

@@ -2,10 +2,10 @@
 
 namespace Tetris
 {
-    public class TetrisGame : Game
+    public class TetrisGame : ConsoleGame
     {
         #region Constructors
-        public TetrisGame()
+        public TetrisGame() : base("Tetris")
         {
             Current = this;
 
@@ -43,10 +43,6 @@ namespace Tetris
             GameObjects.Add(new ScoreKeeper());
             GameObjects.Add(new FallingShape());
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Tetris";
         #endregion
 
         #region Properties

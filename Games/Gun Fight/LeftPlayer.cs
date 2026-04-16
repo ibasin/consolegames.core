@@ -43,24 +43,24 @@ namespace Gun_Fight
             Cooldown--;
             if (Cooldown < 0) Cooldown = 0;
             
-            var key = Game.KeyboardManager.PeekKey();
+            var key = ConsoleGame.KeyboardManager.PeekKey();
             if (key != null)
             {
                 if (key.Value.Key == ConsoleKey.W)
                 {
-                    Game.KeyboardManager.ReadKey();
+                    ConsoleGame.KeyboardManager.ReadKey();
                     var location = Location.Move(DirectionEnum.Up);
                     if (Body.IsFullyValidAtLocation(location)) Location = location;
                 }
                 if (key.Value.Key == ConsoleKey.S)
                 {
-                    Game.KeyboardManager.ReadKey();
+                    ConsoleGame.KeyboardManager.ReadKey();
                     var location = Location.Move(DirectionEnum.Down);
                     if (Body.IsFullyValidAtLocation(location)) Location = location; 
                 }
                 if (key.Value.Key == ConsoleKey.D && Cooldown == 0)
                 {
-                    Game.KeyboardManager.ReadKey();
+                    ConsoleGame.KeyboardManager.ReadKey();
                     Cooldown = 20;
                     
                     var bullet = new Bullet(Location.Move(DirectionEnum.Right, 5).Move(DirectionEnum.Down, 3), DirectionEnum.Right);

@@ -14,7 +14,7 @@ namespace SpaceInvaders
             Counter++;
             if (Counter % 3 == 0)
             {
-                var randomizer = Game.Rnd.NextDouble();
+                var randomizer = ConsoleGame.Rnd.NextDouble();
 
                 if (randomizer < 0.05) SpaceInvadersGame.Current!.GameObjects.Add(new Bullet(Location.Move(DirectionEnum.Down), false, ConsoleColor.Red));
                 else if (randomizer < 0.35) Location = Location.Move(DirectionEnum.Left);
@@ -24,7 +24,7 @@ namespace SpaceInvaders
 
                 if (Location.Violations.YPlusViolation)
                 {
-                    throw new GameOverException($"Game Over. Invaders got through! You killed {SpaceInvadersGame.InvadersKilled} invader(s).");
+                    throw new GameOverException($"ConsoleGame Over. Invaders got through! You killed {SpaceInvadersGame.InvadersKilled} invader(s).");
                 }
 
                 if (Location.Violations.IsInViolation) Location = Location.CorrectViolations();

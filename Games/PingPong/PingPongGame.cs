@@ -2,10 +2,10 @@
 
 namespace PingPong
 {
-    public class PingPongGame : Game
+    public class PingPongGame : ConsoleGame
     {
         #region Constructors
-        public PingPongGame()
+        public PingPongGame() : base("Ping Pong")
         {
             Current = this;
             GameObjects.Add(new ScoreKeeper());
@@ -14,10 +14,6 @@ namespace PingPong
             GameObjects.Add(new Ball());
             IterationSleep = 75;
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Ping Pong";
         #endregion
 
         #region Properties

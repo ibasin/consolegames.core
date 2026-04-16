@@ -2,10 +2,10 @@
 
 namespace Snake
 {
-    public class SnakeGame : Game
+    public class SnakeGame : ConsoleGame
     {
         #region Constructors
-        public SnakeGame()
+        public SnakeGame() : base("Snake")
         {
             Current = this;
             Snake = new Snake();
@@ -15,10 +15,6 @@ namespace Snake
             GameObjects.Add(Snake);
             IterationSleep = 150;
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Snake";
         #endregion
 
         #region Properties

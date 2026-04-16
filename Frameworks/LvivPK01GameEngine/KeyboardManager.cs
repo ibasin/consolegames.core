@@ -17,7 +17,7 @@
         public int ClearBuffer()
         {
             var counter = 0;
-            while (Game.KeyboardManager.ReadKey() != null)
+            while (ConsoleGame.KeyboardManager.ReadKey() != null)
             {
                 counter++;
             }

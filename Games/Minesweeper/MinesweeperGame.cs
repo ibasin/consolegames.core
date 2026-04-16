@@ -2,10 +2,10 @@
 
 namespace Minesweeper
 {
-    public class MinesweeperGame : Game
+    public class MinesweeperGame : ConsoleGame
     {
         #region Constructors
-        public MinesweeperGame()
+        public MinesweeperGame() : base("Minesweeper")
         {
             Current = this;
 
@@ -25,10 +25,6 @@ namespace Minesweeper
                 }
             }
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Minesweeper";
         #endregion
 
         #region Methods

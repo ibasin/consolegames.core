@@ -2,10 +2,10 @@
 
 namespace Tron4
 {
-    public class Tron4Game : Game
+    public class Tron4Game : ConsoleGame
     {
         #region Constructors
-        public Tron4Game()
+        public Tron4Game() : base("Tron4")
         {
             Current = this;
             
@@ -22,10 +22,6 @@ namespace Tron4
 
             IterationSleep = 100;
         }
-        #endregion
-
-        #region Overrides
-        public override string Name => "Tron 4";
         #endregion
 
         #region Methods

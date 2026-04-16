@@ -6,7 +6,7 @@ namespace Asteroids
     {
         public override void Update()
         {
-            if (Game.Rnd.NextDouble() < 1.0/20.0)
+            if (ConsoleGame.Rnd.NextDouble() < 1.0/20.0)
             {
                 AsteroidGame.Current!.GameObjects.Add(Asteroid.CreateAtRandomLocation());
             }
