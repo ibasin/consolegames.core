@@ -19,10 +19,10 @@ public class FallingShape : TangibleGameObject
     {
         for (var i = 0; i < 4; i++)
         {
-            var key = Game.KeyboardManager.PeekKey();
+            var key = ConsoleGame.KeyboardManager.PeekKey();
             if (key != null)
             {
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
                 if (key.Value.Key == ConsoleKey.LeftArrow)
                 {
                     Location = Location.Move(Go.Left);

@@ -14,17 +14,17 @@ public class LeftPaddle : Paddle
     #region Overrides
     public override void Update()
     {
-        var key = Game.KeyboardManager.PeekKey();
+        var key = ConsoleGame.KeyboardManager.PeekKey();
         if (key != null)
         {
             if (key.Value.Key == ConsoleKey.Q)
             {
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
                 MoveUp();
             }
             if (key.Value.Key == ConsoleKey.A)
             {
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
                 MoveDown();
             }
         }

@@ -1,9 +1,15 @@
 ﻿using Raylib_cs;
-using static System.Net.Mime.MediaTypeNames;
 
 namespace LvivPK01GameEngine;
 
-public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
+public abstract class GraphicGame : Game
+{
+    #region Constrcutors
+    protected GraphicGame(string name) : base(name) { }
+    #endregion
+}
+
+public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame<TGame>
 {
     #region Constructors
     protected GraphicGame(string name, int width, int height, Color initialBackgroundColor) : base(name)

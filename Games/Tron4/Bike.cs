@@ -39,28 +39,28 @@ public class Bike : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var key = Game.KeyboardManager.PeekKey();
+        var key = ConsoleGame.KeyboardManager.PeekKey();
         if (key != null)
         {
             if (key.Value.Key == Up)
             {
                 BikeDirection = Go.Up;
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
             }
             if (key.Value.Key == Left)
             {
                 BikeDirection = Go.Left;
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
             }
             if (key.Value.Key == Right)
             {
                 BikeDirection = Go.Right;
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
             }
             if (key.Value.Key == Down)
             {
                 BikeDirection = Go.Down;
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
             }
         }
 

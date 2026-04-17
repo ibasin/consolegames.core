@@ -45,24 +45,24 @@ public class RightPlayer : TangibleGameObject
         Cooldown--;
         if (Cooldown < 0) Cooldown = 0;
             
-        var key = Game.KeyboardManager.PeekKey();
+        var key = ConsoleGame.KeyboardManager.PeekKey();
         if (key != null)
         {
             if (key.Value.Key == ConsoleKey.UpArrow)
             {
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
                 var location = Location.Move(Go.Up);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
             if (key.Value.Key == ConsoleKey.DownArrow)
             {
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
                 var location = Location.Move(Go.Down);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
             if (key.Value.Key == ConsoleKey.LeftArrow && Cooldown == 0)
             {
-                Game.KeyboardManager.ReadKey();
+                ConsoleGame.KeyboardManager.ReadKey();
                 Cooldown = 20;
 
                 var bullet = new Bullet(Location.Move(Go.Left).Move(Go.Down, 3), Go.Left);

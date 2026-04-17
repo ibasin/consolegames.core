@@ -1,6 +1,17 @@
 ﻿namespace LvivPK01GameEngine;
 
-public abstract class ConsoleGame<TGame> : Game where TGame : ConsoleGame<TGame>
+public abstract class ConsoleGame : Game
+{
+    #region Constrcutors
+    protected ConsoleGame(string name) : base(name) { }
+    #endregion
+
+    #region Properties
+    public static ConsoleKeyboardManager KeyboardManager { get; } = new();
+    #endregion
+}
+
+public abstract class ConsoleGame<TGame> : ConsoleGame where TGame : ConsoleGame<TGame>
 {
     #region Constructors
     protected ConsoleGame(string name) : base(name)

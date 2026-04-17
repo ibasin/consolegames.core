@@ -19,7 +19,6 @@ public abstract class Game : IDisposable
 
     #region Properties
     public static Random Rnd { get; set; } = new();
-    public static ConsoleKeyboardManager KeyboardManager { get; } = new();
 
     public List<GameObject> GameObjects { get; set; } = new();
     protected int IterationSleep { get; set; }
