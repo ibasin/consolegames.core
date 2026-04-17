@@ -7,6 +7,11 @@ public abstract class GraphicGame : Game
     #region Constrcutors
     protected GraphicGame(string name) : base(name) { }
     #endregion
+
+    #region Properties
+    public static GraphicKeyboardManager KeyboardManager { get; } = new();
+    #endregion
+
 }
 
 public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame<TGame>
