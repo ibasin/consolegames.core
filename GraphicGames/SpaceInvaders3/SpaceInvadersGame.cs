@@ -8,6 +8,7 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
     #region Constructors
     public SpaceInvadersGame() : base("Space Invaders3", 1800, 1200, Color.Black)
     {
+        Current.PlaySound("Resources/launch-sequence.mp3");
         Current.ShowSplashScreen("Resources/splash.png", 3000);
         
         var playerShip = new PlayerShip(Point.Zero);

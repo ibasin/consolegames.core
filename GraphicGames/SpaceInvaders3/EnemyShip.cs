@@ -27,6 +27,8 @@ public class EnemyShip : TangibleGameObject
             SpaceInvadersGame.Current.GameObjects.Add(missile);
 
             MissileCooldown = 1000;
+
+            SpaceInvadersGame.Current.PlaySound("Resources/missile-launch.mp3");
         }
 
         var random = Random.Shared.Next(250) + 1;

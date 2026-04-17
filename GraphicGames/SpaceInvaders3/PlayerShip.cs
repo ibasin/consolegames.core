@@ -39,6 +39,8 @@ namespace SpaceInvaders3
                     SpaceInvadersGame.Current.GameObjects.Add(missile2);
 
                     MissileCooldown = 800;
+
+                    SpaceInvadersGame.Current.PlaySound("Resources/missile-launch.mp3");
                 }
 
                 if (Body.IsFullyValidAtLocation(location)) Location = location;

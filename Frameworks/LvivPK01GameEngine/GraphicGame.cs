@@ -25,6 +25,7 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
         BackgroundColor = backgroundColor;
 
         Raylib.InitWindow(width, height, name);
+        Raylib.InitAudioDevice();
         Raylib.SetExitKey(KeyboardKey.Null);
     }
     #endregion
@@ -138,6 +139,12 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
         Raylib.EndDrawing();
 
         Thread.Sleep(milliseconds);
+    }
+
+    public virtual void PlaySound(string soundPath)
+    {
+        Sound sound = Raylib.LoadSound(soundPath);
+        Raylib.PlaySound(sound);
     }
     #endregion
 
