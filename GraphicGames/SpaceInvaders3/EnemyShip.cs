@@ -10,7 +10,7 @@ public class EnemyShip : TangibleGameObject
     {
         Location = location;
 
-        Body = new GraphicSprite(Raylib.LoadTexture("enemy.png"), 0.12f);
+        Body = new GraphicSprite(Raylib.LoadTexture("Resources/enemy.png"), 0.12f);
     }
     #endregion
 

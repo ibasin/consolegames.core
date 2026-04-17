@@ -10,7 +10,7 @@ public class Missile : TangibleGameObject
     {
         Location = location;
         Direction = direction;
-        Body = new GraphicSprite(Raylib.LoadTexture("missile.png"), 0.015f);
+        Body = new GraphicSprite(Raylib.LoadTexture("Resources/missile.png"), 0.015f);
     }
     #endregion
 

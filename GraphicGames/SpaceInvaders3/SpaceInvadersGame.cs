@@ -9,7 +9,7 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
     #region Constructors
     public SpaceInvadersGame() : base("Space Invaders3", 1800, 1200, Color.Black)
     {
-        Current.ShowSplashScreen("splash.png", 3000);
+        Current.ShowSplashScreen("Resources/splash.png", 3000);
         
         var playerShip = new PlayerShip(Point.Zero);
         playerShip.Location = new Point(Point.WindowCenter.X - playerShip.Body.Size.X / 2, SpaceInvadersGame.Current.WindowHeight - playerShip.Body.Size.Y - 40);
