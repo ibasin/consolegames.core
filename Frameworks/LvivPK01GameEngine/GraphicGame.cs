@@ -84,11 +84,11 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
         {
             ShowMessage(ex.Message);
 
-            var key = 0;
-            while (key == 0)
+            var key = KeyboardKey.Null;
+            while (key == KeyboardKey.Null)
             {
                 Raylib.PollInputEvents();
-                key = Raylib.GetKeyPressed();
+                key = (KeyboardKey)Raylib.GetKeyPressed();
             }
         }
         return this;
