@@ -38,7 +38,7 @@ namespace SpaceInvaders3
                     missile2.Location = Location.Move(Go.Right, Body.Size.X * 3 / 4 - missile2.Body.Size.X / 2).Move(Go.Down, Body.Size.Y / 2);
                     SpaceInvadersGame.Current.GameObjects.Add(missile2);
 
-                    MissileCooldown = 40;
+                    MissileCooldown = 800;
                 }
 
                 if (Body.IsFullyValidAtLocation(location)) Location = location;

@@ -17,18 +17,13 @@ public abstract class GraphicGame : Game
 public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame<TGame>
 {
     #region Constructors
-    protected GraphicGame(string name, int width, int height, Color initialBackgroundColor) : base(name)
+    protected GraphicGame(string name, int width, int height, Color backgroundColor) : base(name)
     {
         WindowWidth = width;
         WindowHeight = height;
 
         Raylib.InitWindow(width, height, name);
-
         Raylib.SetExitKey(KeyboardKey.Null);
-
-        Raylib.BeginDrawing();
-        Raylib.ClearBackground(initialBackgroundColor);
-        Raylib.EndDrawing();
     }
     #endregion
 
@@ -58,6 +53,7 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
                 KeyboardManager.Update();
 
                 Raylib.BeginDrawing();
+                Raylib.ClearBackground(BackgroundColor);
 
                 //Round-robin pre-update all game objects
                 foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
@@ -74,6 +70,7 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
 
                 //Round-robin post-update all game objects
                 foreach (var gameObject in GameObjects.ToArray()) gameObject.PostUpdate();
+
 
                 //Delete kills
                 foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
@@ -120,5 +117,6 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
 
     #region Properties
     public static TGame Current => (TGame)CurrentInternal;
+    public Color BackgroundColor { get; set; }
     #endregion
 }
