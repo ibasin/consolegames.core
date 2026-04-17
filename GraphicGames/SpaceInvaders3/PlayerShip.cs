@@ -16,30 +16,31 @@ namespace SpaceInvaders3
         #region Overrides
         public override void Update()
         {
+            Location = Location.Move(Go.Right);
             //MissileCooldown--;
             //if (MissileCooldown < 0) MissileCooldown = 0;
 
             //while (true)
             //{
-                //var key = Game.KeyboardManager.ReadKey();
-                //if (key == null) break;
+            //var key = Game.KeyboardManager.ReadKey();
+            //if (key == null) break;
 
-                //var location = Location;
+            //var location = Location;
 
-                //if (key.Value.Key == ConsoleKey.RightArrow) location = Location.Move(DirectionEnum.Right);
-                //if (key.Value.Key == ConsoleKey.LeftArrow) location = Location.Move(DirectionEnum.Left);
-                //if (key.Value.Key == ConsoleKey.Spacebar && MissileCooldown == 0)
-                //{
-                //    var missile1 = new Missile(Location.Move(DirectionEnum.Down), DirectionEnum.Up);
-                //    SpaceInvadersGame.Current!.GameObjects.Add(missile1);
+            //if (key.Value.Key == ConsoleKey.RightArrow) location = Location.Move(DirectionEnum.Right);
+            //if (key.Value.Key == ConsoleKey.LeftArrow) location = Location.Move(DirectionEnum.Left);
+            //if (key.Value.Key == ConsoleKey.Spacebar && MissileCooldown == 0)
+            //{
+            //    var missile1 = new Missile(Location.Move(DirectionEnum.Down), DirectionEnum.Up);
+            //    SpaceInvadersGame.Current!.GameObjects.Add(missile1);
 
-                //    var missile2 = new Missile(Location.Move(DirectionEnum.Down).Move(DirectionEnum.Right, 4), DirectionEnum.Up);
-                //    SpaceInvadersGame.Current.GameObjects.Add(missile2);
+            //    var missile2 = new Missile(Location.Move(DirectionEnum.Down).Move(DirectionEnum.Right, 4), DirectionEnum.Up);
+            //    SpaceInvadersGame.Current.GameObjects.Add(missile2);
 
-                //    MissileCooldown = 4;
-                //}
+            //    MissileCooldown = 4;
+            //}
 
-                //if (Body.IsFullyValidAtLocation(location)) Location = location;
+            //if (Body.IsFullyValidAtLocation(location)) Location = location;
             //}
         }
         public override void Draw()

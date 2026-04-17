@@ -14,6 +14,8 @@ public abstract class ConsoleGame<TGame> : Game where TGame : ConsoleGame<TGame>
         //Hide Cursor make bg black
         Console.BackgroundColor = ConsoleColor.Black;
         Console.CursorVisible = false;
+
+        IterationSleep = 50;
     }
     #endregion
 

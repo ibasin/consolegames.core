@@ -17,8 +17,6 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
 
         //var scoreKeeper = new ScoreKeeper();
         //GameObjects.Add(scoreKeeper);
-
-        IterationSleep = 250;
     }
     #endregion
 }

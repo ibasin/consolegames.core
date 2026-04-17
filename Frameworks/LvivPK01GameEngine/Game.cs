@@ -22,7 +22,7 @@ public abstract class Game : IDisposable
     public static KeyboardManager KeyboardManager { get; } = new();
 
     public List<GameObject> GameObjects { get; set; } = new();
-    protected int IterationSleep { get; set; } = 50;
+    protected int IterationSleep { get; set; }
 
     public string Name { get; }
 
