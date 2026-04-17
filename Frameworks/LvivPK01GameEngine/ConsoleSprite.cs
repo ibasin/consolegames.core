@@ -1,4 +1,6 @@
-﻿namespace LvivPK01GameEngine;
+﻿using Raylib_cs;
+
+namespace LvivPK01GameEngine;
 
 public class ConsoleSprite
 {
@@ -129,25 +131,33 @@ public class ConsoleSprite
 
 public class GraphicSprite
 {
+    #region Methods
     public bool Draw(Point location)
     {
-        var result = true;
-        foreach (var pointWithCharAndColor in PointsWithCharAndColor)
-        {
-            var pointResult = pointWithCharAndColor.Draw(location);
-            result &= pointResult;
-        }
-        return result;
+        Raylib.DrawTexture(Texture, location.X, location.Y, Color.White);
+        
+        //var result = true;
+        //foreach (var pointWithCharAndColor in PointsWithCharAndColor)
+        //{
+        //    var pointResult = pointWithCharAndColor.Draw(location);
+        //    result &= pointResult;
+        //}
+        //return result;
     }
     public bool Erase(Point location, ConsoleColor bgColor)
     {
-        var result = true;
-        foreach (var pointWithCharAndColor in PointsWithCharAndColor)
-        {
-            var pointResult = pointWithCharAndColor.Erase(location, bgColor);
-            result &= pointResult;
-        }
-        return result;
+        Raylib.
+        //var result = true;
+        //foreach (var pointWithCharAndColor in PointsWithCharAndColor)
+        //{
+        //    var pointResult = pointWithCharAndColor.Erase(location, bgColor);
+        //    result &= pointResult;
+        //}
+        //return result;
     }
+    #endregion
 
+    #region Properties
+    public Texture2D Texture { get; }
+    #endregion
 }

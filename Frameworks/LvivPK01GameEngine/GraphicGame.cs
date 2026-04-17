@@ -5,11 +5,12 @@ namespace LvivPK01GameEngine;
 public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
 {
     #region Constructors
-    protected GraphicGame(string name, int width, int height) : base(name)
+    protected GraphicGame(string name, int width, int height, Color initialBackgroundColor) : base(name)
     {
         WindowWidth = width;
         WindowHeight = height;
         Raylib.InitWindow(width, height, name);
+        Raylib.ClearBackground(initialBackgroundColor);
     }
     #endregion
 

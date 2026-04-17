@@ -1,6 +1,6 @@
 ﻿namespace LvivPK01GameEngine;
 
-public struct Point
+public struct Point : IEquatable<Point>
 {
     #region Embedded Types
     public readonly struct PointViolations
