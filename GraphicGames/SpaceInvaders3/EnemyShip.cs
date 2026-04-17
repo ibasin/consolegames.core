@@ -51,8 +51,11 @@ public class EnemyShip : TangibleGameObject
             var explosion = new Explosion(SpaceInvadersGame.Current.Player.Location);
             SpaceInvadersGame.Current.GameObjects.Add(explosion);
 
-            SpaceInvadersGame.Current.Player.ToDelete = true;
-            throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}", (explosion.IterationsPerFrame + 1) * explosion.Body.Frames.Length);
+            if (SpaceInvadersGame.Current.Player.ToDelete != true)
+            {
+                SpaceInvadersGame.Current.Player.ToDelete = true;
+                throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}", (explosion.IterationsPerFrame + 1) * explosion.Body.Frames.Length);
+            }
         }
 
         if (Body.IsFullyValidAtLocation(location)) Location = location;
@@ -93,7 +96,6 @@ public class EnemyShip : TangibleGameObject
 
                     ScoreKeeper.DeadEnemiesCount++;
 
-                    ToDelete = true;
                     SpaceInvadersGame.Current.Player.ToDelete = true;
                     throw new GameOverException($"You collided with an enemy! Score {ScoreKeeper.DeadEnemiesCount}", (explosion.IterationsPerFrame + 1) * explosion.Body.Frames.Length);
                 }
