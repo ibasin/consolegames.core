@@ -6,13 +6,10 @@ public class GraphicSprite
 {
     #region Constructors
     // ReSharper disable once IntroduceOptionalParameters.Global
-    public GraphicSprite(Texture2D texture, Color tintColor) : this(texture, tintColor, 1.0f) { }
-    public GraphicSprite(Texture2D texture, float scale) : this(texture, Color.White, scale) { }
-    public GraphicSprite(Texture2D texture, Color tintColor, float scale)
+    public GraphicSprite(Texture2D texture, float scale = 1.0f)
     {
         Texture = texture;
         Scale = scale;
-        TinColor = tintColor;
     }
     #endregion
     
@@ -20,7 +17,7 @@ public class GraphicSprite
     public virtual bool Draw(Point location)
     {
         var result = IsFullyValidAtLocation(location);
-        Raylib.DrawTextureEx(Texture, location.ToVector2(), 0, Scale, Color.White);
+        Raylib.DrawTextureEx(Texture, location.ToVector2(), Rotation, Scale, TintColor);
         return result;
     }
     public virtual bool Erase(Point location, Color bgColor)
@@ -75,6 +72,7 @@ public class GraphicSprite
     #region Properties
     public Texture2D Texture { get; }
     public float Scale { get; set; }
-    public Color TinColor { get; set; }
+    public Color TintColor { get; set; } = Color.White;
+    public float Rotation { get; set; } = 0;
     #endregion
 }
