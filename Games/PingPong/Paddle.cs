@@ -34,7 +34,7 @@ public abstract class Paddle : TangibleGameObject
         if (Surface.IsCollidingAtLocation(Location, ball.Location))
         {
             ball.VX = -ball.VX;
-            ball.VY += (double)Speed / 2 + (Game.Rnd.NextDouble()*0.25 - 0.125); //we slightly randomize the hit
+            ball.VY += (double)Speed / 2 + (Random.Shared.NextDouble()*0.25 - 0.125); //we slightly randomize the hit
         }
         base.PostUpdate();
     }

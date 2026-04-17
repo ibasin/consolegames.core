@@ -12,9 +12,9 @@ public class Ball : TangibleGameObject
         Y = Math.Round((double)PingPongGame.Current.WindowHeight / 2);
         Location = new Point((int)X, (int)Y);
 
-        vx ??= Game.Rnd.Next(1) == 0 ? -1 : 1;
+        vx ??= Random.Shared.Next(1) == 0 ? -1 : 1;
         VX = vx.Value;
-        VY = Game.Rnd.NextDouble()*2.4 - 1.2;
+        VY = Random.Shared.NextDouble()*2.4 - 1.2;
     }
     #endregion
 

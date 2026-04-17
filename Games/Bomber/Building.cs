@@ -10,7 +10,7 @@ public class Building : TangibleGameObject
         FgColor = fgColor;
         BgColor = bgColor;
         X = x;
-        Height = Game.Rnd.Next(2, BomberGame.Current.WindowHeight / 2);
+        Height = Random.Shared.Next(2, BomberGame.Current.WindowHeight / 2);
     }
     #endregion
         

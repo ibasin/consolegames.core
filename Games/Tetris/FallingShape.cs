@@ -8,8 +8,8 @@ public class FallingShape : TangibleGameObject
     public FallingShape()
     {
         Location = new Point((TetrisGame.Current.WindowWidth - 4)/2, 0);
-        ShapeIdx = Game.Rnd.Next(Data.NumOfShapes);
-        ShapeOrientationIdx = Game.Rnd.Next(4);
+        ShapeIdx = Random.Shared.Next(Data.NumOfShapes);
+        ShapeOrientationIdx = Random.Shared.Next(4);
         if (IsCollidingWithSomething()) throw new GameOverException($"ConsoleGame Over. Score: {TetrisGame.Score}");
     }
     #endregion

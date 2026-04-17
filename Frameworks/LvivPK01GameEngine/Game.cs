@@ -18,8 +18,6 @@ public abstract class Game : IDisposable
     #endregion
 
     #region Properties
-    public static Random Rnd { get; set; } = new();
-
     public List<GameObject> GameObjects { get; set; } = new();
     protected int IterationSleep { get; set; }
 

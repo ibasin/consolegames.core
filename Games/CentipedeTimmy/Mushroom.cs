@@ -18,7 +18,7 @@ public class Mushroom : TangibleGameObject
     }
     public static Mushroom CreateRandom()
     {
-        var location = new Point(Game.Rnd.Next(CentipedeGame.Current.WindowWidth - 2 - 3) + 1, Game.Rnd.Next(CentipedeGame.Current.WindowHeight - 2 - 3 - 3) + 1);
+        var location = new Point(Random.Shared.Next(CentipedeGame.Current.WindowWidth - 2 - 3) + 1, Random.Shared.Next(CentipedeGame.Current.WindowHeight - 2 - 3 - 3) + 1);
         return new Mushroom(location);
     }
     public static Mushroom GrowFromLocation(Point location)

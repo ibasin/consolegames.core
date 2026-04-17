@@ -54,7 +54,7 @@ public struct Point : IEquatable<Point>
 
     public static Point CreateRandom()
     {
-        return new Point(Game.Rnd.Next(Game.CurrentInternal.WindowWidth), Game.Rnd.Next(Game.CurrentInternal.WindowHeight));
+        return new Point(Random.Shared.Next(Game.CurrentInternal.WindowWidth), Random.Shared.Next(Game.CurrentInternal.WindowHeight));
     }
     #endregion
 

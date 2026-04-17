@@ -35,8 +35,8 @@ public class EnemyType1 : TangibleGameObject
         {
             Cooldown = 8;
 
-            //var stepAmount = Game.Rnd.Next(2,3);
-            //var randomizer = Game.Rnd.NextDouble();
+            //var stepAmount = Random.Shared.Next(2,3);
+            //var randomizer = Random.Shared.NextDouble();
             var dX = player.Location.X - Location.X;
             var dY = player.Location.Y - Location.Y;
                 

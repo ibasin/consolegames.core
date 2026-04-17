@@ -6,7 +6,7 @@ public class CactusGenerator : GameObject
 {
     public override void Update()
     {
-        if (Game.Rnd.Next(75) == 0)
+        if (Random.Shared.Next(75) == 0)
         {
             var count = 20;
             while (count-- >= 0)

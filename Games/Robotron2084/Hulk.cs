@@ -79,7 +79,7 @@ internal class Hulk : AnimateEnemy
                 else CurrentDirection = Go.Up;
             }
 
-            DirectionCooldown = RobotronGame.Rnd.Next(6);
+            DirectionCooldown = Random.Shared.Next(6);
         }
         else
         {
@@ -91,7 +91,7 @@ internal class Hulk : AnimateEnemy
         {
             var location = Location.Move(CurrentDirection);
             Location = location;
-            MoveCooldown = RobotronGame.Rnd.Next(10);
+            MoveCooldown = Random.Shared.Next(10);
         }
         else
         {

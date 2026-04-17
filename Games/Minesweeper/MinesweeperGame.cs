@@ -111,8 +111,8 @@ public class MinesweeperGame : ConsoleGame<MinesweeperGame>
         {
             while (true)
             {
-                var randomX = Rnd.Next(0, 20);
-                var randomY = Rnd.Next(0, 20);
+                var randomX = Random.Shared.Next(0, 20);
+                var randomY = Random.Shared.Next(0, 20);
                 if (GirdOfPlots[randomX, randomY].IsMineAllowed)
                 {
                     GirdOfPlots[randomX, randomY].IsMine = true;
