@@ -78,14 +78,11 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
         {
             ShowMessage(ex.Message);
 
-            int key = 0;
+            var key = 0;
             while (key == 0)
             {
-                Raylib.BeginDrawing();
+                Raylib.PollInputEvents();
                 key = Raylib.GetKeyPressed();
-                Raylib.EndDrawing();
-
-                Thread.Sleep(100);
             }
         }
         return this;
