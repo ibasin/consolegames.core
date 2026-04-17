@@ -12,7 +12,7 @@ public class EnemySpawner : GameObject
             var enemyShip = new EnemyShip(Point.Zero);
             var randomX = Random.Shared.Next(SpaceInvadersGame.Current.WindowWidth - enemyShip.Body.Size.X);
             enemyShip.Location = new Point(randomX, 3);
-            SpaceInvadersGame.Current!.GameObjects.Add(enemyShip);
+            SpaceInvadersGame.Current.GameObjects.Add(enemyShip);
             EnemiesCount++;
         }
     }

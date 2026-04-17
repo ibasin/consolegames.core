@@ -12,8 +12,8 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
         playerShip.Location = new Point(Point.WindowCenter.X - playerShip.Body.Size.X / 2, SpaceInvadersGame.Current.WindowHeight - playerShip.Body.Size.Y - 40);
         GameObjects.Add(playerShip);
 
-        //var enemySpawner = new EnemySpawner();
-        //GameObjects.Add(enemySpawner);
+        var enemySpawner = new EnemySpawner();
+        GameObjects.Add(enemySpawner);
 
         //var scoreKeeper = new ScoreKeeper();
         //GameObjects.Add(scoreKeeper);
