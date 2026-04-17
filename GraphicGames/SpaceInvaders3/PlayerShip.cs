@@ -30,12 +30,12 @@ namespace SpaceInvaders3
                 if (key == KeyboardKey.Left) location = Location.Move(Go.Left);
                 if (key== KeyboardKey.Space && MissileCooldown == 0)
                 {
-                    var missileForSizing = new Missile(Point.Zero, Go.Up);
-                    
-                    var missile1 = new Missile(Location.Move(Go.Right, Body.Size.X/4 - missileForSizing.Body.Size.X/2).Move(Go.Down, Body.Size.Y / 2), Go.Up);
+                    var missile1 = new Missile(Point.Zero, Go.Up);
+                    missile1.Location = Location.Move(Go.Right, Body.Size.X/4 - missile1.Body.Size.X/2).Move(Go.Down, Body.Size.Y / 2);
                     SpaceInvadersGame.Current!.GameObjects.Add(missile1);
 
-                    var missile2 = new Missile(Location.Move(Go.Right, Body.Size.X * 3 / 4 - missileForSizing.Body.Size.X / 2).Move(Go.Down, Body.Size.Y / 2), Go.Up);
+                    var missile2 = new Missile(Point.Zero, Go.Up);
+                    missile2.Location = Location.Move(Go.Right, Body.Size.X * 3 / 4 - missile2.Body.Size.X / 2).Move(Go.Down, Body.Size.Y / 2);
                     SpaceInvadersGame.Current.GameObjects.Add(missile2);
 
                     MissileCooldown = 40;

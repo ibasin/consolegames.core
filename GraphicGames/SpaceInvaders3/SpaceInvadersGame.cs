@@ -9,7 +9,7 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
     public SpaceInvadersGame() : base("Space Invaders3", 1800, 1200, Color.Black)
     {
         var playerShip = new PlayerShip(Point.Zero);
-        playerShip.Location = Point.WindowCenter.Move(Go.Left, playerShip.Body.Size.X / 2).Move(Go.Up, playerShip.Body.Size.Y / 2);
+        playerShip.Location = new Point(Point.WindowCenter.X - playerShip.Body.Size.X / 2, SpaceInvadersGame.Current.WindowHeight - playerShip.Body.Size.Y - 40);
         GameObjects.Add(playerShip);
 
         //var enemySpawner = new EnemySpawner();
