@@ -17,7 +17,7 @@ public class Explosion : TangibleGameObject
             Raylib.LoadTexture("Resources/explosion3.png"),
             Raylib.LoadTexture("Resources/explosion4.png")
         ];
-        Body = new GraphicAnimatedSprite(frames);
+        Body = new GraphicAnimatedSprite(frames, 1.2f);
 
         IterationsPerFrame = 100;
     }
