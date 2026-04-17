@@ -47,8 +47,10 @@ public class EnemyShip : TangibleGameObject
 
         if (Body.IsFullyValidAtLocation(location)) Location = location;
 
-        foreach (var gameObject in SpaceInvadersGame.Current.GameObjects)
+        for (var i = 0; i < SpaceInvadersGame.Current.GameObjects.Count; i++)
         {
+            var gameObject = SpaceInvadersGame.Current.GameObjects[i];
+
             if (gameObject is EnemyShip && !ReferenceEquals(this, gameObject))
             {
                 var otherEnemy = (EnemyShip)gameObject;
@@ -61,6 +63,9 @@ public class EnemyShip : TangibleGameObject
                     otherEnemy.ToDelete = true;
                     EnemySpawner.EnemiesCount -= 2;
                     ScoreKeeper.DeadEnemiesCount += 2;
+
+                    var explosion = new Explosion(otherEnemy.Location);
+                    SpaceInvadersGame.Current.GameObjects.Add(explosion);
                 }
             }
 
@@ -73,6 +78,10 @@ public class EnemyShip : TangibleGameObject
                     SpaceInvadersGame.Current.PlaySound(SpaceInvadersGame.Current.Explosion.Value);
 
                     ScoreKeeper.DeadEnemiesCount++;
+
+                    var explosion = new Explosion(player.Location);
+                    SpaceInvadersGame.Current.GameObjects.Add(explosion);
+
                     throw new GameOverException($"You collided with an enemy! Score {ScoreKeeper.DeadEnemiesCount}");
                 }
             }

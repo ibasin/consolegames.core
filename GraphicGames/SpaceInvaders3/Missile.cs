@@ -24,9 +24,11 @@ public class Missile : TangibleGameObject
 
         if (IterationCount++ > 120) //missile is armed after 100 iterations
         {
-            foreach (var gameObject in SpaceInvadersGame.Current.GameObjects)
+            for(var i = 0; i < SpaceInvadersGame.Current.GameObjects.Count; i++)
             {
+                var gameObject = SpaceInvadersGame.Current.GameObjects[i];
                 if (gameObject.ToDelete) continue;
+
 
                 if (gameObject is Missile && !ReferenceEquals(this, gameObject))
                 {
@@ -38,6 +40,9 @@ public class Missile : TangibleGameObject
 
                         ToDelete = true;
                         otherMissile.ToDelete = true;
+
+                        var explosion = new Explosion(otherMissile.Location);
+                        SpaceInvadersGame.Current.GameObjects.Add(explosion);
                     }
                 }
 
@@ -53,6 +58,9 @@ public class Missile : TangibleGameObject
                         enemy.ToDelete = true;
                         EnemySpawner.EnemiesCount--;
                         ScoreKeeper.DeadEnemiesCount++;
+
+                        var explosion = new Explosion(enemy.Location);
+                        SpaceInvadersGame.Current.GameObjects.Add(explosion);
                     }
                 }
 
@@ -63,6 +71,9 @@ public class Missile : TangibleGameObject
                     {
                         SpaceInvadersGame.Current.Explosion ??= Raylib.LoadSound("Resources/explosion.mp3");
                         SpaceInvadersGame.Current.PlaySound(SpaceInvadersGame.Current.Explosion.Value);
+
+                        var explosion = new Explosion(player.Location);
+                        SpaceInvadersGame.Current.GameObjects.Add(explosion);
 
                         throw new GameOverException($"You got shot by an enemy missile! Score {ScoreKeeper.DeadEnemiesCount}");
                     }
