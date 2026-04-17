@@ -1,4 +1,5 @@
 ﻿using Raylib_cs;
+using System.Numerics;
 
 namespace LvivPK01GameEngine;
 
@@ -112,6 +113,30 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
         Raylib.DrawText(text, textLocation.X, textLocation.Y, fontSize, Color.White);
 
         Raylib.EndDrawing();
+    }
+
+    public virtual void ShowSplashScreen(string imagePath, int milliseconds)
+    {
+        //draw background
+        Raylib.BeginDrawing();
+        var texture = Raylib.LoadTexture(imagePath);
+        var hScale = (float)Current.WindowWidth / texture.Width;
+        var vScale = (float)Current.WindowHeight / texture.Height;
+
+        if (hScale <= vScale)
+        {
+            var vOffset = (Current.WindowHeight - texture.Height * hScale) / 2;
+            Raylib.DrawTextureEx(texture, new Vector2(0, vOffset), 0, hScale, Color.White);
+        }
+        else
+        {
+            var hOffset = (Current.WindowWidth - texture.Width * vScale) / 2;
+            Raylib.DrawTextureEx(texture, new Vector2(hOffset, 0), 0, vScale, Color.White);
+        }
+
+        Raylib.EndDrawing();
+
+        Thread.Sleep(milliseconds);
     }
     #endregion
 
