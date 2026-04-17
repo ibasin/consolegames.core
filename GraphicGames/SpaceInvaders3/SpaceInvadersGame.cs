@@ -10,10 +10,10 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
     {
         Current.PlaySound("Resources/launch-sequence.mp3");
         Current.ShowSplashScreen("Resources/splash.png", 3000);
-        
-        var playerShip = new PlayerShip(Point.Zero);
-        playerShip.Location = new Point(Point.WindowCenter.X - playerShip.Body.Size.X / 2, SpaceInvadersGame.Current.WindowHeight - playerShip.Body.Size.Y - 40);
-        GameObjects.Add(playerShip);
+
+        Player = new PlayerShip(Point.Zero);
+        Player.Location = new Point(Point.WindowCenter.X - Player.Body.Size.X / 2, SpaceInvadersGame.Current.WindowHeight - Player.Body.Size.Y - 40);
+        GameObjects.Add(Player);
 
         var enemySpawner = new EnemySpawner();
         GameObjects.Add(enemySpawner);
@@ -24,6 +24,8 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
     #endregion
 
     #region Properties
+    public PlayerShip Player { get; }
+
     public Sound? MissileLaunch { get; set; }
     public Sound? Explosion { get; set; }
     #endregion

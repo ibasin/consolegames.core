@@ -43,7 +43,17 @@ public class EnemyShip : TangibleGameObject
         if (random > 75 && random <= 250) location = location; //stay in place
         #pragma warning restore CS1717 // Assignment made to same variable
 
-        if (location.Move(Go.Down, Body.Size.Y).Violations.YPlusViolation) throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}");
+        if (location.Move(Go.Down, Body.Size.Y).Violations.YPlusViolation)
+        {
+            SpaceInvadersGame.Current.Explosion ??= Raylib.LoadSound("Resources/explosion.mp3");
+            SpaceInvadersGame.Current.PlaySound(SpaceInvadersGame.Current.Explosion.Value);
+
+            var explosion = new Explosion(SpaceInvadersGame.Current.Player.Location);
+            SpaceInvadersGame.Current.GameObjects.Add(explosion);
+
+            SpaceInvadersGame.Current.Player.ToDelete = true;
+            throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}");
+        }
 
         if (Body.IsFullyValidAtLocation(location)) Location = location;
 
@@ -77,11 +87,13 @@ public class EnemyShip : TangibleGameObject
                     SpaceInvadersGame.Current.Explosion ??= Raylib.LoadSound("Resources/explosion.mp3");
                     SpaceInvadersGame.Current.PlaySound(SpaceInvadersGame.Current.Explosion.Value);
 
-                    ScoreKeeper.DeadEnemiesCount++;
-
                     var explosion = new Explosion(player.Location);
                     SpaceInvadersGame.Current.GameObjects.Add(explosion);
 
+                    ScoreKeeper.DeadEnemiesCount++;
+
+                    ToDelete = true;
+                    SpaceInvadersGame.Current.Player.ToDelete = true;
                     throw new GameOverException($"You collided with an enemy! Score {ScoreKeeper.DeadEnemiesCount}");
                 }
             }

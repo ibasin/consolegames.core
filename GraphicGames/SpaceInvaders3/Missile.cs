@@ -75,6 +75,8 @@ public class Missile : TangibleGameObject
                         var explosion = new Explosion(player.Location);
                         SpaceInvadersGame.Current.GameObjects.Add(explosion);
 
+                        ToDelete = true;
+                        player.ToDelete = true;
                         throw new GameOverException($"You got shot by an enemy missile! Score {ScoreKeeper.DeadEnemiesCount}");
                     }
                 }
