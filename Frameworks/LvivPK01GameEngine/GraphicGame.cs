@@ -1,4 +1,5 @@
 ﻿using Raylib_cs;
+using static System.Net.Mime.MediaTypeNames;
 
 namespace LvivPK01GameEngine;
 
@@ -75,14 +76,23 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
         }
         catch (GameOverException ex)
         {
-            //Console.BackgroundColor = ConsoleColor.Black;
-            //Console.ForegroundColor = ConsoleColor.Green;
-            //Console.Clear();
-            //Console.SetCursorPosition((Current.WindowWidth - ex.Message.Length) / 2, Current.WindowHeight / 2);
-            //Console.WriteLine(ex.Message);
-            //Console.ReadLine();
+            ShowMessage(ex.Message);
+            Thread.Sleep(10000);
         }
         return this;
+    }
+    public virtual void ShowMessage(string text)
+    {
+        Raylib.BeginDrawing();
+
+        Raylib.ClearBackground(Color.Black);
+
+        const int fontSize = 40;
+        int textWidth = Raylib.MeasureText(text, fontSize);
+        var textLocation = Point.WindowCenter.Move(Go.Left, textWidth / 2).Move(Go.Up, fontSize / 2);
+        Raylib.DrawText(text, textLocation.X, textLocation.Y, fontSize, Color.White);
+
+        Raylib.EndDrawing();
     }
     #endregion
 

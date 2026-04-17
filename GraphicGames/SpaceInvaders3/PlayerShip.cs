@@ -16,7 +16,8 @@ namespace SpaceInvaders3
         #region Overrides
         public override void Update()
         {
-            //Location = Location.Move(Go.Right);
+            Location = Location.Move(Go.Right);
+            if (!Body.IsFullyValidAtLocation(Location)) throw new GameOverException("Wow Game is over!");
             //MissileCooldown--;
             //if (MissileCooldown < 0) MissileCooldown = 0;
 
