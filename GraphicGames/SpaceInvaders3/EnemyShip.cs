@@ -20,24 +20,25 @@ public class EnemyShip : TangibleGameObject
         MissileCooldown--;
         if (MissileCooldown < 0) MissileCooldown = 0;
 
-        if (MissileCooldown == 0 && Random.Shared.Next(100) <= 4)
+        if (MissileCooldown == 0 && Random.Shared.Next(10000) <= 4)
         {
-            var missile = new Missile(Location.Move(Go.Down, 4).Move(Go.Right, 2), Go.Down);
+            var missile = new Missile(Point.Zero, Go.Down);
+            missile.Location = Location.Move(Go.Right, Body.Size.X / 2 - missile.Body.Size.X / 2);
             SpaceInvadersGame.Current.GameObjects.Add(missile);
 
-            MissileCooldown = 600;
+            MissileCooldown = 1000;
         }
 
-        var random = Random.Shared.Next(150) + 1;
+        var random = Random.Shared.Next(250) + 1;
 
         Point location = Location;
         if (random > 0 && random <= 5) location = location.Move(Go.Up);
         if (random > 5 && random <= 25) location = location.Move(Go.Down);
         if (random > 25 && random <= 50) location = location.Move(Go.Left);
         if (random > 50 && random <= 75) location = location.Move(Go.Right);
-        //if (random > 75 && random <= 150) location = location; //stay in place
+        if (random > 75 && random <= 250) location = location; //stay in place
 
-        //if (location.Move(Go.Down, 2).Violations.YPlusViolation) throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}");
+        if (location.Violations.YPlusViolation) throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}");
 
         if (Body.IsFullyValidAtLocation(location)) Location = location;
 
