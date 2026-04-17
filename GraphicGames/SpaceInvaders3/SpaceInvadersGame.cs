@@ -6,7 +6,7 @@ namespace SpaceInvaders3;
 public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
 {
     #region Constructors
-    public SpaceInvadersGame() : base("Space Invaders3", 800, 600, Color.Black)
+    public SpaceInvadersGame() : base("Space Invaders3", 1800, 1200, Color.Black)
     {
         var playerShip = new PlayerShip(Point.Zero);
         playerShip.Location = Point.WindowCenter.Move(Go.Left, playerShip.Body.Size.X / 2).Move(Go.Up, playerShip.Body.Size.Y - 2);

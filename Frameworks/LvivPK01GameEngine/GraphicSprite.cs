@@ -5,10 +5,14 @@ namespace LvivPK01GameEngine;
 public class GraphicSprite
 {
     #region Constructors
-    public GraphicSprite(Texture2D texture, float scale = 1.0f)
+    // ReSharper disable once IntroduceOptionalParameters.Global
+    public GraphicSprite(Texture2D texture, Color tintColor) : this(texture, tintColor, 1.0f) { }
+    public GraphicSprite(Texture2D texture, float scale) : this(texture, Color.White, scale) { }
+    public GraphicSprite(Texture2D texture, Color tintColor, float scale)
     {
         Texture = texture;
         Scale = scale;
+        TinColor = tintColor;
     }
     #endregion
     
@@ -18,7 +22,7 @@ public class GraphicSprite
         var result = IsFullyValidAtLocation(location);
         
         Raylib.BeginDrawing();
-        Raylib.DrawTextureEx(Texture, location.ToVector2(), 0, Scale, Color.Brown);
+        Raylib.DrawTextureEx(Texture, location.ToVector2(), 0, Scale, Color.White);
         Raylib.EndDrawing();
         
         return result;
@@ -79,5 +83,6 @@ public class GraphicSprite
     #region Properties
     public Texture2D Texture { get; }
     public float Scale { get; set; }
+    public Color TinColor { get; set; }
     #endregion
 }
