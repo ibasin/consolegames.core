@@ -1,11 +1,12 @@
 ﻿namespace LvivPK01GameEngine;
 
-public abstract class GameCore : IDisposable
+public abstract class Game : IDisposable
 {
     #region Constructors
-    protected GameCore(string name)
+    protected Game(string name)
     {
         Name = name;
+        CurrentInternal = this;
     }
     #endregion
 
@@ -93,21 +94,8 @@ public abstract class GameCore : IDisposable
 
     public abstract int WindowWidth { get; }
     public abstract int WindowHeight { get; }
-    #endregion
 
-}
-
-public abstract class GamePlus<TGame>: GameCore where TGame : GamePlus<TGame>
-{
-    #region Constructors
-    protected GamePlus(string name) : base(name)
-    {
-        Current = (TGame)this;
-    }
-    #endregion
-
-    #region Properties
-    public TGame Current { get; }
+    public static Game CurrentInternal { get; private set; } = null!;
     #endregion
 
 }

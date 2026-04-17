@@ -16,7 +16,7 @@ public class Ship : TangibleGameObject
     {
         while (true) 
         {
-            var key = ConsoleGame.KeyboardManager.ReadKey();
+            var key = Game.KeyboardManager.ReadKey();
 
             Cooldown--;
             if (Cooldown < 0) Cooldown = 0;

@@ -2,7 +2,7 @@
 
 namespace Y3Demo;
 
-public class StarGame : ConsoleGame
+public class StarGame : ConsoleGame<StarGame>
 {
     #region Constructors
     public StarGame() : base("Star")

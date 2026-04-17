@@ -51,7 +51,7 @@ public struct Point
 
     public static Point CreateRandom()
     {
-        return new Point(Game.Rnd.Next(Console.WindowWidth), Game.Rnd.Next(Console.WindowHeight));
+        return new Point(Game.Rnd.Next(Game.CurrentInternal.WindowWidth), Game.Rnd.Next(Game.CurrentInternal.WindowHeight));
     }
     #endregion
 

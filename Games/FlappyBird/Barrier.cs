@@ -11,7 +11,7 @@ public class Barrier : TangibleGameObject
         Body = new ConsoleSprite();
 
         const int holeSize = 5;
-        var topOfTheHole = ConsoleGame.Rnd.Next(2, Console.WindowHeight - 3 - holeSize);
+        var topOfTheHole = Game.Rnd.Next(2, Console.WindowHeight - 3 - holeSize);
             
         for(var i = 0; i < Console.WindowHeight - 1; i++)
         {

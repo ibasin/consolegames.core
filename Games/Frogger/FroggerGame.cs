@@ -2,7 +2,7 @@
 
 namespace FredFrogger;
 
-public class FredFroggerGame : ConsoleGame
+public class FredFroggerGame : ConsoleGame<FredFroggerGame>
 {
     #region Constructors
     public FredFroggerGame() : base("Frogger")

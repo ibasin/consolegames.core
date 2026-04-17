@@ -2,7 +2,7 @@
 
 namespace SpaceInvaders;
 
-public class SpaceInvadersGame : ConsoleGame
+public class SpaceInvadersGame : ConsoleGame<SpaceInvadersGame>
 {
     #region Constructors
     public SpaceInvadersGame() : base("Space Invaders")

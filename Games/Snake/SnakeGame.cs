@@ -2,7 +2,7 @@
 
 namespace Snake;
 
-public class SnakeGame : ConsoleGame
+public class SnakeGame : ConsoleGame<SnakeGame>
 {
     #region Constructors
     public SnakeGame() : base("Snake")

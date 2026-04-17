@@ -2,7 +2,7 @@
 
 namespace Tetris;
 
-public class TetrisGame : ConsoleGame
+public class TetrisGame : ConsoleGame<TetrisGame>
 {
     #region Constructors
     public TetrisGame() : base("Tetris")

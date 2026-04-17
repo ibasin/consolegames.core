@@ -28,7 +28,7 @@ public class DragonFly : TangibleGameObject
     {
         while (true)
         {
-            var key = ConsoleGame.KeyboardManager.ReadKey();
+            var key = Game.KeyboardManager.ReadKey();
             if (key != null)
             {
                 Point location = Location;

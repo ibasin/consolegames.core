@@ -2,7 +2,7 @@
 
 namespace Gun_Fight;
 
-public class GunFightGame : ConsoleGame
+public class GunFightGame : ConsoleGame<GunFightGame>
 {
     public GunFightGame() : base("Gun Fight")
     {

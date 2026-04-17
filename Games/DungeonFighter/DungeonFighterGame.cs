@@ -2,7 +2,7 @@
 
 namespace DungeonFighter;
 
-public class DungeonFighterGame : ConsoleGame
+public class DungeonFighterGame : ConsoleGame<DungeonFighterGame>
 {
     #region Constructors
     public DungeonFighterGame() : base("Dungeon Fighter")

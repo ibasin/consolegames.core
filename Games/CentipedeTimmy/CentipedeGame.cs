@@ -2,7 +2,7 @@
 
 namespace CentipedeTimmy;
 
-public class CentipedeGame : ConsoleGame
+public class CentipedeGame : ConsoleGame<CentipedeGame>
 {
     #region Constructors
     public CentipedeGame() : base("Centipide Timmy")

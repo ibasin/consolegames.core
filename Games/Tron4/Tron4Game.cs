@@ -2,7 +2,7 @@
 
 namespace Tron4;
 
-public class Tron4Game : ConsoleGame
+public class Tron4Game : ConsoleGame<Tron4Game>
 {
     #region Constructors
     public Tron4Game() : base("Tron4")

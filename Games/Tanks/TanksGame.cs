@@ -2,7 +2,7 @@
 
 namespace Tanks;
 
-public class TanksGame : ConsoleGame
+public class TanksGame : ConsoleGame<TanksGame>
 {
     #region Constructors
     public TanksGame() : base("Tanks")

@@ -2,7 +2,7 @@
 
 namespace PingPong;
 
-public class PingPongGame : ConsoleGame
+public class PingPongGame : ConsoleGame<PingPongGame>
 {
     #region Constructors
     public PingPongGame() : base("Ping Pong")

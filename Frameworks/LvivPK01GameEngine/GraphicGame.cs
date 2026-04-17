@@ -2,7 +2,7 @@
 
 namespace LvivPK01GameEngine;
 
-public abstract class GraphicGame : Game
+public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
 {
     #region Constructors
     protected GraphicGame(string name, int width, int height) : base(name)

@@ -17,7 +17,7 @@ public class KeyboardManager : GameObject
     public int ClearBuffer()
     {
         var counter = 0;
-        while (ConsoleGame.KeyboardManager.ReadKey() != null)
+        while (Game.KeyboardManager.ReadKey() != null)
         {
             counter++;
         }

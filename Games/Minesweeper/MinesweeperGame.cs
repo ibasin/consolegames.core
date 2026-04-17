@@ -2,7 +2,7 @@
 
 namespace Minesweeper;
 
-public class MinesweeperGame : ConsoleGame
+public class MinesweeperGame : ConsoleGame<MinesweeperGame>
 {
     #region Constructors
     public MinesweeperGame() : base("Minesweeper")

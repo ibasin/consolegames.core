@@ -14,7 +14,7 @@ public class Invader : TangibleOneSpaceGameObject
         Counter++;
         if (Counter % 3 == 0)
         {
-            var randomizer = ConsoleGame.Rnd.NextDouble();
+            var randomizer = Game.Rnd.NextDouble();
 
             if (randomizer < 0.05) SpaceInvadersGame.Current!.GameObjects.Add(new Bullet(Location.Move(DirectionEnum.Down), false, ConsoleColor.Red));
             else if (randomizer < 0.35) Location = Location.Move(DirectionEnum.Left);

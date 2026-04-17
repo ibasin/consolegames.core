@@ -16,7 +16,7 @@ public abstract class BigInsect : TangibleGameObject
     {
         var oldLocation = Location;
 
-        var directionValue = ConsoleGame.Rnd.Next(4);
+        var directionValue = Game.Rnd.Next(4);
         if (directionValue == 0) Location = Location.Move(DirectionEnum.Right);
         else if (directionValue == 1) Location = Location.Move(DirectionEnum.Left);
         else if (directionValue == 2) Location = Location.Move(DirectionEnum.Down);

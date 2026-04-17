@@ -21,7 +21,7 @@ public class LightCycle : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var key = ConsoleGame.KeyboardManager.PeekKey();
+        var key = Game.KeyboardManager.PeekKey();
         if (key != null)
         {
             //if (key.Value.Key == ConsoleKey.W || key.Value.Key == ConsoleKey.A || key.Value.Key == ConsoleKey.S || key.Value.Key == ConsoleKey.D)
@@ -34,7 +34,7 @@ public class LightCycle : TangibleGameObject
             else if (key.Value.Key == Left) BikeDirection = DirectionEnum.Left;
             else return;
 
-            ConsoleGame.KeyboardManager.ReadKey();
+            Game.KeyboardManager.ReadKey();
         }
 
         var head = Body.First();

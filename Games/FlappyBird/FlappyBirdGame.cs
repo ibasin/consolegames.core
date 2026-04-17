@@ -2,7 +2,7 @@
 
 namespace FlappyBird;
 
-public class FlappyBirdGame : ConsoleGame
+public class FlappyBirdGame : ConsoleGame<FlappyBirdGame>
 {
     #region constructors
     public FlappyBirdGame() : base("Flappy Bird")

@@ -2,7 +2,7 @@
 
 namespace Bomber;
 
-public class BomberGame : ConsoleGame
+public class BomberGame : ConsoleGame<BomberGame>
 {
     #region Constructors
     public BomberGame() : base("Bomber")

@@ -11,7 +11,7 @@ public class SpaceShip : TangibleOneSpaceGameObject
     #region Overrides
     public override void Update()
     {
-        var key = ConsoleGame.KeyboardManager.ReadKey();
+        var key = Game.KeyboardManager.ReadKey();
         if (key != null)
         {
             if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(DirectionEnum.Right);

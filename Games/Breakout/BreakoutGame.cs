@@ -2,7 +2,7 @@
 
 namespace Breakout;
 
-public class BreakoutGame : ConsoleGame
+public class BreakoutGame : ConsoleGame<BreakoutGame>
 {
     #region Constructors
     public BreakoutGame() : base("Breakout")

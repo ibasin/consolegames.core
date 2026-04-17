@@ -2,7 +2,7 @@
 
 namespace AsteroidDodge;
 
-public class AsteroidDodgeGame : ConsoleGame
+public class AsteroidDodgeGame : ConsoleGame<AsteroidDodgeGame>
 {
     #region Constructors
     public AsteroidDodgeGame() : base("Asteroid Dodge")

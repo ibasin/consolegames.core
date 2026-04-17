@@ -52,7 +52,7 @@ public class Frog : TangibleGameObject
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
 
-            while (ConsoleGame.KeyboardManager.ReadKey() != null)
+            while (Game.KeyboardManager.ReadKey() != null)
             {
             }
         }

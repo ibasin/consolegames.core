@@ -2,7 +2,7 @@
 
 namespace Robotron2084;
 
-public class RobotronGame : ConsoleGame
+public class RobotronGame : ConsoleGame<RobotronGame>
 {
     #region Constructors
     public RobotronGame() : base("Robotron 2084")

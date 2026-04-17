@@ -2,7 +2,7 @@
 
 namespace DotDemo;
 
-public class FlyDemoGame : ConsoleGame
+public class FlyDemoGame : ConsoleGame<FlyDemoGame>
 {
     #region Constructors
     public FlyDemoGame() : base("Fly Demo")
@@ -21,10 +21,10 @@ public class FlyDemoGame : ConsoleGame
         }
 
         //Big Insects
-        var spider = new Spider(new Point(ConsoleGame.Rnd.Next(0, Console.WindowWidth - 4), ConsoleGame.Rnd.Next(0, Console.WindowHeight - 4)));
+        var spider = new Spider(new Point(Game.Rnd.Next(0, Console.WindowWidth - 4), Game.Rnd.Next(0, Console.WindowHeight - 4)));
         GameObjects.Add(spider);
 
-        var firefly = new Firefly(new Point(ConsoleGame.Rnd.Next(0, Console.WindowWidth - 4), ConsoleGame.Rnd.Next(0, Console.WindowHeight - 4)));
+        var firefly = new Firefly(new Point(Game.Rnd.Next(0, Console.WindowWidth - 4), Game.Rnd.Next(0, Console.WindowHeight - 4)));
         GameObjects.Add(firefly);
 
         //DragonFly

@@ -22,7 +22,7 @@ public class Cactus : TangibleGameObject
         
     public static Cactus CreateRandom()
     {
-        var location = new Point(ConsoleGame.Rnd.Next(Console.WindowWidth - 50 ) + 21, ConsoleGame.Rnd.Next(Console.WindowHeight - 4) + 1);
+        var location = new Point(Game.Rnd.Next(Console.WindowWidth - 50 ) + 21, Game.Rnd.Next(Console.WindowHeight - 4) + 1);
         return new Cactus(location);
     }
 

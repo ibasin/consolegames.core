@@ -17,7 +17,7 @@ public class Snake : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var key = ConsoleGame.KeyboardManager.ReadKey();
+        var key = Game.KeyboardManager.ReadKey();
         if (key != null)
         {
             if (key.Value.Key == ConsoleKey.UpArrow) SnakeDirection = DirectionEnum.Up;

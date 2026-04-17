@@ -1,6 +1,6 @@
 ﻿namespace LvivPK01GameEngine;
 
-public abstract class ConsoleGame : Game
+public abstract class ConsoleGame<TGame> : Game where TGame : ConsoleGame<TGame>
 {
     #region Constructors
     protected ConsoleGame(string name) : base(name) { }
@@ -9,5 +9,9 @@ public abstract class ConsoleGame : Game
     #region Overrides
     public override int WindowWidth => Console.WindowWidth;
     public override int WindowHeight => Console.WindowHeight;
+    #endregion
+
+    #region Properties
+    public TGame Current => (TGame)CurrentInternal;
     #endregion
 }

@@ -34,7 +34,7 @@ namespace SpaceInvaders3
 
             while (true)
             {
-                var key = ConsoleGame.KeyboardManager.ReadKey();
+                var key = Game.KeyboardManager.ReadKey();
                 if (key == null) break;
 
                 var location = Location;

@@ -2,7 +2,7 @@
 
 namespace SpaceInvaders3;
 
-public class SpaceInvadersGame : GraphicGame
+public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
 {
     #region Constructors
     public SpaceInvadersGame() : base("Space Invaders3", 800, 600)

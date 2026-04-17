@@ -12,9 +12,9 @@ public class Ball : TangibleGameObject
         Y = Math.Round((double)Console.WindowHeight / 2);
         Location = new Point((int)X, (int)Y);
 
-        vx ??= ConsoleGame.Rnd.Next(1) == 0 ? -1 : 1;
+        vx ??= Game.Rnd.Next(1) == 0 ? -1 : 1;
         VX = vx.Value;
-        VY = ConsoleGame.Rnd.NextDouble()*2.4 - 1.2;
+        VY = Game.Rnd.NextDouble()*2.4 - 1.2;
     }
     #endregion
 

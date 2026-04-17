@@ -30,7 +30,7 @@ public class Star : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var key = ConsoleGame.KeyboardManager.ReadKey();
+        var key = Game.KeyboardManager.ReadKey();
         if (key != null)
         {
             var newLocation = Location;
@@ -42,12 +42,12 @@ public class Star : TangibleGameObject
 
             if (Body.IsFullyValidAtLocation(newLocation)) Location = newLocation;
         }
-        ConsoleGame.KeyboardManager.ClearBuffer();
+        Game.KeyboardManager.ClearBuffer();
 
         //this version is when you want to process all keypresses 
         //while (true)
         //{
-        //    var key = ConsoleGame.KeyboardManager.ReadKey();
+        //    var key = Game.KeyboardManager.ReadKey();
         //    if (key != null)
         //    {
         //        var newLocation = Location;

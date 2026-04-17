@@ -2,7 +2,7 @@
 
 namespace _TRONOAH_;
 
-public class TronoahGame : ConsoleGame
+public class TronoahGame : ConsoleGame<TronoahGame>
 {
     #region Constructors
     public TronoahGame() : base("TRONOAH")

@@ -39,8 +39,8 @@ public class Asteroid : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        ConsoleGame.KeyboardManager.PeekKey();
-        //var key = ConsoleGame.KeyboardManager.PeekKey();
+        Game.KeyboardManager.PeekKey();
+        //var key = Game.KeyboardManager.PeekKey();
 
         X += VX;
         Y += VY;

@@ -18,7 +18,7 @@ public class Escapest : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var key = ConsoleGame.KeyboardManager.ReadKey();
+        var key = Game.KeyboardManager.ReadKey();
         if (key != null && JumpCooldownTimer > JumpCooldownCap)
         {
             if (key.Value.Key == ConsoleKey.Spacebar && Location.Y == 29)

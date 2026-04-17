@@ -2,7 +2,7 @@
 
 namespace Escape_room;
 
-public class EscapeRoomGame : ConsoleGame
+public class EscapeRoomGame : ConsoleGame<EscapeRoomGame>
 {
     #region Constructors
     public EscapeRoomGame() : base("Escape Room")

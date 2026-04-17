@@ -8,8 +8,8 @@ public class FallingShape : TangibleGameObject
     public FallingShape()
     {
         Location = new Point((Console.WindowWidth - 4)/2, 0);
-        ShapeIdx = ConsoleGame.Rnd.Next(Data.NumOfShapes);
-        ShapeOrientationIdx = ConsoleGame.Rnd.Next(4);
+        ShapeIdx = Game.Rnd.Next(Data.NumOfShapes);
+        ShapeOrientationIdx = Game.Rnd.Next(4);
         if (IsCollidingWithSomething()) throw new GameOverException($"ConsoleGame Over. Score: {TetrisGame.Score}");
     }
     #endregion
@@ -19,10 +19,10 @@ public class FallingShape : TangibleGameObject
     {
         for (var i = 0; i < 4; i++)
         {
-            var key = ConsoleGame.KeyboardManager.PeekKey();
+            var key = Game.KeyboardManager.PeekKey();
             if (key != null)
             {
-                ConsoleGame.KeyboardManager.ReadKey();
+                Game.KeyboardManager.ReadKey();
                 if (key.Value.Key == ConsoleKey.LeftArrow)
                 {
                     Location = Location.Move(DirectionEnum.Left);
