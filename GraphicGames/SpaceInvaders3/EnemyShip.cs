@@ -60,6 +60,7 @@ public class EnemyShip : TangibleGameObject
         for (var i = 0; i < SpaceInvadersGame.Current.GameObjects.Count; i++)
         {
             var gameObject = SpaceInvadersGame.Current.GameObjects[i];
+            if (gameObject.ToDelete) continue;
 
             if (gameObject is EnemyShip && !ReferenceEquals(this, gameObject))
             {
