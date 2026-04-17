@@ -7,7 +7,7 @@ public class EnemySpawner : GameObject
     #region Overrides
     public override void Update()
     {
-        if (EnemiesCount < 5 && Random.Shared.Next(30000) <= 2 || EnemiesCount == 0)
+        if (EnemiesCount < 5 && Random.Shared.Next(20000) <= 2 || EnemiesCount == 0)
         {
             var enemyShip = new EnemyShip(Point.Zero);
             var randomX = Random.Shared.Next(SpaceInvadersGame.Current.WindowWidth - enemyShip.Body.Size.X);

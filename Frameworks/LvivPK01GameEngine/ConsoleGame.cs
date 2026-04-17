@@ -48,37 +48,31 @@ public abstract class ConsoleGame<TGame> : ConsoleGame where TGame : ConsoleGame
         {
             while (true)
             {
-                //Run keyboard manager
                 KeyboardManager.Update();
-
-                //Round-robin pre-update all game objects
-                foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
-
-                //Round-robin update all game objects
-                foreach (var gameObject in GameObjects.ToArray())
-                {
-                    var tangibleGameObject = gameObject as TangibleGameObject;
-
-                    tangibleGameObject?.Erase();
-                    gameObject.Update();
-                    tangibleGameObject?.Draw();
-                }
-
-                //Round-robin post-update all game objects
-                foreach (var gameObject in GameObjects.ToArray()) gameObject.PostUpdate();
-
-                //Delete kills
-                foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
-                {
-                    if (gameObject is TangibleGameObject tangibleGameObject) tangibleGameObject.Erase();
-                    GameObjects.Remove(gameObject);
-                }
-
-                Thread.Sleep(IterationSleep);
+                RunSingleIterationWithoutKeyboard();
             }
         }
         catch (GameOverException ex)
         {
+            //Delete kills
+            foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
+            {
+                if (gameObject is TangibleGameObject tangibleGameObject) tangibleGameObject.Erase();
+                GameObjects.Remove(gameObject);
+            }
+
+            for (var i = 0; i < ex.DelayIterations; i++)
+            {
+                try
+                {
+                    RunSingleIterationWithoutKeyboard();
+                }
+                catch (Exception)
+                {
+                    //Ignore
+                }
+            }
+
             if (ex.Message != "")
             {
                 Console.BackgroundColor = ConsoleColor.Black;
@@ -89,6 +83,33 @@ public abstract class ConsoleGame<TGame> : ConsoleGame where TGame : ConsoleGame
                 Console.ReadLine();
             }
         }
+    }
+    protected virtual void RunSingleIterationWithoutKeyboard()
+    {
+        //Round-robin pre-update all game objects
+        foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
+
+        //Round-robin update all game objects
+        foreach (var gameObject in GameObjects.ToArray())
+        {
+            var tangibleGameObject = gameObject as TangibleGameObject;
+
+            tangibleGameObject?.Erase();
+            gameObject.Update();
+            tangibleGameObject?.Draw();
+        }
+
+        //Round-robin post-update all game objects
+        foreach (var gameObject in GameObjects.ToArray()) gameObject.PostUpdate();
+
+        //Delete kills
+        foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
+        {
+            if (gameObject is TangibleGameObject tangibleGameObject) tangibleGameObject.Erase();
+            GameObjects.Remove(gameObject);
+        }
+
+        Thread.Sleep(IterationSleep);
     }
     #endregion
 

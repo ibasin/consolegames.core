@@ -1,5 +1,6 @@
 ﻿using Raylib_cs;
 using System.Numerics;
+using System.Runtime.Serialization;
 
 namespace LvivPK01GameEngine;
 
@@ -52,39 +53,8 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
         {
             while (!Raylib.WindowShouldClose())
             {
-                //Run keyboard manager
                 KeyboardManager.Update();
-
-                Raylib.BeginDrawing();
-                Raylib.ClearBackground(BackgroundColor);
-
-                //Round-robin pre-update all game objects
-                foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
-
-                //Round-robin update all game objects
-                foreach (var gameObject in GameObjects.ToArray())
-                {
-                    var tangibleGameObject = gameObject as TangibleGameObject;
-
-                    tangibleGameObject?.Erase();
-                    gameObject.Update();
-                    tangibleGameObject?.Draw();
-                }
-
-                //Round-robin post-update all game objects
-                foreach (var gameObject in GameObjects.ToArray()) gameObject.PostUpdate();
-
-
-                //Delete kills
-                foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
-                {
-                    if (gameObject is TangibleGameObject tangibleGameObject) tangibleGameObject.Erase();
-                    GameObjects.Remove(gameObject);
-                }
-
-                Raylib.EndDrawing();
-
-                Thread.Sleep(IterationSleep);
+                RunSingleIterationWithoutKeyboard();
             }
         }
         catch (GameOverException ex)
@@ -98,36 +68,14 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
 
             for (var i = 0; i < ex.DelayIterations; i++)
             {
-                Raylib.BeginDrawing();
-                Raylib.ClearBackground(BackgroundColor);
-
-                //Round-robin pre-update all game objects
-                foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
-
-                //Round-robin update all game objects
-                foreach (var gameObject in GameObjects.ToArray())
+                try
                 {
-                    var tangibleGameObject = gameObject as TangibleGameObject;
-
-                    tangibleGameObject?.Erase();
-                    gameObject.Update();
-                    tangibleGameObject?.Draw();
+                    RunSingleIterationWithoutKeyboard();
                 }
-
-                //Round-robin post-update all game objects
-                foreach (var gameObject in GameObjects.ToArray()) gameObject.PostUpdate();
-
-
-                //Delete kills
-                foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
+                catch (Exception)
                 {
-                    if (gameObject is TangibleGameObject tangibleGameObject) tangibleGameObject.Erase();
-                    GameObjects.Remove(gameObject);
+                    //Ignore
                 }
-
-                Raylib.EndDrawing();
-
-                Thread.Sleep(IterationSleep);
             }
 
             if (ex.Message != "")
@@ -141,6 +89,40 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
             }
         }
         return this;
+    }
+
+    protected virtual void RunSingleIterationWithoutKeyboard()
+    {
+        Raylib.BeginDrawing();
+        Raylib.ClearBackground(BackgroundColor);
+
+        //Round-robin pre-update all game objects
+        foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
+
+        //Round-robin update all game objects
+        foreach (var gameObject in GameObjects.ToArray())
+        {
+            var tangibleGameObject = gameObject as TangibleGameObject;
+
+            tangibleGameObject?.Erase();
+            gameObject.Update();
+            tangibleGameObject?.Draw();
+        }
+
+        //Round-robin post-update all game objects
+        foreach (var gameObject in GameObjects.ToArray()) gameObject.PostUpdate();
+
+
+        //Delete kills
+        foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
+        {
+            if (gameObject is TangibleGameObject tangibleGameObject) tangibleGameObject.Erase();
+            GameObjects.Remove(gameObject);
+        }
+
+        Raylib.EndDrawing();
+
+        Thread.Sleep(IterationSleep);
     }
     public virtual void ShowMessage(string text)
     {
