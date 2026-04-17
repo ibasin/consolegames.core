@@ -1,7 +1,7 @@
 ﻿namespace LvivPK01GameEngine;
 
 // ReSharper disable once ClassWithVirtualMembersNeverInherited.Global
-public class KeyboardManager : GameObject
+public class ConsoleKeyboardManager
 {
     #region Methods
     public ConsoleKeyInfo? PeekKey()
@@ -27,7 +27,7 @@ public class KeyboardManager : GameObject
     #endregion
 
     #region Overrides
-    public override void Update()
+    public virtual void Update()
     {
         //we can read up to 10 keys per iteration
         for(var i = 0; i < 10; i++)
