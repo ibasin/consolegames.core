@@ -89,6 +89,47 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
         }
         catch (GameOverException ex)
         {
+            //Delete kills
+            foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
+            {
+                if (gameObject is TangibleGameObject tangibleGameObject) tangibleGameObject.Erase();
+                GameObjects.Remove(gameObject);
+            }
+
+            for (var i = 0; i < ex.DelayIterations; i++)
+            {
+                Raylib.BeginDrawing();
+                Raylib.ClearBackground(BackgroundColor);
+
+                //Round-robin pre-update all game objects
+                foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
+
+                //Round-robin update all game objects
+                foreach (var gameObject in GameObjects.ToArray())
+                {
+                    var tangibleGameObject = gameObject as TangibleGameObject;
+
+                    tangibleGameObject?.Erase();
+                    gameObject.Update();
+                    tangibleGameObject?.Draw();
+                }
+
+                //Round-robin post-update all game objects
+                foreach (var gameObject in GameObjects.ToArray()) gameObject.PostUpdate();
+
+
+                //Delete kills
+                foreach (var gameObject in GameObjects.Where(x => x.ToDelete).ToArray())
+                {
+                    if (gameObject is TangibleGameObject tangibleGameObject) tangibleGameObject.Erase();
+                    GameObjects.Remove(gameObject);
+                }
+
+                Raylib.EndDrawing();
+
+                Thread.Sleep(IterationSleep);
+            }
+
             if (ex.Message != "")
             {
                 ShowMessage(ex.Message);

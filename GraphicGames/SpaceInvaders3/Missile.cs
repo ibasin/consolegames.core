@@ -77,7 +77,7 @@ public class Missile : TangibleGameObject
 
                         ToDelete = true;
                         player.ToDelete = true;
-                        throw new GameOverException($"You got shot by an enemy missile! Score {ScoreKeeper.DeadEnemiesCount}");
+                        throw new GameOverException($"You got shot by an enemy missile! Score {ScoreKeeper.DeadEnemiesCount}", (explosion.IterationsPerFrame + 1) * explosion.Body.Frames.Length);
                     }
                 }
             }
