@@ -16,11 +16,11 @@ public class Invader : TangibleOneSpaceGameObject
         {
             var randomizer = Game.Rnd.NextDouble();
 
-            if (randomizer < 0.05) SpaceInvadersGame.Current!.GameObjects.Add(new Bullet(Location.Move(DirectionEnum.Down), false, ConsoleColor.Red));
-            else if (randomizer < 0.35) Location = Location.Move(DirectionEnum.Left);
-            else if (randomizer < 0.65) Location = Location.Move(DirectionEnum.Right);
-            else if (randomizer < 0.9) Location = Location.Move(DirectionEnum.Down);
-            else Location = Location.Move(DirectionEnum.Up);
+            if (randomizer < 0.05) SpaceInvadersGame.Current!.GameObjects.Add(new Bullet(Location.Move(Go.Down), false, ConsoleColor.Red));
+            else if (randomizer < 0.35) Location = Location.Move(Go.Left);
+            else if (randomizer < 0.65) Location = Location.Move(Go.Right);
+            else if (randomizer < 0.9) Location = Location.Move(Go.Down);
+            else Location = Location.Move(Go.Up);
 
             if (Location.Violations.YPlusViolation)
             {

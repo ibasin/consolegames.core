@@ -28,7 +28,7 @@ public class SpriteBlock : ConsoleSprite
         foreach (var pointWithCharAndColor in PointsWithCharAndColor)
         {
             //if equal, do not copy
-            if (pointWithCharAndColor.Point.Y < y) newPointsWithCharAndColor.Add(pointWithCharAndColor.Move(DirectionEnum.Down));
+            if (pointWithCharAndColor.Point.Y < y) newPointsWithCharAndColor.Add(pointWithCharAndColor.Move(Go.Down));
             if (pointWithCharAndColor.Point.Y > y) newPointsWithCharAndColor.Add(pointWithCharAndColor);
         }
         PointsWithCharAndColor = newPointsWithCharAndColor;

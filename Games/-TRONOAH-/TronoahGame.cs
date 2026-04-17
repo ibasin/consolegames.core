@@ -7,8 +7,8 @@ public class TronoahGame : ConsoleGame<TronoahGame>
     #region Constructors
     public TronoahGame() : base("TRONOAH")
     {
-        Player1 = new LightCycle(ConsoleKey.UpArrow, ConsoleKey.DownArrow, ConsoleKey.LeftArrow, ConsoleKey.RightArrow, new Point(110, 12), DirectionEnum.Left, ConsoleColor.Blue);
-        Player2 = new LightCycle(ConsoleKey.W, ConsoleKey.S, ConsoleKey.A, ConsoleKey.D, new Point(10, 12), DirectionEnum.Right, ConsoleColor.Red);
+        Player1 = new LightCycle(ConsoleKey.UpArrow, ConsoleKey.DownArrow, ConsoleKey.LeftArrow, ConsoleKey.RightArrow, new Point(110, 12), Go.Left, ConsoleColor.Blue);
+        Player2 = new LightCycle(ConsoleKey.W, ConsoleKey.S, ConsoleKey.A, ConsoleKey.D, new Point(10, 12), Go.Right, ConsoleColor.Red);
         GameObjects.Add(Player1);
         GameObjects.Add(Player2);
     }

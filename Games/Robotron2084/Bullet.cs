@@ -5,7 +5,7 @@ namespace Robotron2084;
 public class Bullet :TangibleGameObject
 {
     #region Constructors
-    public Bullet(Point location, DirectionEnum direction1, DirectionEnum? direction2 = null)
+    public Bullet(Point location, Go direction1, Go? direction2 = null)
     {
         Location = location;
         Direction1 = direction1;
@@ -56,7 +56,7 @@ public class Bullet :TangibleGameObject
 
                     hulk.Erase();
                     hulk.Location = hulk.Location.Move(Direction1, 3);
-                    if (Direction2 != null) hulk.Location.Move((DirectionEnum)Direction2, 3);
+                    if (Direction2 != null) hulk.Location.Move((Go)Direction2, 3);
                     hulk.Draw();
 
                     ToDelete = true;
@@ -122,7 +122,7 @@ public class Bullet :TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public DirectionEnum Direction1 { get; set; }
-    public DirectionEnum? Direction2 { get; set; }
+    public Go Direction1 { get; set; }
+    public Go? Direction2 { get; set; }
     #endregion
 }

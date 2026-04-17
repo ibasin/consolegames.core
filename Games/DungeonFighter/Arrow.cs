@@ -5,7 +5,7 @@ namespace DungeonFighter;
 public class Arrow : TangibleGameObject
 {
     #region Constructors
-    public Arrow(Point location, DirectionEnum direction)
+    public Arrow(Point location, Go direction)
     {
         Location = location;
         Direction = direction;
@@ -39,7 +39,7 @@ public class Arrow : TangibleGameObject
         Location.SetCursorPosition();
         Console.ForegroundColor = ConsoleColor.White;
         Console.BackgroundColor = ConsoleColor.Black;
-        if (Direction == DirectionEnum.Right || Direction == DirectionEnum.Left) Console.Write('_');
+        if (Direction == Go.Right || Direction == Go.Left) Console.Write('_');
         else Console.Write("|");
     }
     public override void Erase()
@@ -52,6 +52,6 @@ public class Arrow : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public DirectionEnum Direction { get; set; }
+    public Go Direction { get; set; }
     #endregion
 }

@@ -5,7 +5,7 @@ namespace CentipedeTimmy;
 public class Centipede : TangibleGameObject
 {
     #region Constructors
-    public Centipede(List<Point> body, DirectionEnum centipedeDirection)
+    public Centipede(List<Point> body, Go centipedeDirection)
     {
         Body = body;
         CentipedeDirection = centipedeDirection;
@@ -22,9 +22,9 @@ public class Centipede : TangibleGameObject
         //if we hit edge of the screen or a mushroom
         if (head.Violations.IsInViolation || DoesHitMushroom(head))
         {
-            head = Body.Last().Move(DirectionEnum.Down);
-            if (CentipedeDirection == DirectionEnum.Left) CentipedeDirection = DirectionEnum.Right;
-            else if (CentipedeDirection == DirectionEnum.Right) CentipedeDirection = DirectionEnum.Left;
+            head = Body.Last().Move(Go.Down);
+            if (CentipedeDirection == Go.Left) CentipedeDirection = Go.Right;
+            else if (CentipedeDirection == Go.Right) CentipedeDirection = Go.Left;
             else throw new Exception("This should never happen");
         }
 
@@ -73,6 +73,6 @@ public class Centipede : TangibleGameObject
     #region Properties
     public List<Point> Body { get; }
         
-    public DirectionEnum CentipedeDirection { get; set; }
+    public Go CentipedeDirection { get; set; }
     #endregion
 }

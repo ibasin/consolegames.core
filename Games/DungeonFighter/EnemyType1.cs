@@ -42,13 +42,13 @@ public class EnemyType1 : TangibleGameObject
                 
             if (Math.Abs(dX) > Math.Abs(dY))
             {
-                if (dX >= 0) Location = Location.Move(DirectionEnum.Right);
-                else Location = Location.Move(DirectionEnum.Left);
+                if (dX >= 0) Location = Location.Move(Go.Right);
+                else Location = Location.Move(Go.Left);
             }
             else 
             {
-                if (dY >= 0) Location = Location.Move(DirectionEnum.Down);
-                else Location = Location.Move(DirectionEnum.Up);
+                if (dY >= 0) Location = Location.Move(Go.Down);
+                else Location = Location.Move(Go.Up);
             }
 
             if (Location.Violations.IsInViolation) Location = Location.CorrectViolations();

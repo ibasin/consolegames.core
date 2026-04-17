@@ -32,13 +32,13 @@ public class Player : TangibleGameObject
 
             if (key.Value.Key == ConsoleKey.RightArrow)
             {
-                var location = Location.Move(DirectionEnum.Right);
+                var location = Location.Move(Go.Right);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
 
             if (key.Value.Key == ConsoleKey.LeftArrow)
             {
-                var location = Location.Move(DirectionEnum.Left);
+                var location = Location.Move(Go.Left);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
 
@@ -46,7 +46,7 @@ public class Player : TangibleGameObject
             {
                 Cooldown = 4;
 
-                var bullet = new Bullet(Location.Move(DirectionEnum.Right).Move(DirectionEnum.Up));
+                var bullet = new Bullet(Location.Move(Go.Right).Move(Go.Up));
                 CentipedeGame.Current!.GameObjects.Add(bullet);
             }
         }

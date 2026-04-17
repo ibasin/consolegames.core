@@ -19,7 +19,7 @@ public class Obstacle : TangibleGameObject
     }
     public static Obstacle GrowFromLocation(Point location)
     {
-        return new Obstacle(location.Move(DirectionEnum.Left).Move(DirectionEnum.Up, 2));
+        return new Obstacle(location.Move(Go.Left).Move(Go.Up, 2));
     }
     #endregion
 

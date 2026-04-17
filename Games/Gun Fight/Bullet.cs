@@ -5,7 +5,7 @@ namespace Gun_Fight;
 public class Bullet : TangibleGameObject 
 {
     #region Contructors
-    public Bullet(Point location, DirectionEnum direction)
+    public Bullet(Point location, Go direction)
     {
         Location = location;
         Direction = direction;
@@ -66,7 +66,7 @@ public class Bullet : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public DirectionEnum Direction { get; }
+    public Go Direction { get; }
         
     protected int Cooldown { get; set; }
     #endregion

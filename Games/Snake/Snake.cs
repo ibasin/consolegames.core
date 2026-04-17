@@ -7,7 +7,7 @@ public class Snake : TangibleGameObject
     #region Constructors
     public Snake()
     {
-        SnakeDirection = DirectionEnum.Right;
+        SnakeDirection = Go.Right;
         Body.Add(new Point(SnakeGame.Current.WindowWidth / 2, SnakeGame.Current.WindowHeight / 2));
         Body.Add(new Point(SnakeGame.Current.WindowWidth / 2 - 1, SnakeGame.Current.WindowHeight / 2));
         Body.Add(new Point(SnakeGame.Current.WindowWidth / 2 - 2, SnakeGame.Current.WindowHeight / 2));
@@ -20,18 +20,18 @@ public class Snake : TangibleGameObject
         var key = Game.KeyboardManager.ReadKey();
         if (key != null)
         {
-            if (key.Value.Key == ConsoleKey.UpArrow) SnakeDirection = DirectionEnum.Up;
-            if (key.Value.Key == ConsoleKey.DownArrow) SnakeDirection = DirectionEnum.Down;
-            if (key.Value.Key == ConsoleKey.RightArrow) SnakeDirection = DirectionEnum.Right;
-            if (key.Value.Key == ConsoleKey.LeftArrow) SnakeDirection = DirectionEnum.Left;
+            if (key.Value.Key == ConsoleKey.UpArrow) SnakeDirection = Go.Up;
+            if (key.Value.Key == ConsoleKey.DownArrow) SnakeDirection = Go.Down;
+            if (key.Value.Key == ConsoleKey.RightArrow) SnakeDirection = Go.Right;
+            if (key.Value.Key == ConsoleKey.LeftArrow) SnakeDirection = Go.Left;
         }
 
         var head = Body.First();
         Point newHead;
-        if (SnakeDirection == DirectionEnum.Up) newHead = head.Move(DirectionEnum.Up);
-        else if (SnakeDirection == DirectionEnum.Down) newHead = head.Move(DirectionEnum.Down);
-        else if (SnakeDirection == DirectionEnum.Right) newHead = head.Move(DirectionEnum.Right);
-        else if (SnakeDirection == DirectionEnum.Left) newHead = head.Move(DirectionEnum.Left);
+        if (SnakeDirection == Go.Up) newHead = head.Move(Go.Up);
+        else if (SnakeDirection == Go.Down) newHead = head.Move(Go.Down);
+        else if (SnakeDirection == Go.Right) newHead = head.Move(Go.Right);
+        else if (SnakeDirection == Go.Left) newHead = head.Move(Go.Left);
         else throw new Exception("Invalid Direction");
 
         if (newHead.Violations.IsInViolation) throw new GameOverException($"ConsoleGame Over. You ran into a wall. Score: {SnakeGame.Score} rabbits.");
@@ -68,7 +68,7 @@ public class Snake : TangibleGameObject
     #endregion
 
     #region Properties
-    public DirectionEnum SnakeDirection { get; set; }
+    public Go SnakeDirection { get; set; }
     public List<Point> Body { get; } = new();
 
     public int DigestiveCount { get; set; }

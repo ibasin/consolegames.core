@@ -37,8 +37,8 @@ public class Paddle : TangibleGameObject
         //var oldLocation = Location;
 
         const int paddleSpeed = 5;
-        if (key.Value.Key == ConsoleKey.LeftArrow) Location = Location.Move(DirectionEnum.Left, paddleSpeed);
-        if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(DirectionEnum.Right, paddleSpeed);
+        if (key.Value.Key == ConsoleKey.LeftArrow) Location = Location.Move(Go.Left, paddleSpeed);
+        if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(Go.Right, paddleSpeed);
 
         var isColliding = false;
         if (Body.IsCollidingAtLocation(Location, BreakoutGame.Current!.Ball.Body, BreakoutGame.Current.Ball.Location))
@@ -69,9 +69,9 @@ public class Paddle : TangibleGameObject
             {
 
                 Location = Location
-                    .Move(DirectionEnum.Right, Body.Size.X-1)
+                    .Move(Go.Right, Body.Size.X-1)
                     .CorrectViolations()
-                    .Move(DirectionEnum.Left, Body.Size.X-1);
+                    .Move(Go.Left, Body.Size.X-1);
             }
 
         }

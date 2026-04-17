@@ -36,7 +36,7 @@ public class Car : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var location = Location.Move(DirectionEnum.Left);
+        var location = Location.Move(Go.Left);
         if (MySprite.IsFullyValidAtLocation(location)) Location = location;
         else ToDelete = true;
 

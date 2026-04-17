@@ -23,7 +23,7 @@ public class Plane : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        Location = Location.Move(DirectionEnum.Right, 5);
+        Location = Location.Move(Go.Right, 5);
         if (!Body.IsFullyValidAtLocation(Location)) Location = new Point(0, Location.Y);
             
         //if (key != null && key.Value.Key == ConsoleKey.Spacebar && BomberGame.Current.GameObjects.All(x => !(x is Bomb)))

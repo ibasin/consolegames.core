@@ -5,17 +5,17 @@ namespace Tron4;
 public class Bike : TangibleGameObject
 {
     #region Constructors
-    public Bike(ConsoleColor color, DirectionEnum bikeDirection, ConsoleKey up, ConsoleKey left, ConsoleKey right, ConsoleKey down)
+    public Bike(ConsoleColor color, Go bikeDirection, ConsoleKey up, ConsoleKey left, ConsoleKey right, ConsoleKey down)
     {
         BikeDirection = bikeDirection;
 
-        if (bikeDirection == DirectionEnum.Left) 
+        if (bikeDirection == Go.Left) 
         {
             Body.Add(new Point(Tron4Game.Current.WindowWidth - 3, Tron4Game.Current.WindowHeight / 2));
             Body.Add(new Point(Tron4Game.Current.WindowWidth - 2, Tron4Game.Current.WindowHeight / 2));
             Body.Add(new Point(Tron4Game.Current.WindowWidth - 1, Tron4Game.Current.WindowHeight / 2));
         }
-        else if (bikeDirection == DirectionEnum.Right)
+        else if (bikeDirection == Go.Right)
         {
             Body.Add(new Point(2, Tron4Game.Current.WindowHeight / 2));
             Body.Add(new Point(1, Tron4Game.Current.WindowHeight / 2));
@@ -44,32 +44,32 @@ public class Bike : TangibleGameObject
         {
             if (key.Value.Key == Up)
             {
-                BikeDirection = DirectionEnum.Up;
+                BikeDirection = Go.Up;
                 Game.KeyboardManager.ReadKey();
             }
             if (key.Value.Key == Left)
             {
-                BikeDirection = DirectionEnum.Left;
+                BikeDirection = Go.Left;
                 Game.KeyboardManager.ReadKey();
             }
             if (key.Value.Key == Right)
             {
-                BikeDirection = DirectionEnum.Right;
+                BikeDirection = Go.Right;
                 Game.KeyboardManager.ReadKey();
             }
             if (key.Value.Key == Down)
             {
-                BikeDirection = DirectionEnum.Down;
+                BikeDirection = Go.Down;
                 Game.KeyboardManager.ReadKey();
             }
         }
 
         var head = Body.First();
         Point newHead;
-        if (BikeDirection == DirectionEnum.Up) newHead = head.Move(DirectionEnum.Up);
-        else if (BikeDirection == DirectionEnum.Down) newHead = head.Move(DirectionEnum.Down);
-        else if (BikeDirection == DirectionEnum.Right) newHead = head.Move(DirectionEnum.Right);
-        else if (BikeDirection == DirectionEnum.Left) newHead = head.Move(DirectionEnum.Left);
+        if (BikeDirection == Go.Up) newHead = head.Move(Go.Up);
+        else if (BikeDirection == Go.Down) newHead = head.Move(Go.Down);
+        else if (BikeDirection == Go.Right) newHead = head.Move(Go.Right);
+        else if (BikeDirection == Go.Left) newHead = head.Move(Go.Left);
 
         else throw new Exception("Invalid Direction");
 
@@ -100,7 +100,7 @@ public class Bike : TangibleGameObject
     #endregion
 
     #region Properties
-    public DirectionEnum BikeDirection { get; set; }
+    public Go BikeDirection { get; set; }
     public List<Point> Body { get; } = new();
 
     public ConsoleColor Color { get; }

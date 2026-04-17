@@ -17,7 +17,7 @@ public class Bullet : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        Location = Location.Move(DirectionEnum.Right, 5);
+        Location = Location.Move(Go.Right, 5);
         if (!Body.IsFullyValidAtLocation(Location)) ToDelete = true;
     }
     public override void Draw()

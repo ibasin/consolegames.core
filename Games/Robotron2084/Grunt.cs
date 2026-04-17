@@ -51,14 +51,14 @@ public class Grunt : AnimateEnemy
             if (Math.Abs(dx) > Math.Abs(dy))
             {
                 //our horizontal distance to player is greater than vertical
-                if (dx < 0) CurrentDirection = DirectionEnum.Right;
-                else CurrentDirection = DirectionEnum.Left;
+                if (dx < 0) CurrentDirection = Go.Right;
+                else CurrentDirection = Go.Left;
             }
             else
             {
                 //our vertical distance to player is greater than horizontal
-                if (dy < 0) CurrentDirection = DirectionEnum.Down;
-                else CurrentDirection = DirectionEnum.Up;
+                if (dy < 0) CurrentDirection = Go.Down;
+                else CurrentDirection = Go.Up;
             }
             DirectionCooldown = RobotronGame.Rnd.Next(6);
         }
@@ -93,7 +93,7 @@ public class Grunt : AnimateEnemy
     public Point Location { get; set; }
     public ConsoleSprite Body { get; }
 
-    public DirectionEnum CurrentDirection { get; set; }
+    public Go CurrentDirection { get; set; }
     public int DirectionCooldown { get; set; }
     public int MoveCooldown { get; set; }
     #endregion

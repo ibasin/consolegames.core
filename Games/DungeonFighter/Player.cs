@@ -63,30 +63,30 @@ public class Player : TangibleGameObject
             var location = Location;
             if (key.Value.Key == ConsoleKey.RightArrow)
             {
-                location = Location.Move(DirectionEnum.Right);
+                location = Location.Move(Go.Right);
                 Body = RightBody;
-                Direction = DirectionEnum.Right;
+                Direction = Go.Right;
             }
 
             if (key.Value.Key == ConsoleKey.LeftArrow)
             {
-                location = Location.Move(DirectionEnum.Left);
+                location = Location.Move(Go.Left);
                 Body = LeftBody;
-                Direction = DirectionEnum.Left; 
+                Direction = Go.Left; 
             }
 
             if (key.Value.Key == ConsoleKey.UpArrow)
             {
-                location = Location.Move(DirectionEnum.Up);
+                location = Location.Move(Go.Up);
                 Body = UpBody;
-                Direction = DirectionEnum.Up;
+                Direction = Go.Up;
             }
 
             if (key.Value.Key == ConsoleKey.DownArrow)
             {
-                location = Location.Move(DirectionEnum.Down);
+                location = Location.Move(Go.Down);
                 Body = DownBody;
-                Direction = DirectionEnum.Down;
+                Direction = Go.Down;
             }
                 
             if (key.Value.Key == ConsoleKey.Spacebar && Cooldown <= 0)
@@ -108,7 +108,7 @@ public class Player : TangibleGameObject
     public ConsoleSprite DownBody { get; }
     public ConsoleSprite RightBody { get; }
     public ConsoleSprite LeftBody { get; }
-    public DirectionEnum Direction { get; set; }
+    public Go Direction { get; set; }
     protected int Cooldown { get; set; }
     #endregion
 }

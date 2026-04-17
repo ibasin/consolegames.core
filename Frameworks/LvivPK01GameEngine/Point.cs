@@ -95,13 +95,13 @@ public struct Point : IEquatable<Point>
     #endregion
 
     #region Methods
-    public Point Move(DirectionEnum direction, int distance = 1)
+    public Point Move(Go direction, int distance = 1)
     {
         Point point;
-        if (direction == DirectionEnum.Up) point = new Point(X, Y - distance);
-        else if (direction == DirectionEnum.Down) point = new Point(X, Y + distance);
-        else if (direction == DirectionEnum.Right) point = new Point(X + distance, Y);
-        else if (direction == DirectionEnum.Left) point = new Point(X - distance, Y);
+        if (direction == Go.Up) point = new Point(X, Y - distance);
+        else if (direction == Go.Down) point = new Point(X, Y + distance);
+        else if (direction == Go.Right) point = new Point(X + distance, Y);
+        else if (direction == Go.Left) point = new Point(X - distance, Y);
         else throw new Exception("Invalid direction");
         return point;
     }

@@ -21,7 +21,7 @@ public class Bullet : TangibleOneSpaceGameObject
             ToDelete = true;
             return;
         }
-        Location = Location.Move(DirectionEnum.Down, Speed);
+        Location = Location.Move(Go.Down, Speed);
 
         if (Location.Violations.IsInViolation) Location = Location.CorrectViolations();
     }

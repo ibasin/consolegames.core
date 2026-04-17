@@ -28,7 +28,7 @@ public class Cactus : TangibleGameObject
 
     public static Cactus GrowFromLocation(Point location)
     {
-        return new Cactus(location.Move(DirectionEnum.Left).Move(DirectionEnum.Up, 2));
+        return new Cactus(location.Move(Go.Left).Move(Go.Up, 2));
     }
     #endregion
 

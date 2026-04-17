@@ -25,13 +25,13 @@ public class FallingShape : TangibleGameObject
                 Game.KeyboardManager.ReadKey();
                 if (key.Value.Key == ConsoleKey.LeftArrow)
                 {
-                    Location = Location.Move(DirectionEnum.Left);
-                    if (IsCollidingWithSomething()) Location = Location.Move(DirectionEnum.Right);
+                    Location = Location.Move(Go.Left);
+                    if (IsCollidingWithSomething()) Location = Location.Move(Go.Right);
                 }
                 if (key.Value.Key == ConsoleKey.RightArrow)
                 {
-                    Location = Location.Move(DirectionEnum.Right);
-                    if (IsCollidingWithSomething()) Location = Location.Move(DirectionEnum.Left);
+                    Location = Location.Move(Go.Right);
+                    if (IsCollidingWithSomething()) Location = Location.Move(Go.Left);
                 }
                 if (key.Value.Key == ConsoleKey.UpArrow)
                 {
@@ -74,7 +74,7 @@ public class FallingShape : TangibleGameObject
     }
     protected void MoveDown()
     {
-        var newLocation = Location.Move(DirectionEnum.Down);
+        var newLocation = Location.Move(Go.Down);
         var game = TetrisGame.Current!;
         if (game.Block.IsCollidingAtLocation(game.BlockLocation, Sprite, newLocation) ||
             game.Bottom.IsCollidingAtLocation(Point.Zero, Sprite, newLocation))

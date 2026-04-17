@@ -5,7 +5,7 @@ namespace _TRONOAH_;
 public class LightCycle : TangibleGameObject
 {
     #region Constructors
-    public LightCycle(ConsoleKey up, ConsoleKey down, ConsoleKey left, ConsoleKey right, Point location, DirectionEnum direction, ConsoleColor color)
+    public LightCycle(ConsoleKey up, ConsoleKey down, ConsoleKey left, ConsoleKey right, Point location, Go direction, ConsoleColor color)
     {
         Color = color;
         Up = up;
@@ -28,10 +28,10 @@ public class LightCycle : TangibleGameObject
             //{
             //    int a = 5;
             //}
-            if (key.Value.Key == Up) BikeDirection = DirectionEnum.Up;
-            else if (key.Value.Key == Down) BikeDirection = DirectionEnum.Down;
-            else if (key.Value.Key == Right) BikeDirection = DirectionEnum.Right;
-            else if (key.Value.Key == Left) BikeDirection = DirectionEnum.Left;
+            if (key.Value.Key == Up) BikeDirection = Go.Up;
+            else if (key.Value.Key == Down) BikeDirection = Go.Down;
+            else if (key.Value.Key == Right) BikeDirection = Go.Right;
+            else if (key.Value.Key == Left) BikeDirection = Go.Left;
             else return;
 
             Game.KeyboardManager.ReadKey();
@@ -39,10 +39,10 @@ public class LightCycle : TangibleGameObject
 
         var head = Body.First();
         Point newHead;
-        if (BikeDirection == DirectionEnum.Up) newHead = head.Move(DirectionEnum.Up);
-        else if (BikeDirection == DirectionEnum.Down) newHead = head.Move(DirectionEnum.Down);
-        else if (BikeDirection == DirectionEnum.Right) newHead = head.Move(DirectionEnum.Right);
-        else if (BikeDirection == DirectionEnum.Left) newHead = head.Move(DirectionEnum.Left);
+        if (BikeDirection == Go.Up) newHead = head.Move(Go.Up);
+        else if (BikeDirection == Go.Down) newHead = head.Move(Go.Down);
+        else if (BikeDirection == Go.Right) newHead = head.Move(Go.Right);
+        else if (BikeDirection == Go.Left) newHead = head.Move(Go.Left);
         else throw new Exception("Invalid Direction");
 
         if (newHead.Violations.IsInViolation)
@@ -99,7 +99,7 @@ public class LightCycle : TangibleGameObject
     #endregion
 
     #region Properties
-    public DirectionEnum BikeDirection { get; set; }
+    public Go BikeDirection { get; set; }
     public List<Point> Body { get; } = new();
     private ConsoleKey Up { get; }
     private ConsoleKey Down { get; }

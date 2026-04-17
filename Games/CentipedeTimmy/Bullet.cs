@@ -14,7 +14,7 @@ public class Bullet : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var location = Location.Move(DirectionEnum.Up);
+        var location = Location.Move(Go.Up);
         if (location.Violations.IsInViolation) ToDelete = true;
         else Location = location;
 

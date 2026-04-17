@@ -14,11 +14,11 @@ public class SpaceShip : TangibleOneSpaceGameObject
         var key = Game.KeyboardManager.ReadKey();
         if (key != null)
         {
-            if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(DirectionEnum.Right);
-            if (key.Value.Key == ConsoleKey.LeftArrow) Location = Location.Move(DirectionEnum.Left);
-            if (key.Value.Key == ConsoleKey.DownArrow) Location = Location.Move(DirectionEnum.Down);
-            if (key.Value.Key == ConsoleKey.UpArrow) Location = Location.Move(DirectionEnum.Up);
-            if (key.Value.Key == ConsoleKey.Spacebar) SpaceInvadersGame.Current!.GameObjects.Add(new Bullet(Location.Move(DirectionEnum.Up), true, ConsoleColor.Cyan));
+            if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(Go.Right);
+            if (key.Value.Key == ConsoleKey.LeftArrow) Location = Location.Move(Go.Left);
+            if (key.Value.Key == ConsoleKey.DownArrow) Location = Location.Move(Go.Down);
+            if (key.Value.Key == ConsoleKey.UpArrow) Location = Location.Move(Go.Up);
+            if (key.Value.Key == ConsoleKey.Spacebar) SpaceInvadersGame.Current!.GameObjects.Add(new Bullet(Location.Move(Go.Up), true, ConsoleColor.Cyan));
         }
 
         if (Location.Violations.IsInViolation) Location = Location.CorrectViolations();

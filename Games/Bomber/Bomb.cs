@@ -19,7 +19,7 @@ public class Bomb : TangibleGameObject
     public override void Update()
     {
         Vy += G;
-        Location = Location.Move(DirectionEnum.Right, Vx).Move(DirectionEnum.Down, (int)Math.Round(Vy));
+        Location = Location.Move(Go.Right, Vx).Move(Go.Down, (int)Math.Round(Vy));
         if (Location.Violations.IsInViolation) ToDelete = true;
 
         //check if the bomb hit a building

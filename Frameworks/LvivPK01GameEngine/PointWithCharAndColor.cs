@@ -14,7 +14,7 @@ public class PointWithCharAndColor
     #endregion
 
     #region Methods
-    public PointWithCharAndColor Move(DirectionEnum direction, int distance = 1)
+    public PointWithCharAndColor Move(Go direction, int distance = 1)
     {
         return new PointWithCharAndColor(Point.Move(direction, distance), Chr, FgColor, BgColor);
     }

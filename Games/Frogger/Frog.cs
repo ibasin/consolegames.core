@@ -29,26 +29,26 @@ public class Frog : TangibleGameObject
         {
             if (key.Value.Key == ConsoleKey.RightArrow)
             {
-                var location = Location.Move(DirectionEnum.Right);
+                var location = Location.Move(Go.Right);
 
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
 
             if (key.Value.Key == ConsoleKey.LeftArrow)
             {
-                var location = Location.Move(DirectionEnum.Left);
+                var location = Location.Move(Go.Left);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
 
             if (key.Value.Key == ConsoleKey.UpArrow)
             {
-                var location = Location.Move(DirectionEnum.Up);
+                var location = Location.Move(Go.Up);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
 
             if (key.Value.Key == ConsoleKey.DownArrow)
             {
-                var location = Location.Move(DirectionEnum.Down);
+                var location = Location.Move(Go.Down);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
 

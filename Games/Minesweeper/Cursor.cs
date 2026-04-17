@@ -39,10 +39,10 @@ public class Cursor : TangibleGameObject
         var key = MinesweeperGame.KeyboardManager.PeekKey();
         if (!key.HasValue) return;
 
-        if (key.Value.Key == ConsoleKey.LeftArrow && Location.X != 0) Location = Location.Move(DirectionEnum.Left, 2);
-        if (key.Value.Key == ConsoleKey.RightArrow && Location.X != 38) Location = Location.Move(DirectionEnum.Right, 2);
-        if (key.Value.Key == ConsoleKey.UpArrow && Location.Y != 0) Location = Location.Move(DirectionEnum.Up);
-        if (key.Value.Key == ConsoleKey.DownArrow && Location.Y != 19) Location = Location.Move(DirectionEnum.Down);
+        if (key.Value.Key == ConsoleKey.LeftArrow && Location.X != 0) Location = Location.Move(Go.Left, 2);
+        if (key.Value.Key == ConsoleKey.RightArrow && Location.X != 38) Location = Location.Move(Go.Right, 2);
+        if (key.Value.Key == ConsoleKey.UpArrow && Location.Y != 0) Location = Location.Move(Go.Up);
+        if (key.Value.Key == ConsoleKey.DownArrow && Location.Y != 19) Location = Location.Move(Go.Down);
 
         if (key.Value.Key == ConsoleKey.F && MinesweeperGame.NumberOfFlagsPlaced < MinesweeperGame.ListOfFlags.Length)
         {

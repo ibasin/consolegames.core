@@ -23,7 +23,7 @@ public class Mushroom : TangibleGameObject
     }
     public static Mushroom GrowFromLocation(Point location)
     {
-        return new Mushroom(location.Move(DirectionEnum.Left).Move(DirectionEnum.Up, 2));
+        return new Mushroom(location.Move(Go.Left).Move(Go.Up, 2));
     }
     #endregion
 

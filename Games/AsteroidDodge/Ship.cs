@@ -57,8 +57,8 @@ public class Ship : TangibleGameObject
 
             if (!key.HasValue) break;
 
-            if (key.Value.Key == ConsoleKey.UpArrow) Location = Location.Move(DirectionEnum.Up);
-            if (key.Value.Key == ConsoleKey.DownArrow) Location = Location.Move(DirectionEnum.Down);
+            if (key.Value.Key == ConsoleKey.UpArrow) Location = Location.Move(Go.Up);
+            if (key.Value.Key == ConsoleKey.DownArrow) Location = Location.Move(Go.Down);
         }
 
         if (!MySprite.IsFullyValidAtLocation(Location)) Location = location;

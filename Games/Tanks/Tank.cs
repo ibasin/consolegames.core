@@ -58,15 +58,15 @@ public class Tank : TangibleGameObject
 
             if (key.Value.Key == ConsoleKey.UpArrow && CoolDownCounter == 0)
             {
-                var bullet = new Bullet(Location.Move(DirectionEnum.Right, 8));
+                var bullet = new Bullet(Location.Move(Go.Right, 8));
                 TanksGame.Current!.GameObjects.Add(bullet);
                 CoolDownCounter = 5;
             }
 
-            if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(DirectionEnum.Right);
+            if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(Go.Right);
             if (key.Value.Key == ConsoleKey.LeftArrow) 
             {
-                Location = Location.Move(DirectionEnum.Left);
+                Location = Location.Move(Go.Left);
                 // ReSharper disable once EmptyEmbeddedStatement
                 while(TanksGame.KeyboardManager.ReadKey().HasValue);
             }

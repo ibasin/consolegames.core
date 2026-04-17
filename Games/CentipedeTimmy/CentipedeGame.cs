@@ -63,7 +63,7 @@ public class CentipedeGame : ConsoleGame<CentipedeGame>
         centipedeBody.Add(new Point(Current.WindowWidth - 28, 0));
         centipedeBody.Add(new Point(Current.WindowWidth - 29, 0));
         centipedeBody.Add(new Point(Current.WindowWidth - 30, 0));
-        var centipede = new Centipede(centipedeBody, DirectionEnum.Left);
+        var centipede = new Centipede(centipedeBody, Go.Left);
         CentipedeCount = 1;
         GameObjects.Add(centipede);
     }

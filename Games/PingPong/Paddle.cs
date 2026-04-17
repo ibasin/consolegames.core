@@ -44,7 +44,7 @@ public abstract class Paddle : TangibleGameObject
     #region Methods
     public void MoveUp()
     {
-        var newLocation = Location.Move(DirectionEnum.Up);
+        var newLocation = Location.Move(Go.Up);
         if (Surface.IsFullyValidAtLocation(newLocation))
         {
             Location = newLocation;
@@ -53,7 +53,7 @@ public abstract class Paddle : TangibleGameObject
     }
     public void MoveDown()
     {
-        var newLocation = Location.Move(DirectionEnum.Down);
+        var newLocation = Location.Move(Go.Down);
         if (Surface.IsFullyValidAtLocation(newLocation))
         {
             Location = newLocation;

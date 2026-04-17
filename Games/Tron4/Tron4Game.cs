@@ -7,10 +7,10 @@ public class Tron4Game : ConsoleGame<Tron4Game>
     #region Constructors
     public Tron4Game() : base("Tron4")
     {
-        var bike1 = new Bike(ConsoleColor.Green, DirectionEnum.Left, ConsoleKey.UpArrow,ConsoleKey.LeftArrow, ConsoleKey.RightArrow, ConsoleKey.DownArrow);
+        var bike1 = new Bike(ConsoleColor.Green, Go.Left, ConsoleKey.UpArrow,ConsoleKey.LeftArrow, ConsoleKey.RightArrow, ConsoleKey.DownArrow);
         GameObjects.Add(bike1);
 
-        var bike2 = new Bike(ConsoleColor.Blue, DirectionEnum.Right, ConsoleKey.W, ConsoleKey.A, ConsoleKey.D, ConsoleKey.S);
+        var bike2 = new Bike(ConsoleColor.Blue, Go.Right, ConsoleKey.W, ConsoleKey.A, ConsoleKey.D, ConsoleKey.S);
         GameObjects.Add(bike2);
 
         for(var i = 0; i < 5; i++) 

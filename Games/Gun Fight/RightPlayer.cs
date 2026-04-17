@@ -51,13 +51,13 @@ public class RightPlayer : TangibleGameObject
             if (key.Value.Key == ConsoleKey.UpArrow)
             {
                 Game.KeyboardManager.ReadKey();
-                var location = Location.Move(DirectionEnum.Up);
+                var location = Location.Move(Go.Up);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
             if (key.Value.Key == ConsoleKey.DownArrow)
             {
                 Game.KeyboardManager.ReadKey();
-                var location = Location.Move(DirectionEnum.Down);
+                var location = Location.Move(Go.Down);
                 if (Body.IsFullyValidAtLocation(location)) Location = location;
             }
             if (key.Value.Key == ConsoleKey.LeftArrow && Cooldown == 0)
@@ -65,7 +65,7 @@ public class RightPlayer : TangibleGameObject
                 Game.KeyboardManager.ReadKey();
                 Cooldown = 20;
 
-                var bullet = new Bullet(Location.Move(DirectionEnum.Left).Move(DirectionEnum.Down, 3), DirectionEnum.Left);
+                var bullet = new Bullet(Location.Move(Go.Left).Move(Go.Down, 3), Go.Left);
                 GunFightGame.Current!.GameObjects.Add(bullet);
             }
         }

@@ -5,7 +5,7 @@ namespace SpaceInvaders2;
 public class Missile : TangibleGameObject
 {
     #region Constructors
-    public Missile(Point location, DirectionEnum direction)
+    public Missile(Point location, Go direction)
     {
         Location = location;
         Direction = direction;
@@ -71,6 +71,6 @@ public class Missile : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; }
-    public DirectionEnum Direction { get; set; }
+    public Go Direction { get; set; }
     #endregion
 }

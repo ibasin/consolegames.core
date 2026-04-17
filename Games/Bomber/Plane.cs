@@ -22,13 +22,13 @@ public class Plane : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        Location = Location.Move(DirectionEnum.Right);
+        Location = Location.Move(Go.Right);
         if (!Body.IsFullyValidAtLocation(Location)) Location = new Point(0, Location.Y + 1);
         if (BomberGame.Current!.Buildings.Any(x => Body.IsCollidingAtLocation(Location, x.TopPoint))) throw new GameOverException("You lost! Your plane hit a building.");
         var key = Game.KeyboardManager.ReadKey();
         if (key != null && key.Value.Key == ConsoleKey.Spacebar && BomberGame.Current.GameObjects.All(x => !(x is Bomb)))
         {
-            var bomb = new Bomb(Location.Move(DirectionEnum.Right, 3).Move(DirectionEnum.Down, 2), 1, 0.5, ConsoleColor.White, ConsoleColor.Black);
+            var bomb = new Bomb(Location.Move(Go.Right, 3).Move(Go.Down, 2), 1, 0.5, ConsoleColor.White, ConsoleColor.Black);
             BomberGame.Current.GameObjects.Add(bomb);
         }
     }
