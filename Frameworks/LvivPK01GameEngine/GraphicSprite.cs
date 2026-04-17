@@ -76,3 +76,14 @@ public class GraphicSprite
     public float Rotation { get; set; } = 0;
     #endregion
 }
+
+public class GraphicAnimatedSprite
+{
+    //#region Properties
+    //public Texture2D Texture { get; }
+    //public float Scale { get; set; }
+    //public Color TintColor { get; set; } = Color.White;
+    //public float Rotation { get; set; } = 0;
+    //#endregion
+
+}

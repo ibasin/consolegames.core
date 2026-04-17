@@ -40,7 +40,8 @@ namespace SpaceInvaders3
 
                     MissileCooldown = 800;
 
-                    SpaceInvadersGame.Current.PlaySound("Resources/missile-launch.mp3");
+                    SpaceInvadersGame.Current.MissileLaunch ??= Raylib.LoadSound("Resources/missile-launch.mp3");
+                    SpaceInvadersGame.Current.PlaySound(SpaceInvadersGame.Current.MissileLaunch.Value);
                 }
 
                 if (Body.IsFullyValidAtLocation(location)) Location = location;

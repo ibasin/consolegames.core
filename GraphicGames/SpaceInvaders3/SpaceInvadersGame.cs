@@ -22,4 +22,9 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
         GameObjects.Add(scoreKeeper);
     }
     #endregion
+
+    #region Properties
+    public Sound? MissileLaunch { get; set; }
+    public Sound? Explosion { get; set; }
+    #endregion
 }

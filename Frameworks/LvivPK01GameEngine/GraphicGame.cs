@@ -93,11 +93,9 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
             {
                 ShowMessage(ex.Message);
 
-                var key = KeyboardKey.Null;
-                while (key == KeyboardKey.Null && !Raylib.WindowShouldClose())
+                while (!Raylib.WindowShouldClose())
                 {
                     Raylib.PollInputEvents();
-                    key = (KeyboardKey)Raylib.GetKeyPressed();
                 }
             }
         }
@@ -141,10 +139,14 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
         Thread.Sleep(milliseconds);
     }
 
+    public virtual void PlaySound(Sound sound)
+    {
+        Raylib.PlaySound(sound);
+    }
     public virtual void PlaySound(string soundPath)
     {
-        Sound sound = Raylib.LoadSound(soundPath);
-        Raylib.PlaySound(sound);
+        var sound = Raylib.LoadSound(soundPath);
+        PlaySound(sound);        
     }
     #endregion
 

@@ -28,7 +28,8 @@ public class EnemyShip : TangibleGameObject
 
             MissileCooldown = 1000;
 
-            SpaceInvadersGame.Current.PlaySound("Resources/missile-launch.mp3");
+            SpaceInvadersGame.Current.MissileLaunch ??= Raylib.LoadSound("Resources/missile-launch.mp3");
+            SpaceInvadersGame.Current.PlaySound(SpaceInvadersGame.Current.MissileLaunch.Value);
         }
 
         var random = Random.Shared.Next(250) + 1;
@@ -42,7 +43,7 @@ public class EnemyShip : TangibleGameObject
         if (random > 75 && random <= 250) location = location; //stay in place
         #pragma warning restore CS1717 // Assignment made to same variable
 
-        if (location.Violations.YPlusViolation) throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}");
+        if (location.Move(Go.Down, Body.Size.Y).Violations.YPlusViolation) throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}");
 
         if (Body.IsFullyValidAtLocation(location)) Location = location;
 
@@ -53,7 +54,8 @@ public class EnemyShip : TangibleGameObject
                 var otherEnemy = (EnemyShip)gameObject;
                 if (otherEnemy.Body.IsCollidingAtLocation(otherEnemy.Location, Body, Location))
                 {
-                    SpaceInvadersGame.Current.PlaySound("Resources/explosion.mp3");
+                    SpaceInvadersGame.Current.Explosion ??= Raylib.LoadSound("Resources/explosion.mp3");
+                    SpaceInvadersGame.Current.PlaySound(SpaceInvadersGame.Current.Explosion.Value);
 
                     ToDelete = true;
                     otherEnemy.ToDelete = true;
@@ -67,7 +69,8 @@ public class EnemyShip : TangibleGameObject
                 var player = (PlayerShip)gameObject;
                 if (player.Body.IsCollidingAtLocation(player.Location, Body, Location))
                 {
-                    SpaceInvadersGame.Current.PlaySound("Resources/explosion.mp3");
+                    SpaceInvadersGame.Current.Explosion ??= Raylib.LoadSound("Resources/explosion.mp3");
+                    SpaceInvadersGame.Current.PlaySound(SpaceInvadersGame.Current.Explosion.Value);
 
                     ScoreKeeper.DeadEnemiesCount++;
                     throw new GameOverException($"You collided with an enemy! Score {ScoreKeeper.DeadEnemiesCount}");
