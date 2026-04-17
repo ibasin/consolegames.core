@@ -20,36 +20,39 @@ public class Missile : TangibleGameObject
         if (location.Violations.IsInViolation) ToDelete = true;
         else Location = location;
 
-        foreach (var gameObject in SpaceInvadersGame.Current!.GameObjects)
+        if (IterationCount++ > 100) //missile is armed after 100 iterations
         {
-            if (gameObject is Missile && !ReferenceEquals(this, gameObject))
+            foreach (var gameObject in SpaceInvadersGame.Current.GameObjects)
             {
-                var otherMissile = (Missile)gameObject;
-                if (Location == otherMissile.Location)
+                if (gameObject is Missile && !ReferenceEquals(this, gameObject))
                 {
-                    ToDelete = true;
-                    otherMissile.ToDelete = true;
+                    var otherMissile = (Missile)gameObject;
+                    if (Location == otherMissile.Location)
+                    {
+                        ToDelete = true;
+                        otherMissile.ToDelete = true;
+                    }
                 }
-            }
 
-            if (gameObject is EnemyShip)
-            {
-                var enemy = (EnemyShip)gameObject;
-                if (enemy.Body.IsCollidingAtLocation(enemy.Location, Location))
+                if (gameObject is EnemyShip)
                 {
-                    ToDelete = true;
-                    enemy.ToDelete = true;
-                    EnemySpawner.EnemiesCount--;
-                    ScoreKeeper.DeadEnemiesCount++;
+                    var enemy = (EnemyShip)gameObject;
+                    if (enemy.Body.IsCollidingAtLocation(enemy.Location, Location))
+                    {
+                        ToDelete = true;
+                        enemy.ToDelete = true;
+                        EnemySpawner.EnemiesCount--;
+                        ScoreKeeper.DeadEnemiesCount++;
+                    }
                 }
-            }
 
-            if (gameObject is PlayerShip)
-            {
-                var player = (PlayerShip)gameObject;
-                if (player.Body.IsCollidingAtLocation(player.Location, Location))
+                if (gameObject is PlayerShip)
                 {
-                    throw new GameOverException($"You got shot by an enemy missile! Score {ScoreKeeper.DeadEnemiesCount}");
+                    var player = (PlayerShip)gameObject;
+                    if (player.Body.IsCollidingAtLocation(player.Location, Location))
+                    {
+                        throw new GameOverException($"You got shot by an enemy missile! Score {ScoreKeeper.DeadEnemiesCount}");
+                    }
                 }
             }
         }
@@ -72,5 +75,7 @@ public class Missile : TangibleGameObject
     #region Properties
     public Point Location { get; set; }
     public Go Direction { get; set; }
+    
+    protected int IterationCount { get; set; }
     #endregion
 }
