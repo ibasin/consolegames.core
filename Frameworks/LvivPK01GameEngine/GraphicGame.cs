@@ -9,6 +9,7 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
     {
         WindowWidth = width;
         WindowHeight = height;
+
         Raylib.InitWindow(width, height, name);
 
         Raylib.BeginDrawing();
@@ -42,6 +43,8 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
                 //Run keyboard manager
                 //KeyboardManager.Update();
 
+                Raylib.BeginDrawing();
+
                 //Round-robin pre-update all game objects
                 foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
 
@@ -65,20 +68,20 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
                     GameObjects.Remove(gameObject);
                 }
 
+                Raylib.EndDrawing();
+
                 Thread.Sleep(IterationSleep);
             }
         }
         catch (GameOverException ex)
         {
-            Console.BackgroundColor = ConsoleColor.Black;
-            Console.ForegroundColor = ConsoleColor.Green;
-            Console.Clear();
-            Console.SetCursorPosition((Current.WindowWidth - ex.Message.Length) / 2, Current.WindowHeight / 2);
-            Console.WriteLine(ex.Message);
-            Console.ReadLine();
-            return this;
+            //Console.BackgroundColor = ConsoleColor.Black;
+            //Console.ForegroundColor = ConsoleColor.Green;
+            //Console.Clear();
+            //Console.SetCursorPosition((Current.WindowWidth - ex.Message.Length) / 2, Current.WindowHeight / 2);
+            //Console.WriteLine(ex.Message);
+            //Console.ReadLine();
         }
-
         return this;
     }
     #endregion

@@ -20,21 +20,13 @@ public class GraphicSprite
     public virtual bool Draw(Point location)
     {
         var result = IsFullyValidAtLocation(location);
-        
-        Raylib.BeginDrawing();
         Raylib.DrawTextureEx(Texture, location.ToVector2(), 0, Scale, Color.White);
-        Raylib.EndDrawing();
-        
         return result;
     }
     public virtual bool Erase(Point location, Color bgColor)
     {
         var result = IsFullyValidAtLocation(location);
-
-        Raylib.BeginDrawing();
         Raylib.DrawRectangle(location.X, location.Y, Size.X, Size.Y, bgColor);
-        Raylib.EndDrawing();
-
         return result;
     }
     public virtual bool IsFullyValidAtLocation(Point location)
