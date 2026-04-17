@@ -16,7 +16,7 @@ namespace SpaceInvaders3
         #region Overrides
         public override void Update()
         {
-            Location = Location.Move(Go.Right);
+            //Location = Location.Move(Go.Right);
             //MissileCooldown--;
             //if (MissileCooldown < 0) MissileCooldown = 0;
 
