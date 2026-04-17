@@ -39,6 +39,12 @@ public class GraphicKeyboardManager
                 if (key == PauseButton) WaitForUnpause();
                 else KeyBuffer.Insert(0, key);
             }
+            else
+            {
+                key = GetKeyDown();
+                if (key != KeyboardKey.Null) KeyBuffer.Insert(0, key);
+                break;
+            }
         }
     }
     protected virtual void WaitForUnpause()
@@ -50,6 +56,17 @@ public class GraphicKeyboardManager
             if (Raylib.WindowShouldClose()) throw new GameOverException();
             key = (KeyboardKey)Raylib.GetKeyPressed();
         }
+    }
+
+    private KeyboardKey GetKeyDown()
+    {
+        // Standard keyboard keys range roughly from 32 to 348
+        for (var i = 32; i < 349; i++)
+        {
+            var key = (KeyboardKey)i;
+            if (Raylib.IsKeyDown(key)) return key;
+        }
+        return KeyboardKey.Null;
     }
     #endregion
 

@@ -16,33 +16,34 @@ namespace SpaceInvaders3
         #region Overrides
         public override void Update()
         {
-            Location = Location.Move(Go.Right);
-            if (!Body.IsFullyValidAtLocation(Location)) throw new GameOverException("Wow Game is over!");
-            //MissileCooldown--;
-            //if (MissileCooldown < 0) MissileCooldown = 0;
+            //Location = Location.Move(Go.Right);
+            //if (!Body.IsFullyValidAtLocation(Location)) throw new GameOverException("Wow Game is over!");
 
-            //while (true)
-            //{
-            //var key = ConsoleGame.KeyboardManager.ReadKey();
-            //if (key == null) break;
+            MissileCooldown--;
+            if (MissileCooldown < 0) MissileCooldown = 0;
 
-            //var location = Location;
+            while (true)
+            {
+                var key = GraphicGame.KeyboardManager.ReadKey();
+                if (key == KeyboardKey.Null) break;
 
-            //if (key.Value.Key == ConsoleKey.RightArrow) location = Location.Move(DirectionEnum.Right);
-            //if (key.Value.Key == ConsoleKey.LeftArrow) location = Location.Move(DirectionEnum.Left);
-            //if (key.Value.Key == ConsoleKey.Spacebar && MissileCooldown == 0)
-            //{
-            //    var missile1 = new Missile(Location.Move(DirectionEnum.Down), DirectionEnum.Up);
-            //    SpaceInvadersGame.Current!.GameObjects.Add(missile1);
+                var location = Location;
 
-            //    var missile2 = new Missile(Location.Move(DirectionEnum.Down).Move(DirectionEnum.Right, 4), DirectionEnum.Up);
-            //    SpaceInvadersGame.Current.GameObjects.Add(missile2);
+                if (key == KeyboardKey.Right) location = Location.Move(Go.Right);
+                if (key == KeyboardKey.Left) location = Location.Move(Go.Left);
+                //if (key.Value.Key == ConsoleKey.Spacebar && MissileCooldown == 0)
+                //{
+                //    var missile1 = new Missile(Location.Move(DirectionEnum.Down), DirectionEnum.Up);
+                //    SpaceInvadersGame.Current!.GameObjects.Add(missile1);
 
-            //    MissileCooldown = 4;
-            //}
+                //    var missile2 = new Missile(Location.Move(DirectionEnum.Down).Move(DirectionEnum.Right, 4), DirectionEnum.Up);
+                //    SpaceInvadersGame.Current.GameObjects.Add(missile2);
 
-            //if (Body.IsFullyValidAtLocation(location)) Location = location;
-            //}
+                //    MissileCooldown = 4;
+                //}
+
+                if (Body.IsFullyValidAtLocation(location)) Location = location;
+            }
         }
         public override void Draw()
         {
