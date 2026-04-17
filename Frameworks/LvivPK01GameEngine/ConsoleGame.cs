@@ -79,12 +79,15 @@ public abstract class ConsoleGame<TGame> : ConsoleGame where TGame : ConsoleGame
         }
         catch (GameOverException ex)
         {
-            Console.BackgroundColor = ConsoleColor.Black;
-            Console.ForegroundColor = ConsoleColor.Green;
-            Console.Clear();
-            Console.SetCursorPosition((Current.WindowWidth - ex.Message.Length) / 2, Current.WindowHeight / 2);
-            Console.WriteLine(ex.Message);
-            Console.ReadLine();
+            if (ex.Message != "")
+            {
+                Console.BackgroundColor = ConsoleColor.Black;
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.Clear();
+                Console.SetCursorPosition((Current.WindowWidth - ex.Message.Length) / 2, Current.WindowHeight / 2);
+                Console.WriteLine(ex.Message);
+                Console.ReadLine();
+            }
         }
     }
     #endregion

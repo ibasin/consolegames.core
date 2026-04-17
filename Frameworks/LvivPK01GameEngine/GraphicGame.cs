@@ -24,6 +24,8 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
 
         Raylib.InitWindow(width, height, name);
 
+        Raylib.SetExitKey(KeyboardKey.Null);
+
         Raylib.BeginDrawing();
         Raylib.ClearBackground(initialBackgroundColor);
         Raylib.EndDrawing();
@@ -53,7 +55,7 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
             while (!Raylib.WindowShouldClose())
             {
                 //Run keyboard manager
-                //KeyboardManager.Update();
+                KeyboardManager.Update();
 
                 Raylib.BeginDrawing();
 
@@ -87,13 +89,16 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
         }
         catch (GameOverException ex)
         {
-            ShowMessage(ex.Message);
-
-            var key = KeyboardKey.Null;
-            while (key == KeyboardKey.Null)
+            if (ex.Message != "")
             {
-                Raylib.PollInputEvents();
-                key = (KeyboardKey)Raylib.GetKeyPressed();
+                ShowMessage(ex.Message);
+
+                var key = KeyboardKey.Null;
+                while (key == KeyboardKey.Null && !Raylib.WindowShouldClose())
+                {
+                    Raylib.PollInputEvents();
+                    key = (KeyboardKey)Raylib.GetKeyPressed();
+                }
             }
         }
         return this;

@@ -47,6 +47,7 @@ public class GraphicKeyboardManager
         while (key != KeyboardKey.Backspace)
         {
             Raylib.PollInputEvents();
+            if (Raylib.WindowShouldClose()) throw new GameOverException();
             key = (KeyboardKey)Raylib.GetKeyPressed();
         }
     }
