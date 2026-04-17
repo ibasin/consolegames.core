@@ -35,10 +35,10 @@ public class GraphicSprite
         var result = true;
 
         if (location.X < 0) result = false;
-        if (location.X + Texture.Width > Game.CurrentInternal.WindowWidth) result = false;
+        if (location.X + Size.X > Game.CurrentInternal.WindowWidth) result = false;
 
         if (location.Y < 0) result = false;
-        if (location.Y + Texture.Height > Game.CurrentInternal.WindowHeight) result = false;
+        if (location.Y + Size.Y > Game.CurrentInternal.WindowHeight) result = false;
 
         return result;
     }
@@ -48,10 +48,10 @@ public class GraphicSprite
         var result = true;
 
         if (myLocation.X <= point.X) result = false;
-        if (myLocation.X + Texture.Width >= point.X) result = false;
+        if (myLocation.X + Size.X >= point.X) result = false;
 
         if (myLocation.Y <= point.Y) result = false;
-        if (myLocation.Y + Texture.Width >= point.Y) result = false;
+        if (myLocation.Y + Size.X >= point.Y) result = false;
 
         return result;
     }

@@ -77,7 +77,16 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
         catch (GameOverException ex)
         {
             ShowMessage(ex.Message);
-            Thread.Sleep(10000);
+
+            int key = 0;
+            while (key == 0)
+            {
+                Raylib.BeginDrawing();
+                key = Raylib.GetKeyPressed();
+                Raylib.EndDrawing();
+
+                Thread.Sleep(100);
+            }
         }
         return this;
     }
