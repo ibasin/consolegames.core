@@ -9,14 +9,14 @@ public class GunFightGame : ConsoleGame<GunFightGame>
         IterationSleep = 10;
             
         //set up left player
-        var x = Console.WindowWidth / 3 - 35;
-        var y = Console.WindowHeight - 18;
+        var x = Current.WindowWidth / 3 - 35;
+        var y = Current.WindowHeight - 18;
         LeftPlayer = new LeftPlayer(new Point(x, y));
         GameObjects.Add(LeftPlayer);
 
         //set up right player
-        var a = Console.WindowWidth - 9;
-        var b = Console.WindowHeight - 18;
+        var a = Current.WindowWidth - 9;
+        var b = Current.WindowHeight - 18;
         RightPlayer = new RightPlayer(new Point(a, b));
         GameObjects.Add(RightPlayer);
 

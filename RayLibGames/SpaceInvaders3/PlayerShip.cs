@@ -1,4 +1,5 @@
 ﻿using LvivPK01GameEngine;
+using Raylib_cs;
 
 namespace SpaceInvaders3
 {
@@ -9,38 +10,25 @@ namespace SpaceInvaders3
         {
             Location = location;
 
-            Body = new ConsoleSprite();
-
-            //Line 0
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 0), 'ᗑ', ConsoleColor.Blue));
-
-            //Line 1
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 1), ' ', ConsoleColor.Blue, ConsoleColor.Blue));
-
-            //Line 2
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 2), '|', ConsoleColor.Blue));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(1, 2), '/', ConsoleColor.Blue));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(2, 2), ' ', ConsoleColor.Blue, ConsoleColor.Blue));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(3, 2), '\\', ConsoleColor.Blue));
-            Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(4, 2), '|', ConsoleColor.Blue));
+            Body = new GraphicSprite(Raylib.LoadTexture("player.png"));
         }
         #endregion
 
         #region Overrides
         public override void Update()
         {
-            MissileCooldown--;
-            if (MissileCooldown < 0) MissileCooldown = 0;
+            //MissileCooldown--;
+            //if (MissileCooldown < 0) MissileCooldown = 0;
 
-            while (true)
-            {
-                var key = Game.KeyboardManager.ReadKey();
-                if (key == null) break;
+            //while (true)
+            //{
+                //var key = Game.KeyboardManager.ReadKey();
+                //if (key == null) break;
 
-                var location = Location;
+                //var location = Location;
 
-                if (key.Value.Key == ConsoleKey.RightArrow) location = Location.Move(DirectionEnum.Right);
-                if (key.Value.Key == ConsoleKey.LeftArrow) location = Location.Move(DirectionEnum.Left);
+                //if (key.Value.Key == ConsoleKey.RightArrow) location = Location.Move(DirectionEnum.Right);
+                //if (key.Value.Key == ConsoleKey.LeftArrow) location = Location.Move(DirectionEnum.Left);
                 //if (key.Value.Key == ConsoleKey.Spacebar && MissileCooldown == 0)
                 //{
                 //    var missile1 = new Missile(Location.Move(DirectionEnum.Down), DirectionEnum.Up);
@@ -52,8 +40,8 @@ namespace SpaceInvaders3
                 //    MissileCooldown = 4;
                 //}
 
-                if (Body.IsFullyValidAtLocation(location)) Location = location;
-            }
+                //if (Body.IsFullyValidAtLocation(location)) Location = location;
+            //}
         }
         public override void Draw()
         {
@@ -61,13 +49,13 @@ namespace SpaceInvaders3
         }
         public override void Erase()
         {
-            Body.Erase(Location, ConsoleColor.Black);
+            Body.Erase(Location, Color.Black);
         }
         #endregion
 
         #region Properties
         public Point Location { get; set; }
-        public ConsoleSprite Body { get; }
+        public GraphicSprite Body { get; }
 
         protected int MissileCooldown { get; set; }
         #endregion

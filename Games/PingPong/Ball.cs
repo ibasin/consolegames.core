@@ -8,8 +8,8 @@ public class Ball : TangibleGameObject
     public Ball(int? vx = null)
     {
 
-        X = Math.Round((double)Console.WindowWidth / 2);
-        Y = Math.Round((double)Console.WindowHeight / 2);
+        X = Math.Round((double)PingPongGame.Current.WindowWidth / 2);
+        Y = Math.Round((double)PingPongGame.Current.WindowHeight / 2);
         Location = new Point((int)X, (int)Y);
 
         vx ??= Game.Rnd.Next(1) == 0 ? -1 : 1;

@@ -15,7 +15,7 @@ public class RobotronGame : ConsoleGame<RobotronGame>
         ScoreKeeper = new ScoreKeeper();
         GameObjects.Add(ScoreKeeper);
             
-        Player = new Player(new Point(Console.WindowWidth / 2 - 1, Console.WindowHeight/2 - 1));
+        Player = new Player(new Point(Current.WindowWidth / 2 - 1, Current.WindowHeight/2 - 1));
         GameObjects.Add(Player);
 
         ResetLevel();
@@ -26,7 +26,7 @@ public class RobotronGame : ConsoleGame<RobotronGame>
     public void ResetLevel()
     {
         Player.Erase();
-        Player.Location = new Point(Console.WindowWidth / 2 - 1, Console.WindowHeight / 2 - 1);
+        Player.Location = new Point(Current.WindowWidth / 2 - 1, Current.WindowHeight / 2 - 1);
 
         foreach (var gameObject in GameObjects)
         {
@@ -71,6 +71,6 @@ public class RobotronGame : ConsoleGame<RobotronGame>
     public ScoreKeeper ScoreKeeper { get; }
 
     public int CurrentLevel { get; set; }
-    public List<LevelManifest> LevelManifests { get; } = new List<LevelManifest>();
+    public List<LevelManifest> LevelManifests { get; } = new();
     #endregion
 }

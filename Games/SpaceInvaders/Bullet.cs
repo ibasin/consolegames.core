@@ -16,7 +16,7 @@ public class Bullet : TangibleOneSpaceGameObject
     #region Methods
     public override void Update()
     {
-        if (Location.Y == 0 || Location.Y >= Console.WindowHeight - 1)
+        if (Location.Y == 0 || Location.Y >= SpaceInvadersGame.Current.WindowHeight - 1)
         {
             ToDelete = true;
             return;

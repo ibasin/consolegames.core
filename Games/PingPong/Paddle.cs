@@ -64,7 +64,7 @@ public abstract class Paddle : TangibleGameObject
 
     #region Properties
     public Point Location { get; set; } = Point.Zero;
-    public ConsoleSprite Surface { get; set; } = new ConsoleSprite();
+    public ConsoleSprite Surface { get; set; } = new();
     public int Speed { get; set; }
     #endregion
 }

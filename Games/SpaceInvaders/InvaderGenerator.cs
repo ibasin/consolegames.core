@@ -9,7 +9,7 @@ public class InvaderGenerator : GameObject
     {
         if (Game.Rnd.NextDouble() < 0.05)
         {
-            SpaceInvadersGame.Current!.GameObjects.Add(new Invader(new Point(Game.Rnd.Next(Console.WindowWidth - 1), 0)));
+            SpaceInvadersGame.Current!.GameObjects.Add(new Invader(new Point(Game.Rnd.Next(SpaceInvadersGame.Current.WindowWidth - 1), 0)));
         }
     }
     #endregion

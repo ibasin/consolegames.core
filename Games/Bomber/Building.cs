@@ -10,7 +10,7 @@ public class Building : TangibleGameObject
         FgColor = fgColor;
         BgColor = bgColor;
         X = x;
-        Height = BomberGame.Rnd.Next(2, Console.WindowHeight / 2);
+        Height = Game.Rnd.Next(2, BomberGame.Current.WindowHeight / 2);
     }
     #endregion
         
@@ -50,7 +50,7 @@ public class Building : TangibleGameObject
             if (_body == null)
             {
                 _body = new ConsoleSprite();
-                for(var y = TopPoint.Y; y < Console.WindowHeight; y++)
+                for(var y = TopPoint.Y; y < BomberGame.Current.WindowHeight; y++)
                 {
                     _body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, y - TopPoint.Y), ' ', FgColor, BgColor));
                 }
@@ -80,7 +80,7 @@ public class Building : TangibleGameObject
         {
             if (_topPoint == null)
             {
-                _topPoint = new Point(X, Console.WindowHeight - 1 - Height);
+                _topPoint = new Point(X, BomberGame.Current.WindowHeight - 1 - Height);
             }
             return _topPoint.Value;
         }

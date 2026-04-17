@@ -8,7 +8,7 @@ public class SpriteBlock : ConsoleSprite
     public int CountFullLines()
     {
         var count = 0;
-        for (var y = 0; y <= Console.WindowHeight - 1; y++)
+        for (var y = 0; y <= TetrisGame.Current.WindowHeight - 1; y++)
         {
             if (PointsWithCharAndColor.Count(x => x.Point.Y == y) == TetrisGame.Width + 1) count++;
         }
@@ -17,7 +17,7 @@ public class SpriteBlock : ConsoleSprite
 
     public void RemoveFullLines()
     {
-        for (var y = 0; y <= Console.WindowHeight - 1; y++)
+        for (var y = 0; y <= TetrisGame.Current.WindowHeight - 1; y++)
         {
             if (PointsWithCharAndColor.Count(x => x.Point.Y == y) == TetrisGame.Width + 1) RemoveLine(y);
         }

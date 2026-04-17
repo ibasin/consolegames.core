@@ -10,7 +10,7 @@ public class EnemySpawner : GameObject
         if (EnemiesCount < 5 && Random.Shared.Next(100) <= 2)
         {
             var enemyShip = new EnemyShip(Point.Zero);
-            var randomX = Random.Shared.Next(Console.WindowWidth - enemyShip.Body.Size.X);
+            var randomX = Random.Shared.Next(SpaceInvadersGame.Current.WindowWidth - enemyShip.Body.Size.X);
             enemyShip.Location = new Point(randomX, 3);
             SpaceInvadersGame.Current!.GameObjects.Add(enemyShip);
             EnemiesCount++;

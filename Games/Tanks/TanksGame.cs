@@ -8,9 +8,9 @@ public class TanksGame : ConsoleGame<TanksGame>
     public TanksGame() : base("Tanks")
     {
         IterationSleep = 200;
-        GameObjects.Add(new Tank(new Point(Console.WindowWidth / 2 - 8 / 2, Console.WindowHeight - Tank.TankHeight - 1)));
+        GameObjects.Add(new Tank(new Point(Current.WindowWidth / 2 - 8 / 2, Current.WindowHeight - Tank.TankHeight - 1)));
         GameObjects.Add(new Plane());
-        Primitives.DrawHorizontalLine(Console.WindowHeight - 1, 0, Console.WindowWidth - 1, '~', ConsoleColor.Green);
+        Primitives.DrawHorizontalLine(Current.WindowHeight - 1, 0, Current.WindowWidth - 1, '~', ConsoleColor.Green);
     }
     #endregion
 }

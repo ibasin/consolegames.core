@@ -13,8 +13,8 @@ public class CentipedeGame : ConsoleGame<CentipedeGame>
         Console.Clear();
             
         //set up player
-        var x = Console.WindowWidth / 2 - 1;
-        var y = Console.WindowHeight - 2;
+        var x = Current.WindowWidth / 2 - 1;
+        var y = Current.WindowHeight - 2;
         Player = new Player(new Point(x, y));
         GameObjects.Add(Player);
 
@@ -33,36 +33,36 @@ public class CentipedeGame : ConsoleGame<CentipedeGame>
 
         //set up the centipede
         var centipedeBody = new List<Point>();
-        centipedeBody.Add(new Point(Console.WindowWidth - 1, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 2, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 3, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 4, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 5, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 6, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 7, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 8, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 9, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 10, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 11, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 12, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 13, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 14, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 15, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 16, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 17, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 18, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 19, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 20, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 21, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 22, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 23, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 24, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 25, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 26, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 27, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 28, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 29, 0));
-        centipedeBody.Add(new Point(Console.WindowWidth - 30, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 1, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 2, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 3, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 4, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 5, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 6, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 7, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 8, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 9, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 10, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 11, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 12, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 13, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 14, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 15, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 16, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 17, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 18, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 19, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 20, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 21, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 22, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 23, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 24, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 25, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 26, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 27, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 28, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 29, 0));
+        centipedeBody.Add(new Point(Current.WindowWidth - 30, 0));
         var centipede = new Centipede(centipedeBody, DirectionEnum.Left);
         CentipedeCount = 1;
         GameObjects.Add(centipede);

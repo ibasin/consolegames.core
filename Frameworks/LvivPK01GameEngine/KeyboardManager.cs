@@ -1,5 +1,6 @@
 ﻿namespace LvivPK01GameEngine;
 
+// ReSharper disable once ClassWithVirtualMembersNeverInherited.Global
 public class KeyboardManager : GameObject
 {
     #region Methods
@@ -52,7 +53,15 @@ public class KeyboardManager : GameObject
     #endregion
 
     #region Properties
-    protected List<ConsoleKeyInfo> KeyBuffer { get; } = new List<ConsoleKeyInfo>();
+    protected List<ConsoleKeyInfo> KeyBuffer { get; } = new();
     public ConsoleKey PauseButton { get; set; } = ConsoleKey.Backspace;
     #endregion
 }
+
+//public class GraphicKeyboardManager : GameObject
+//{
+//    #region Properties
+//    protected List<ConsoleKeyInfo> KeyBuffer { get; } = new List<ConsoleKeyInfo>();
+//    public ConsoleKey PauseButton { get; set; } = ConsoleKey.Backspace;
+//    #endregion
+//}

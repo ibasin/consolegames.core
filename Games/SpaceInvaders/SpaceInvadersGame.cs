@@ -9,7 +9,7 @@ public class SpaceInvadersGame : ConsoleGame<SpaceInvadersGame>
     {
         GameObjects.Add(new ScoreKeeper());
         GameObjects.Add(new InvaderGenerator());
-        GameObjects.Add(new SpaceShip(new Point(Console.WindowWidth / 2, Console.WindowHeight - 2)));
+        GameObjects.Add(new SpaceShip(new Point(Current.WindowWidth / 2, Current.WindowHeight - 2)));
     }
     #endregion
 

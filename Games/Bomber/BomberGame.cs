@@ -11,7 +11,7 @@ public class BomberGame : ConsoleGame<BomberGame>
         GameObjects.Add(new Plane());
             
         //generate the buildings
-        for(var x = 20; x < Console.WindowWidth - 20; x += 3)
+        for(var x = 20; x < Current.WindowWidth - 20; x += 3)
         {
             var building = new Building(x, ConsoleColor.Green, ConsoleColor.Green);
             Buildings.Add(building);

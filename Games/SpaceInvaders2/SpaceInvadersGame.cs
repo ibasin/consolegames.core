@@ -10,7 +10,7 @@ public class SpaceInvadersGame : ConsoleGame<SpaceInvadersGame>
         Console.OutputEncoding = System.Text.Encoding.Unicode;
 
         var playerShip = new PlayerShip(Point.Zero);
-        playerShip.Location = new Point(Console.WindowWidth / 2 - playerShip.Body.Size.X / 2, Console.WindowHeight - playerShip.Body.Size.Y - 2);
+        playerShip.Location = new Point(Current.WindowWidth / 2 - playerShip.Body.Size.X / 2, Current.WindowHeight - playerShip.Body.Size.Y - 2);
         GameObjects.Add(playerShip);
 
         var enemySpawner = new EnemySpawner();

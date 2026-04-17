@@ -8,7 +8,7 @@ public class DungeonFighterGame : ConsoleGame<DungeonFighterGame>
     public DungeonFighterGame() : base("Dungeon Fighter")
     {
         IterationSleep = 15;
-        Player = new Player(new Point(Console.WindowWidth/2, Console.WindowHeight/2));
+        Player = new Player(new Point(Current.WindowWidth/2, Current.WindowHeight/2));
         GameObjects.Add(Player);
         GameObjects.Add(new EnemyGenerator());
     }
@@ -16,7 +16,7 @@ public class DungeonFighterGame : ConsoleGame<DungeonFighterGame>
 
     #region Properties
     public Player Player { get; set; }
-    public List<EnemyType1> Enemies { get; } = new List<EnemyType1>();
+    public List<EnemyType1> Enemies { get; } = new();
     public int EnemiesKilled { get; set; } = 0;
     #endregion
     

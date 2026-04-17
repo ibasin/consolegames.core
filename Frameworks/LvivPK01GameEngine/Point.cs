@@ -22,10 +22,10 @@ public struct Point : IEquatable<Point>
         }
         public PointViolations(Point point) : this(false, false, false, false)
         {
-            if (point.X > Console.WindowWidth - 1) XPlusViolation = true;
+            if (point.X > Game.CurrentInternal.WindowWidth - 1) XPlusViolation = true;
             else if (point.X < 0) XMinusViolation = true;
 
-            if (point.Y > Console.WindowHeight - 1) YPlusViolation = true;
+            if (point.Y > Game.CurrentInternal.WindowHeight - 1) YPlusViolation = true;
             else if (point.Y < 0) YMinusViolation = true;
         }
         #endregion
@@ -109,11 +109,11 @@ public struct Point : IEquatable<Point>
     {
         int x, y;
 
-        if (X > Console.WindowWidth - 1) x = Console.WindowWidth - 1;
+        if (X > Game.CurrentInternal.WindowWidth - 1) x = Game.CurrentInternal.WindowWidth - 1;
         else if (X < 0) x = 0;
         else x = X;
 
-        if (Y > Console.WindowHeight - 1) y = Console.WindowHeight - 1;
+        if (Y > Game.CurrentInternal.WindowHeight - 1) y = Game.CurrentInternal.WindowHeight - 1;
         else if (Y < 0) y = 0;
         else y = Y;
 
@@ -126,7 +126,8 @@ public struct Point : IEquatable<Point>
     #endregion
 
     #region Properties
-    public static Point Zero { get; } = new Point(0, 0);
+    public static Point Zero { get; } = new(0, 0);
+    public static Point WindowCenter { get; } = new (Game.CurrentInternal.WindowWidth / 2, Game.CurrentInternal.WindowHeight / 2);
 
     public int X { get; }
     public int Y { get; }

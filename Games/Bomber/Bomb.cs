@@ -27,7 +27,7 @@ public class Bomb : TangibleGameObject
         if (buildingHit != null)
         {
             buildingHit.ForceErase();
-            buildingHit.Height = Console.WindowHeight - 1 - Location.Y - 3;
+            buildingHit.Height = BomberGame.Current.WindowHeight - 1 - Location.Y - 3;
             if (buildingHit.Height <= 0) 
             {
                 buildingHit.ToDelete = true;

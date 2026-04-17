@@ -4,7 +4,6 @@ namespace Tron4;
 
 public class Bike : TangibleGameObject
 {
-        
     #region Constructors
     public Bike(ConsoleColor color, DirectionEnum bikeDirection, ConsoleKey up, ConsoleKey left, ConsoleKey right, ConsoleKey down)
     {
@@ -12,15 +11,15 @@ public class Bike : TangibleGameObject
 
         if (bikeDirection == DirectionEnum.Left) 
         {
-            Body.Add(new Point(Console.WindowWidth - 3, Console.WindowHeight / 2));
-            Body.Add(new Point(Console.WindowWidth - 2, Console.WindowHeight / 2));
-            Body.Add(new Point(Console.WindowWidth - 1, Console.WindowHeight / 2));
+            Body.Add(new Point(Tron4Game.Current.WindowWidth - 3, Tron4Game.Current.WindowHeight / 2));
+            Body.Add(new Point(Tron4Game.Current.WindowWidth - 2, Tron4Game.Current.WindowHeight / 2));
+            Body.Add(new Point(Tron4Game.Current.WindowWidth - 1, Tron4Game.Current.WindowHeight / 2));
         }
         else if (bikeDirection == DirectionEnum.Right)
         {
-            Body.Add(new Point(2, Console.WindowHeight / 2));
-            Body.Add(new Point(1, Console.WindowHeight / 2));
-            Body.Add(new Point(0, Console.WindowHeight / 2));
+            Body.Add(new Point(2, Tron4Game.Current.WindowHeight / 2));
+            Body.Add(new Point(1, Tron4Game.Current.WindowHeight / 2));
+            Body.Add(new Point(0, Tron4Game.Current.WindowHeight / 2));
         }
         else
         {

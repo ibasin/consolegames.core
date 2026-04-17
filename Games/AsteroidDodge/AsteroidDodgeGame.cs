@@ -7,7 +7,7 @@ public class AsteroidDodgeGame : ConsoleGame<AsteroidDodgeGame>
     #region Constructors
     public AsteroidDodgeGame() : base("Asteroid Dodge")
     {
-        Ship = new Ship(new Point(Console.WindowWidth / 19 - 16 / 4, Console.WindowHeight - 13));
+        Ship = new Ship(new Point(Current.WindowWidth / 19 - 16 / 4, Current.WindowHeight - 13));
         GameObjects.Add(Ship);
 
         AsteroidGenerator = new AsteroidGenerator();

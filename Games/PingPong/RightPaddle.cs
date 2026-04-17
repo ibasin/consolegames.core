@@ -7,7 +7,7 @@ public class RightPaddle : Paddle
     #region Constructors
     public RightPaddle(int size) : base(size)
     {
-        Location = new Point(Console.WindowWidth - 4, (Console.WindowHeight - size) / 2);
+        Location = new Point(PingPongGame.Current.WindowWidth - 4, (PingPongGame.Current.WindowHeight - size) / 2);
     }
     #endregion
 

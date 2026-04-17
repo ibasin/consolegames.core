@@ -7,28 +7,22 @@ public class FredFroggerGame : ConsoleGame<FredFroggerGame>
     #region Constructors
     public FredFroggerGame() : base("Frogger")
     {
-        Current = this;
-
         IterationSleep = 200;
 
         //setupFrog
-        var x = Console.WindowWidth / 4 - 1;
-        var y = Console.WindowHeight / 3;
+        var x = Current.WindowWidth / 4 - 1;
+        var y = Current.WindowHeight / 3;
         Frog = new Frog(new Point(x, y));
         GameObjects.Add(Frog);
 
         //addCar
-        GameObjects.Add(new Car(new Point(Console.WindowWidth / 2 - 8 / 2, Console.WindowHeight - Car.CarHeight - 1)));
+        GameObjects.Add(new Car(new Point(Current.WindowWidth / 2 - 8 / 2, Current.WindowHeight - Car.CarHeight - 1)));
         CarGenerator = new CarGenerator();
         GameObjects.Add(CarGenerator);
 
         Score = new Score();
         GameObjects.Add(Score);
     }
-    #endregion
-
-    #region Methods
-
     #endregion
 
     #region Properties

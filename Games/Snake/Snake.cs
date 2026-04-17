@@ -8,9 +8,9 @@ public class Snake : TangibleGameObject
     public Snake()
     {
         SnakeDirection = DirectionEnum.Right;
-        Body.Add(new Point(Console.WindowWidth / 2, Console.WindowHeight / 2));
-        Body.Add(new Point(Console.WindowWidth / 2 - 1, Console.WindowHeight / 2));
-        Body.Add(new Point(Console.WindowWidth / 2 - 2, Console.WindowHeight / 2));
+        Body.Add(new Point(SnakeGame.Current.WindowWidth / 2, SnakeGame.Current.WindowHeight / 2));
+        Body.Add(new Point(SnakeGame.Current.WindowWidth / 2 - 1, SnakeGame.Current.WindowHeight / 2));
+        Body.Add(new Point(SnakeGame.Current.WindowWidth / 2 - 2, SnakeGame.Current.WindowHeight / 2));
     }
     #endregion
 

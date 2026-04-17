@@ -14,7 +14,7 @@ public class Obstacle : TangibleGameObject
     }
     public static Obstacle CreateRandom()
     {
-        var location = new Point(Game.Rnd.Next(Console.WindowWidth + 2 - 3) + 1, Game.Rnd.Next(Console.WindowHeight - 2 - 3 - 3) + 1);
+        var location = new Point(Game.Rnd.Next(Tron4Game.Current.WindowWidth + 2 - 3) + 1, Game.Rnd.Next(Tron4Game.Current.WindowHeight - 2 - 3 - 3) + 1);
         return new Obstacle(location);
     }
     public static Obstacle GrowFromLocation(Point location)
