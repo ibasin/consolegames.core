@@ -5,26 +5,35 @@ namespace LvivPK01GameEngine;
 public class GraphicSprite
 {
     #region Constructors
-    public GraphicSprite(Texture2D texture)
+    public GraphicSprite(Texture2D texture, float scale = 1.0f)
     {
         Texture = texture;
+        Scale = scale;
     }
     #endregion
     
     #region Methods
-    public bool Draw(Point location)
+    public virtual bool Draw(Point location)
     {
         var result = IsFullyValidAtLocation(location);
-        Raylib.DrawTexture(Texture, location.X, location.Y, Color.White);
+        
+        Raylib.BeginDrawing();
+        Raylib.DrawTextureEx(Texture, location.ToVector2(), 0, Scale, Color.Brown);
+        Raylib.EndDrawing();
+        
         return result;
     }
-    public bool Erase(Point location, Color bgColor)
+    public virtual bool Erase(Point location, Color bgColor)
     {
         var result = IsFullyValidAtLocation(location);
-        Raylib.DrawRectangle(location.X, location.Y, Texture.Width, Texture.Height, bgColor);
+
+        Raylib.BeginDrawing();
+        Raylib.DrawRectangle(location.X, location.Y, Size.X, Size.Y, bgColor);
+        Raylib.EndDrawing();
+
         return result;
     }
-    public bool IsFullyValidAtLocation(Point location)
+    public virtual bool IsFullyValidAtLocation(Point location)
     {
         // ReSharper disable once ReplaceWithSingleAssignment.True
         var result = true;
@@ -37,7 +46,7 @@ public class GraphicSprite
 
         return result;
     }
-    public bool IsCollidingAtLocation(Point myLocation, Point point)
+    public virtual bool IsCollidingAtLocation(Point myLocation, Point point)
     {
         // ReSharper disable once ReplaceWithSingleAssignment.True
         var result = true;
@@ -50,7 +59,7 @@ public class GraphicSprite
 
         return result;
     }
-    public bool IsCollidingAtLocation(Point myLocation, GraphicSprite otherSprite, Point otherSpriteLocation)
+    public virtual bool IsCollidingAtLocation(Point myLocation, GraphicSprite otherSprite, Point otherSpriteLocation)
     {
         // ReSharper disable once ReplaceWithSingleAssignment.True
         var result = true;
@@ -64,10 +73,11 @@ public class GraphicSprite
         return result;
     }
 
-    public Point Size => new(Texture.Width, Texture.Height);
+    public virtual Point Size => new((int)(Texture.Width * Scale), (int)(Texture.Height * Scale));
     #endregion
 
     #region Properties
     public Texture2D Texture { get; }
+    public float Scale { get; set; }
     #endregion
 }

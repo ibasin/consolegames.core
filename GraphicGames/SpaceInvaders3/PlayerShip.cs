@@ -9,8 +9,7 @@ namespace SpaceInvaders3
         public PlayerShip(Point location)
         {
             Location = location;
-
-            Body = new GraphicSprite(Raylib.LoadTexture("player.png"));
+            Body = new GraphicSprite(Raylib.LoadTexture("player.png"), 0.1f);
         }
         #endregion
 

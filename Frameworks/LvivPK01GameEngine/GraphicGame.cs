@@ -10,7 +10,10 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
         WindowWidth = width;
         WindowHeight = height;
         Raylib.InitWindow(width, height, name);
+
+        Raylib.BeginDrawing();
         Raylib.ClearBackground(initialBackgroundColor);
+        Raylib.EndDrawing();
     }
     #endregion
 
@@ -34,10 +37,10 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
 
         try
         {
-            while (true)
+            while (!Raylib.WindowShouldClose())
             {
                 //Run keyboard manager
-                KeyboardManager.Update();
+                //KeyboardManager.Update();
 
                 //Round-robin pre-update all game objects
                 foreach (var gameObject in GameObjects.ToArray()) gameObject.PreUpdate();
@@ -75,6 +78,8 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
             Console.ReadLine();
             return this;
         }
+
+        return this;
     }
     #endregion
 

@@ -1,4 +1,7 @@
-﻿namespace LvivPK01GameEngine;
+﻿using System.Numerics;
+using System.Reflection;
+
+namespace LvivPK01GameEngine;
 
 public struct Point : IEquatable<Point>
 {
@@ -121,7 +124,36 @@ public struct Point : IEquatable<Point>
     }
     public void SetCursorPosition()
     {
-        Console.SetCursorPosition(X, Y);
+        if (IsClassADerivedFromClassB(Game.CurrentInternal.GetType(), typeof(ConsoleGame<>))) Console.SetCursorPosition(X, Y);
+        else throw new Exception("SetCursorPosition() is called for a GraphicGame");
+    }
+    public Vector2 ToVector2()
+    {
+        return new Vector2(X, Y);
+    }
+
+    private static bool IsClassADerivedFromClassB(Type a, Type b)
+    {
+        return IfClassADerivedFromClassBGetFullGenericBaseTypeOfB(a, b) != null;
+    }
+    private static Type? IfClassADerivedFromClassBGetFullGenericBaseTypeOfB(Type a, Type b)
+    {
+        if (a == b) return a;
+
+        //var aBaseType = a.BaseType;
+        var aBaseType = a.GetTypeInfo().BaseType;
+
+        if (aBaseType == null) return null;
+
+        if (b.GetTypeInfo().IsGenericTypeDefinition && aBaseType.GetTypeInfo().IsGenericType)
+        {
+            if (aBaseType.GetGenericTypeDefinition() == b) return aBaseType;
+        }
+        else
+        {
+            if (aBaseType == b) return aBaseType;
+        }
+        return IfClassADerivedFromClassBGetFullGenericBaseTypeOfB(aBaseType, b);
     }
     #endregion
 

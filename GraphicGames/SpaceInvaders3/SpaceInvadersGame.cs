@@ -10,7 +10,7 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
     {
         var playerShip = new PlayerShip(Point.Zero);
         playerShip.Location = Point.WindowCenter.Move(Go.Left, playerShip.Body.Size.X / 2).Move(Go.Up, playerShip.Body.Size.Y - 2);
-        //GameObjects.Add(playerShip);
+        GameObjects.Add(playerShip);
 
         //var enemySpawner = new EnemySpawner();
         //GameObjects.Add(enemySpawner);
@@ -18,7 +18,7 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
         //var scoreKeeper = new ScoreKeeper();
         //GameObjects.Add(scoreKeeper);
 
-        //IterationSleep = 250;
+        IterationSleep = 250;
     }
     #endregion
 }
