@@ -31,6 +31,8 @@ public class Missile : TangibleGameObject
                     var otherMissile = (Missile)gameObject;
                     if (Body.IsCollidingAtLocation(Location, otherMissile.Body, otherMissile.Location))
                     {
+                        SpaceInvadersGame.Current.PlaySound("Resources/explosion.mp3");
+
                         ToDelete = true;
                         otherMissile.ToDelete = true;
                     }
@@ -41,6 +43,8 @@ public class Missile : TangibleGameObject
                     var enemy = (EnemyShip)gameObject;
                     if (Body.IsCollidingAtLocation(Location, enemy.Body, enemy.Location))
                     {
+                        SpaceInvadersGame.Current.PlaySound("Resources/explosion.mp3");
+                        
                         ToDelete = true;
                         enemy.ToDelete = true;
                         EnemySpawner.EnemiesCount--;
@@ -53,6 +57,8 @@ public class Missile : TangibleGameObject
                     var player = (PlayerShip)gameObject;
                     if (Body.IsCollidingAtLocation(Location, player.Body, player.Location))
                     {
+                        SpaceInvadersGame.Current.PlaySound("Resources/explosion.mp3");
+                        
                         throw new GameOverException($"You got shot by an enemy missile! Score {ScoreKeeper.DeadEnemiesCount}");
                     }
                 }

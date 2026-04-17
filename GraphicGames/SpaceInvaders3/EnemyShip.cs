@@ -53,6 +53,8 @@ public class EnemyShip : TangibleGameObject
                 var otherEnemy = (EnemyShip)gameObject;
                 if (otherEnemy.Body.IsCollidingAtLocation(otherEnemy.Location, Body, Location))
                 {
+                    SpaceInvadersGame.Current.PlaySound("Resources/explosion.mp3");
+
                     ToDelete = true;
                     otherEnemy.ToDelete = true;
                     EnemySpawner.EnemiesCount -= 2;
@@ -65,6 +67,8 @@ public class EnemyShip : TangibleGameObject
                 var player = (PlayerShip)gameObject;
                 if (player.Body.IsCollidingAtLocation(player.Location, Body, Location))
                 {
+                    SpaceInvadersGame.Current.PlaySound("Resources/explosion.mp3");
+
                     ScoreKeeper.DeadEnemiesCount++;
                     throw new GameOverException($"You collided with an enemy! Score {ScoreKeeper.DeadEnemiesCount}");
                 }
