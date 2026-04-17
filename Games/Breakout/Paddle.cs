@@ -41,7 +41,7 @@ public class Paddle : TangibleGameObject
         if (key.Value.Key == ConsoleKey.RightArrow) Location = Location.Move(Go.Right, paddleSpeed);
 
         var isColliding = false;
-        if (Body.IsCollidingAtLocation(Location, BreakoutGame.Current!.Ball.Body, BreakoutGame.Current.Ball.Location))
+        if (Body.IsCollidingAtLocation(Location, BreakoutGame.Current.Ball.Body, BreakoutGame.Current.Ball.Location))
         {
             BreakoutGame.Current.Ball.VY = -BreakoutGame.Current.Ball.VY;
             isColliding = true;

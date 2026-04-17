@@ -55,7 +55,7 @@ public class Ball : TangibleGameObject
         Erase();
         if (IsAtRest())
         {
-            Location = BreakoutGame.Current!.Paddle.Location.Move(Go.Right, Paddle.HalfWidth).Move(Go.Up);
+            Location = BreakoutGame.Current.Paddle.Location.Move(Go.Right, Paddle.HalfWidth).Move(Go.Up);
             X = Location.X;
             Y = Location.Y;
         }

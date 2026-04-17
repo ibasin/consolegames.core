@@ -75,49 +75,49 @@ public class Player : TangibleGameObject
             {
                 var location = Location.Move(Go.Right).Move(Go.Up);
                 var bullet = new Bullet(location, Go.Up);
-                RobotronGame.Current!.GameObjects.Add(bullet);
+                RobotronGame.Current.GameObjects.Add(bullet);
             }
             else if (key.Value.Key == ConsoleKey.J)
             {
                 var location = Location.Move(Go.Down).Move(Go.Left);
                 var bullet = new Bullet(location, Go.Left);
-                RobotronGame.Current!.GameObjects.Add(bullet);
+                RobotronGame.Current.GameObjects.Add(bullet);
             }
             else if (key.Value.Key == ConsoleKey.L)
             {
                 var location = Location.Move(Go.Down).Move(Go.Right, 3);
                 var bullet = new Bullet(location, Go.Right);
-                RobotronGame.Current!.GameObjects.Add(bullet);
+                RobotronGame.Current.GameObjects.Add(bullet);
             }
             else if (key.Value.Key == ConsoleKey.K)
             {
                 var location = Location.Move(Go.Right).Move(Go.Down, 3);
                 var bullet = new Bullet(location, Go.Down);
-                RobotronGame.Current!.GameObjects.Add(bullet);
+                RobotronGame.Current.GameObjects.Add(bullet);
             }
             else if (key.Value.Key == ConsoleKey.U)
             {
                 var location = Location;
                 var bullet = new Bullet(location, Go.Up, Go.Left);
-                RobotronGame.Current!.GameObjects.Add(bullet);
+                RobotronGame.Current.GameObjects.Add(bullet);
             }
             else if (key.Value.Key == ConsoleKey.O)
             {
                 var location = Location.Move(Go.Right, 2);
                 var bullet = new Bullet(location, Go.Up, Go.Right);
-                RobotronGame.Current!.GameObjects.Add(bullet);
+                RobotronGame.Current.GameObjects.Add(bullet);
             }
             else if (key.Value.Key == ConsoleKey.M)
             {
                 var location = Location.Move(Go.Down, 2);
                 var bullet = new Bullet(location, Go.Down, Go.Left);
-                RobotronGame.Current!.GameObjects.Add(bullet);
+                RobotronGame.Current.GameObjects.Add(bullet);
             }
             else if (key.Value.Key == ConsoleKey.OemComma)
             {
                 var location = Location.Move(Go.Down, 2).Move(Go.Right, 2);
                 var bullet = new Bullet(location, Go.Down, Go.Right);
-                RobotronGame.Current!.GameObjects.Add(bullet);
+                RobotronGame.Current.GameObjects.Add(bullet);
             }
             else
             {

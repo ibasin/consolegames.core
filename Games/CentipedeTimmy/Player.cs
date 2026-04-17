@@ -47,7 +47,7 @@ public class Player : TangibleGameObject
                 Cooldown = 4;
 
                 var bullet = new Bullet(Location.Move(Go.Right).Move(Go.Up));
-                CentipedeGame.Current!.GameObjects.Add(bullet);
+                CentipedeGame.Current.GameObjects.Add(bullet);
             }
         }
     }

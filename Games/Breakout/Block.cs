@@ -26,7 +26,7 @@ public class Block : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        if (Body.IsCollidingAtLocation(Location, BreakoutGame.Current!.Ball.Body, BreakoutGame.Current.Ball.Location))
+        if (Body.IsCollidingAtLocation(Location, BreakoutGame.Current.Ball.Body, BreakoutGame.Current.Ball.Location))
         {
             Console.Beep();
 
@@ -72,7 +72,7 @@ public class Block : TangibleGameObject
     protected bool IsVerticalHit()
     {
         //find slope and offset
-        var m = BreakoutGame.Current!.Ball.VY / BreakoutGame.Current.Ball.VX; //slope
+        var m = BreakoutGame.Current.Ball.VY / BreakoutGame.Current.Ball.VX; //slope
         var b = BreakoutGame.Current.Ball.Y - m*BreakoutGame.Current.Ball.X; //offset
 
         //figure out if we use top or bottom line for the block and find Y for it

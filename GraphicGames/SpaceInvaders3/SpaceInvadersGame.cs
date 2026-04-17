@@ -15,10 +15,8 @@ public class SpaceInvadersGame : GraphicGame<SpaceInvadersGame>
         var enemySpawner = new EnemySpawner();
         GameObjects.Add(enemySpawner);
 
-        //var scoreKeeper = new ScoreKeeper();
-        //GameObjects.Add(scoreKeeper);
-
-        //IterationSleep = 1;
+        var scoreKeeper = new ScoreKeeper();
+        GameObjects.Add(scoreKeeper);
     }
     #endregion
 }

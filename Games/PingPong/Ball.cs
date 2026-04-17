@@ -60,7 +60,7 @@ public class Ball : TangibleGameObject
     public void ReSpawnBall(int vx)
     {
         ToDelete = true;
-        PingPongGame.Current!.GameObjects.Add(new Ball(vx));
+        PingPongGame.Current.GameObjects.Add(new Ball(vx));
     }
     #endregion
 

@@ -16,7 +16,7 @@ public abstract class TangibleOneSpaceGameObject : TangibleGameObject
     {
         if (ToDelete) return;
 
-        var kill = SpaceInvadersGame.Current!.GameObjects
+        var kill = SpaceInvadersGame.Current.GameObjects
             .Where(o => o is TangibleOneSpaceGameObject)
             .FirstOrDefault(o => ((TangibleOneSpaceGameObject)o).Location == Location && !ReferenceEquals(o, this));
 

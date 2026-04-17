@@ -18,7 +18,7 @@ public class SpaceShip : TangibleOneSpaceGameObject
             if (key.Value.Key == ConsoleKey.LeftArrow) Location = Location.Move(Go.Left);
             if (key.Value.Key == ConsoleKey.DownArrow) Location = Location.Move(Go.Down);
             if (key.Value.Key == ConsoleKey.UpArrow) Location = Location.Move(Go.Up);
-            if (key.Value.Key == ConsoleKey.Spacebar) SpaceInvadersGame.Current!.GameObjects.Add(new Bullet(Location.Move(Go.Up), true, ConsoleColor.Cyan));
+            if (key.Value.Key == ConsoleKey.Spacebar) SpaceInvadersGame.Current.GameObjects.Add(new Bullet(Location.Move(Go.Up), true, ConsoleColor.Cyan));
         }
 
         if (Location.Violations.IsInViolation) Location = Location.CorrectViolations();

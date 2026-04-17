@@ -75,7 +75,7 @@ public class Bike : TangibleGameObject
 
         if (newHead.Violations.IsInViolation) throw new GameOverException($"ConsoleGame Over. {Color} bike ran into a wall.");
         if (IsPartOfSnake(newHead)) throw new GameOverException($"ConsoleGame Over. {Color} bike crushed into itself");
-        var otherBike = Tron4Game.Current!.GetOtherBike(this);
+        var otherBike = Tron4Game.Current.GetOtherBike(this);
         if (otherBike.IsPartOfSnake(newHead)) throw new GameOverException($"ConsoleGame Over. {Color} bike crushed into other bike");
 
 

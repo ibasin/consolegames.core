@@ -8,7 +8,7 @@ public class ScoreKeeper : GameObject
     #region Overrides
     public override void Update()
     {
-        Raylib.DrawText($"Score: {DeadEnemiesCount}", 5, 5, 10, Color.Gray);
+        Raylib.DrawText($"Score: {DeadEnemiesCount}", 5, 5, 20, Color.Gray);
     }
     #endregion
 

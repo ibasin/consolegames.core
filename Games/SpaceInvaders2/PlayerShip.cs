@@ -44,7 +44,7 @@ public class PlayerShip : TangibleGameObject
             if (key.Value.Key == ConsoleKey.Spacebar && MissileCooldown == 0)
             {
                 var missile1 = new Missile(Location.Move(Go.Down), Go.Up);
-                SpaceInvadersGame.Current!.GameObjects.Add(missile1);
+                SpaceInvadersGame.Current.GameObjects.Add(missile1);
 
                 var missile2 = new Missile(Location.Move(Go.Down).Move(Go.Right, 4), Go.Up);
                 SpaceInvadersGame.Current.GameObjects.Add(missile2);

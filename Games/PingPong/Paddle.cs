@@ -30,7 +30,7 @@ public abstract class Paddle : TangibleGameObject
     }
     public override void PostUpdate()
     {
-        var ball = (Ball)PingPongGame.Current!.GameObjects.Single(x => !x.ToDelete && x is Ball);
+        var ball = (Ball)PingPongGame.Current.GameObjects.Single(x => !x.ToDelete && x is Ball);
         if (Surface.IsCollidingAtLocation(Location, ball.Location))
         {
             ball.VX = -ball.VX;

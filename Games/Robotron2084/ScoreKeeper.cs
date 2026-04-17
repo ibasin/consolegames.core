@@ -13,7 +13,7 @@ public class ScoreKeeper : TangibleGameObject
     public override void Draw()
     {
             
-        int currentLevel = RobotronGame.Current!.CurrentLevel;
+        int currentLevel = RobotronGame.Current.CurrentLevel;
 
         Point.Zero.SetCursorPosition();
         Console.ForegroundColor = ConsoleColor.Magenta;

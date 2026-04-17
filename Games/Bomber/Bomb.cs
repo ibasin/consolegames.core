@@ -23,7 +23,7 @@ public class Bomb : TangibleGameObject
         if (Location.Violations.IsInViolation) ToDelete = true;
 
         //check if the bomb hit a building
-        var buildingHit = BomberGame.Current!.Buildings.SingleOrDefault(x => x.Body.IsCollidingAtLocation(x.TopPoint, Location));
+        var buildingHit = BomberGame.Current.Buildings.SingleOrDefault(x => x.Body.IsCollidingAtLocation(x.TopPoint, Location));
         if (buildingHit != null)
         {
             buildingHit.ForceErase();

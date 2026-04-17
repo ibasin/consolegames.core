@@ -12,7 +12,7 @@ public class EnemyType1 : TangibleGameObject
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 0), '0', ConsoleColor.Yellow));
         Body.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(0, 1), '"', ConsoleColor.Red));
 
-        DungeonFighterGame.Current!.Enemies.Add(this);
+        DungeonFighterGame.Current.Enemies.Add(this);
     }
     #endregion
 
@@ -27,7 +27,7 @@ public class EnemyType1 : TangibleGameObject
     }
     public override void Update()
     {
-        var player = DungeonFighterGame.Current!.Player;
+        var player = DungeonFighterGame.Current.Player;
         if (Body.IsCollidingAtLocation(Location, player.Body, player.Location)) throw new GameOverException($"You defeated a total of {DungeonFighterGame.Current.EnemiesKilled} enemies before you perished.");
 
         Cooldown--;

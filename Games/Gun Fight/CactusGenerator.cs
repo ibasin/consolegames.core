@@ -12,7 +12,7 @@ public class CactusGenerator : GameObject
             while (count-- >= 0)
             {
                 var cactus = Cactus.CreateRandom();
-                if (!GunFightGame.Current!.IsCollidingWithOtherCactus(cactus))
+                if (!GunFightGame.Current.IsCollidingWithOtherCactus(cactus))
                 {
                     GunFightGame.Current.GameObjects.Add(cactus);
                     break;

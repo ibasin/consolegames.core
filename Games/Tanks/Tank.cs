@@ -59,7 +59,7 @@ public class Tank : TangibleGameObject
             if (key.Value.Key == ConsoleKey.UpArrow && CoolDownCounter == 0)
             {
                 var bullet = new Bullet(Location.Move(Go.Right, 8));
-                TanksGame.Current!.GameObjects.Add(bullet);
+                TanksGame.Current.GameObjects.Add(bullet);
                 CoolDownCounter = 5;
             }
 

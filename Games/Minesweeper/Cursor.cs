@@ -47,7 +47,7 @@ public class Cursor : TangibleGameObject
         if (key.Value.Key == ConsoleKey.F && MinesweeperGame.NumberOfFlagsPlaced < MinesweeperGame.ListOfFlags.Length)
         {
             var flag = new Flag(Location);
-            MinesweeperGame.Current!.GameObjects.Add(flag);
+            MinesweeperGame.Current.GameObjects.Add(flag);
             MinesweeperGame.ListOfFlags[MinesweeperGame.NumberOfFlagsPlaced - 1] = flag;
         }
 

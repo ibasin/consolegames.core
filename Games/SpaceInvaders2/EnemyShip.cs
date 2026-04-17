@@ -37,7 +37,7 @@ public class EnemyShip : TangibleGameObject
         if (MissileCooldown == 0 && Random.Shared.Next(100) <= 4)
         {
             var missile = new Missile(Location.Move(Go.Down, 4).Move(Go.Right, 2), Go.Down);
-            SpaceInvadersGame.Current!.GameObjects.Add(missile);
+            SpaceInvadersGame.Current.GameObjects.Add(missile);
 
             MissileCooldown = 4;
         }
@@ -55,7 +55,7 @@ public class EnemyShip : TangibleGameObject
 
         if (Body.IsFullyValidAtLocation(location)) Location = location;
         
-        foreach (var gameObject in SpaceInvadersGame.Current!.GameObjects)
+        foreach (var gameObject in SpaceInvadersGame.Current.GameObjects)
         {
             if (gameObject is EnemyShip && !ReferenceEquals(this, gameObject))
             {

@@ -23,7 +23,7 @@ public class Bullet :TangibleGameObject
         else ToDelete = true;
 
         var levelDone = false;
-        foreach (var gameObject in RobotronGame.Current!.GameObjects)
+        foreach (var gameObject in RobotronGame.Current.GameObjects)
         {
             if (gameObject is Grunt)
             {
@@ -105,7 +105,7 @@ public class Bullet :TangibleGameObject
     #region Methods
     protected bool AnyDestructibleAnimateEnemiesAlive()
     {
-        foreach (var gameObject in RobotronGame.Current!.GameObjects)
+        foreach (var gameObject in RobotronGame.Current.GameObjects)
         {
             if (gameObject is AnimateEnemy)
             {

@@ -66,7 +66,7 @@ public class RightPlayer : TangibleGameObject
                 Cooldown = 20;
 
                 var bullet = new Bullet(Location.Move(Go.Left).Move(Go.Down, 3), Go.Left);
-                GunFightGame.Current!.GameObjects.Add(bullet);
+                GunFightGame.Current.GameObjects.Add(bullet);
             }
         }
     }

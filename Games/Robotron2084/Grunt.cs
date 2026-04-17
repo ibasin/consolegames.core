@@ -22,7 +22,7 @@ public class Grunt : AnimateEnemy
         {
             var location = Point.CreateRandom();
 
-            var player = RobotronGame.Current!.Player;
+            var player = RobotronGame.Current.Player;
             var dx = location.X - (player.Location.X + 1);
             var dy = location.Y - (player.Location.Y + 1);
 
@@ -36,7 +36,7 @@ public class Grunt : AnimateEnemy
     {
         if (ToDelete) return;
 
-        var player = RobotronGame.Current!.Player;
+        var player = RobotronGame.Current.Player;
 
         if (Body.IsCollidingAtLocation(Location, player.Body, player.Location))
         {

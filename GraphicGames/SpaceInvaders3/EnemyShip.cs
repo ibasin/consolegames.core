@@ -17,16 +17,16 @@ public class EnemyShip : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        //MissileCooldown--;
-        //if (MissileCooldown < 0) MissileCooldown = 0;
+        MissileCooldown--;
+        if (MissileCooldown < 0) MissileCooldown = 0;
 
-        //if (MissileCooldown == 0 && Random.Shared.Next(100) <= 4)
-        //{
-        //    var missile = new Missile(Location.Move(Go.Down, 4).Move(Go.Right, 2), Go.Down);
-        //    SpaceInvadersGame.Current!.GameObjects.Add(missile);
+        if (MissileCooldown == 0 && Random.Shared.Next(100) <= 4)
+        {
+            var missile = new Missile(Location.Move(Go.Down, 4).Move(Go.Right, 2), Go.Down);
+            SpaceInvadersGame.Current.GameObjects.Add(missile);
 
-        //    MissileCooldown = 4;
-        //}
+            MissileCooldown = 600;
+        }
 
         var random = Random.Shared.Next(150) + 1;
 
@@ -41,31 +41,30 @@ public class EnemyShip : TangibleGameObject
 
         if (Body.IsFullyValidAtLocation(location)) Location = location;
 
-        //foreach (var gameObject in SpaceInvadersGame.Current.GameObjects)
-        //{
-        //    if (gameObject is EnemyShip && !ReferenceEquals(this, gameObject))
-        //    {
-        //        var otherEnemy = (EnemyShip)gameObject;
-        //        if (otherEnemy.Body.IsCollidingAtLocation(otherEnemy.Location, Body, Location))
-        //        {
-        //            ToDelete = true;
-        //            otherEnemy.ToDelete = true;
-        //            EnemySpawner.EnemiesCount -= 2;
-        //            ScoreKeeper.DeadEnemiesCount += 2;
-        //        }
-        //    }
+        foreach (var gameObject in SpaceInvadersGame.Current.GameObjects)
+        {
+            if (gameObject is EnemyShip && !ReferenceEquals(this, gameObject))
+            {
+                var otherEnemy = (EnemyShip)gameObject;
+                if (otherEnemy.Body.IsCollidingAtLocation(otherEnemy.Location, Body, Location))
+                {
+                    ToDelete = true;
+                    otherEnemy.ToDelete = true;
+                    EnemySpawner.EnemiesCount -= 2;
+                    ScoreKeeper.DeadEnemiesCount += 2;
+                }
+            }
 
-        //    if (gameObject is PlayerShip)
-        //    {
-        //        var player = (PlayerShip)gameObject;
-        //        if (player.Body.IsCollidingAtLocation(player.Location, Body, Location))
-        //        {
-        //            ScoreKeeper.DeadEnemiesCount++;
-        //            throw new GameOverException($"You collided with an enemy! Score {ScoreKeeper.DeadEnemiesCount}");
-        //        }
-        //    }
-        //}
-
+            if (gameObject is PlayerShip)
+            {
+                var player = (PlayerShip)gameObject;
+                if (player.Body.IsCollidingAtLocation(player.Location, Body, Location))
+                {
+                    ScoreKeeper.DeadEnemiesCount++;
+                    throw new GameOverException($"You collided with an enemy! Score {ScoreKeeper.DeadEnemiesCount}");
+                }
+            }
+        }
     }
     public override void Draw()
     {

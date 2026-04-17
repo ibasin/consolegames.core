@@ -39,7 +39,7 @@ public class Snake : TangibleGameObject
 
         Body.Insert(0, newHead);
 
-        if (IsPartOfSnake(SnakeGame.Current!.Rabbit.Location))
+        if (IsPartOfSnake(SnakeGame.Current.Rabbit.Location))
         {
             DigestiveCount += 6;
             SnakeGame.Current.Rabbit = Rabbit.CreateAtRandomLocation();

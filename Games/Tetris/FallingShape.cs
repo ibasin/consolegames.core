@@ -66,7 +66,7 @@ public class FallingShape : TangibleGameObject
     #region Methods
     protected bool IsCollidingWithSomething()
     {
-        var game = TetrisGame.Current!;
+        var game = TetrisGame.Current;
         return game.LeftWall.IsCollidingAtLocation(Point.Zero, Sprite, Location) ||
                game.RightWall.IsCollidingAtLocation(Point.Zero, Sprite, Location) ||
                game.Block.IsCollidingAtLocation(game.BlockLocation, Sprite, Location) ||
@@ -75,7 +75,7 @@ public class FallingShape : TangibleGameObject
     protected void MoveDown()
     {
         var newLocation = Location.Move(Go.Down);
-        var game = TetrisGame.Current!;
+        var game = TetrisGame.Current;
         if (game.Block.IsCollidingAtLocation(game.BlockLocation, Sprite, newLocation) ||
             game.Bottom.IsCollidingAtLocation(Point.Zero, Sprite, newLocation))
         {

@@ -24,7 +24,7 @@ public class Plane : TangibleGameObject
     {
         Location = Location.Move(Go.Right);
         if (!Body.IsFullyValidAtLocation(Location)) Location = new Point(0, Location.Y + 1);
-        if (BomberGame.Current!.Buildings.Any(x => Body.IsCollidingAtLocation(Location, x.TopPoint))) throw new GameOverException("You lost! Your plane hit a building.");
+        if (BomberGame.Current.Buildings.Any(x => Body.IsCollidingAtLocation(Location, x.TopPoint))) throw new GameOverException("You lost! Your plane hit a building.");
         var key = ConsoleGame.KeyboardManager.ReadKey();
         if (key != null && key.Value.Key == ConsoleKey.Spacebar && BomberGame.Current.GameObjects.All(x => !(x is Bomb)))
         {

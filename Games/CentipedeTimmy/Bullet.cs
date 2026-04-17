@@ -18,7 +18,7 @@ public class Bullet : TangibleGameObject
         if (location.Violations.IsInViolation) ToDelete = true;
         else Location = location;
 
-        foreach (var gameObject in CentipedeGame.Current!.GameObjects)
+        foreach (var gameObject in CentipedeGame.Current.GameObjects)
         {
             if (gameObject is Mushroom && !gameObject.ToDelete)
             {

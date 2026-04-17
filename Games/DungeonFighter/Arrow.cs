@@ -20,7 +20,7 @@ public class Arrow : TangibleGameObject
         if (location.Violations.IsInViolation) ToDelete = true;
         else Location = location;
 
-        var enemies = DungeonFighterGame.Current!.Enemies;
+        var enemies = DungeonFighterGame.Current.Enemies;
         for (var i = 0; i < enemies.Count; i++)
         {
             var enemy = enemies[i];

@@ -94,7 +94,7 @@ public class Player : TangibleGameObject
                 Cooldown = 35;
 
                 var arrow = new Arrow(Location, Direction);
-                DungeonFighterGame.Current!.GameObjects.Add(arrow);
+                DungeonFighterGame.Current.GameObjects.Add(arrow);
             }
 
             if (Body.IsFullyValidAtLocation(location)) Location = location;

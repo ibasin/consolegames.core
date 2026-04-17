@@ -40,7 +40,7 @@ public class Car : TangibleGameObject
         if (MySprite.IsFullyValidAtLocation(location)) Location = location;
         else ToDelete = true;
 
-        var frog = FredFroggerGame.Current!.Frog;
+        var frog = FredFroggerGame.Current.Frog;
         if (MySprite.IsCollidingAtLocation(Location, frog.Body, frog.Location)) throw new GameOverException($"You lose. Your score was {FredFroggerGame.Current.Score.Iteration}");
     }
 

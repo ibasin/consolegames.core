@@ -30,7 +30,7 @@ internal class Hulk : AnimateEnemy
         {
             var location = Point.CreateRandom();
 
-            var player = RobotronGame.Current!.Player;
+            var player = RobotronGame.Current.Player;
             var dx = location.X - (player.Location.X + 1);
             var dy = location.Y - (player.Location.Y + 1);
 
@@ -45,7 +45,7 @@ internal class Hulk : AnimateEnemy
         if (ToDelete) return;
         //IsHulkShot = false;
 
-        var player = RobotronGame.Current!.Player;
+        var player = RobotronGame.Current.Player;
 
         if (Body.IsCollidingAtLocation(Location, player.Body, player.Location))
         {

@@ -29,7 +29,7 @@ public class Centipede : TangibleGameObject
         }
 
         //see if we hit the player
-        var player = CentipedeGame.Current!.Player;
+        var player = CentipedeGame.Current.Player;
         if (player.Body.IsCollidingAtLocation(player.Location, head)) throw new GameOverException("Centipede ate you. You lost!");
 
         Body.RemoveAt(0);
@@ -58,7 +58,7 @@ public class Centipede : TangibleGameObject
 
     protected bool DoesHitMushroom(Point head)
     {
-        foreach (var gameObject in CentipedeGame.Current!.GameObjects)
+        foreach (var gameObject in CentipedeGame.Current.GameObjects)
         {
             if (gameObject is Mushroom && !gameObject.ToDelete)
             {

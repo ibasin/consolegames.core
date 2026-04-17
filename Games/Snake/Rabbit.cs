@@ -22,7 +22,7 @@ public class Rabbit
             location = Point.CreateRandom();
         }
         //This is to make sure the new rabbit is not inside the snake or where we write score
-        while (SnakeGame.Current!.Snake.IsPartOfSnake(location) || location.Y == 0 && location.X <= 10); 
+        while (SnakeGame.Current.Snake.IsPartOfSnake(location) || location.Y == 0 && location.X <= 10); 
 
         return new Rabbit(location); 
     }

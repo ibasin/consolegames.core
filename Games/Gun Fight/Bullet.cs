@@ -19,7 +19,7 @@ public class Bullet : TangibleGameObject
         if (location.Violations.IsInViolation) ToDelete = true;
         else Location = location;
 
-        foreach (var gameObject in GunFightGame.Current!.GameObjects)
+        foreach (var gameObject in GunFightGame.Current.GameObjects)
         {
             if (gameObject is Cactus && !gameObject.ToDelete)
             {

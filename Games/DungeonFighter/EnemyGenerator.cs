@@ -6,7 +6,7 @@ public class EnemyGenerator : GameObject
 {
     public override void Update()
     {
-        if (Random.Shared.NextDouble() < 0.03 && DungeonFighterGame.Current!.Enemies.Count < 25)
+        if (Random.Shared.NextDouble() < 0.03 && DungeonFighterGame.Current.Enemies.Count < 25)
         {
             var enemySpawnLocationDefiner = Random.Shared.Next(0, 4);
             const int range = 6;

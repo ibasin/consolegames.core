@@ -28,7 +28,7 @@ public class Asteroid : TangibleGameObject
         if (MySprite.IsFullyValidAtLocation(location)) Location = location;
         else ToDelete = true;
 
-        var ship = AsteroidDodgeGame.Current!.Ship;
+        var ship = AsteroidDodgeGame.Current.Ship;
         if (MySprite.IsCollidingAtLocation(Location, ship.MySprite, ship.Location)) throw new GameOverException($"You really suck. Your score was only {AsteroidDodgeGame.Current.Score.Iteration}. Learn to play.");
     }
     #endregion
