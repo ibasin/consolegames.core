@@ -20,7 +20,7 @@ public class TetrisGame : ConsoleGame<TetrisGame>
         {
             Bottom.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point(x, bottomY), 'X', ConsoleColor.Black));
         }
-        Primitives.DrawHorizontalLine(bottomY, (Current.WindowWidth - Width) / 2 - 1, (Current.WindowWidth + Width) / 2 + 1, 'O', ConsoleColor.Gray, ConsoleColor.Gray);
+        ConsolePrimitives.DrawHorizontalLine(bottomY, (Current.WindowWidth - Width) / 2 - 1, (Current.WindowWidth + Width) / 2 + 1, 'O', ConsoleColor.Gray, ConsoleColor.Gray);
 
         //LeftWall
         LeftWall = new ConsoleSprite();
@@ -28,7 +28,7 @@ public class TetrisGame : ConsoleGame<TetrisGame>
         {
             LeftWall.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point((Current.WindowWidth - Width) / 2 - 1, y), 'X', ConsoleColor.Black));
         }
-        Primitives.DrawVerticalLine((Current.WindowWidth - Width) / 2 - 1, 0, bottomY, ' ', ConsoleColor.Gray, ConsoleColor.Gray);
+        ConsolePrimitives.DrawVerticalLine((Current.WindowWidth - Width) / 2 - 1, 0, bottomY, ' ', ConsoleColor.Gray, ConsoleColor.Gray);
 
         //Right Wall
         RightWall = new ConsoleSprite();
@@ -36,7 +36,7 @@ public class TetrisGame : ConsoleGame<TetrisGame>
         {
             RightWall.PointsWithCharAndColor.Add(new PointWithCharAndColor(new Point((Current.WindowWidth + Width) / 2 + 1, y), 'X', ConsoleColor.Black));
         }
-        Primitives.DrawVerticalLine((Current.WindowWidth + Width) / 2 + 1, 0, bottomY, ' ', ConsoleColor.Gray, ConsoleColor.Gray);
+        ConsolePrimitives.DrawVerticalLine((Current.WindowWidth + Width) / 2 + 1, 0, bottomY, ' ', ConsoleColor.Gray, ConsoleColor.Gray);
 
         GameObjects.Add(new ScoreKeeper());
         GameObjects.Add(new FallingShape());

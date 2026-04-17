@@ -1,6 +1,6 @@
 ﻿namespace LvivPK01GameEngine;
 
-public static class Primitives
+public static class ConsolePrimitives
 {
     public static void DrawVerticalLine(int x, int y1, int y2, char chr, ConsoleColor fgColor, ConsoleColor bgColor = ConsoleColor.Black)
     {
