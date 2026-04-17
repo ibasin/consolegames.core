@@ -56,7 +56,7 @@ public class Player : TangibleGameObject
         while (true)
         {
             Cooldown--;
-            var key = DungeonFighterGame.KeyboardManager.ReadKey();
+            var key = ConsoleGame.KeyboardManager.ReadKey();
 
             if (key == null) break;
 

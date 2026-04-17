@@ -36,7 +36,9 @@ public class EnemyShip : TangibleGameObject
         if (random > 5 && random <= 25) location = location.Move(Go.Down);
         if (random > 25 && random <= 50) location = location.Move(Go.Left);
         if (random > 50 && random <= 75) location = location.Move(Go.Right);
+        #pragma warning disable CS1717 // Assignment made to same variable
         if (random > 75 && random <= 250) location = location; //stay in place
+        #pragma warning restore CS1717 // Assignment made to same variable
 
         if (location.Violations.YPlusViolation) throw new GameOverException($"An enemy got through! Score {ScoreKeeper.DeadEnemiesCount}");
 

@@ -23,7 +23,7 @@ public class Frog : TangibleGameObject
         Cooldown--;
         if (Cooldown < 0) Cooldown=0; 
 
-        var key = FredFroggerGame.KeyboardManager.ReadKey();
+        var key = ConsoleGame.KeyboardManager.ReadKey();
 
         if (key != null)
         {

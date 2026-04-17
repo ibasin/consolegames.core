@@ -31,7 +31,7 @@ public class Paddle : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var key = BreakoutGame.KeyboardManager.PeekKey();
+        var key = ConsoleGame.KeyboardManager.PeekKey();
         if (!key.HasValue) return;
 
         //var oldLocation = Location;
@@ -49,13 +49,13 @@ public class Paddle : TangibleGameObject
 
         if (key.Value.Key == ConsoleKey.LeftArrow)
         {
-            BreakoutGame.KeyboardManager.ReadKey();
+            ConsoleGame.KeyboardManager.ReadKey();
             if (!BreakoutGame.Current.Ball.IsAtRest() && isColliding) BreakoutGame.Current.Ball.VX -= 0.7;
         }
 
         if (key.Value.Key == ConsoleKey.RightArrow)
         {
-            BreakoutGame.KeyboardManager.ReadKey();
+            ConsoleGame.KeyboardManager.ReadKey();
             if (!BreakoutGame.Current.Ball.IsAtRest() && isColliding) BreakoutGame.Current.Ball.VX += 0.7;
         }
 

@@ -27,7 +27,7 @@ public class Player : TangibleGameObject
     {
         while (true)
         {
-            var key = RobotronGame.KeyboardManager.ReadKey();
+            var key = ConsoleGame.KeyboardManager.ReadKey();
 
             if (key == null) break;
 

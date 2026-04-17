@@ -52,7 +52,7 @@ public class Tank : TangibleGameObject
             
         while(true)
         {
-            var key = TanksGame.KeyboardManager.ReadKey();
+            var key = ConsoleGame.KeyboardManager.ReadKey();
                 
             if (!key.HasValue) break;
 
@@ -68,7 +68,7 @@ public class Tank : TangibleGameObject
             {
                 Location = Location.Move(Go.Left);
                 // ReSharper disable once EmptyEmbeddedStatement
-                while(TanksGame.KeyboardManager.ReadKey().HasValue);
+                while(ConsoleGame.KeyboardManager.ReadKey().HasValue);
             }
         }
 

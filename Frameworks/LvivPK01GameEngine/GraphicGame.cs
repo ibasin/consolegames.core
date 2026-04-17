@@ -22,6 +22,7 @@ public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame
     {
         WindowWidth = width;
         WindowHeight = height;
+        BackgroundColor = backgroundColor;
 
         Raylib.InitWindow(width, height, name);
         Raylib.SetExitKey(KeyboardKey.Null);

@@ -21,7 +21,7 @@ public class Ball : TangibleGameObject
     #region Overrides
     public override void Update()
     {
-        var key = BreakoutGame.KeyboardManager.PeekKey();
+        var key = ConsoleGame.KeyboardManager.PeekKey();
         if (!key.HasValue) return;
             
         if (key.Value.Key == ConsoleKey.Spacebar && IsAtRest())

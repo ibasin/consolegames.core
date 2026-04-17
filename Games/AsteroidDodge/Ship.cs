@@ -34,7 +34,7 @@ public class Ship : TangibleGameObject
     #region Overrides
     public override void Erase()
     {
-        var key = AsteroidDodgeGame.KeyboardManager.PeekKey();
+        var key = ConsoleGame.KeyboardManager.PeekKey();
         if (key.HasValue)
         {
             if (key.Value.Key == ConsoleKey.UpArrow) ShipMovedThisIteration = true;
@@ -53,7 +53,7 @@ public class Ship : TangibleGameObject
 
         while (true)
         {
-            var key = AsteroidDodgeGame.KeyboardManager.ReadKey();
+            var key = ConsoleGame.KeyboardManager.ReadKey();
 
             if (!key.HasValue) break;
 

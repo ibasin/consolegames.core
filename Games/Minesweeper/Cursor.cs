@@ -36,7 +36,7 @@ public class Cursor : TangibleGameObject
 
     public override void Update()
     {
-        var key = MinesweeperGame.KeyboardManager.PeekKey();
+        var key = ConsoleGame.KeyboardManager.PeekKey();
         if (!key.HasValue) return;
 
         if (key.Value.Key == ConsoleKey.LeftArrow && Location.X != 0) Location = Location.Move(Go.Left, 2);
@@ -98,7 +98,7 @@ public class Cursor : TangibleGameObject
                 throw new GameOverException("Congratulations. You won.");
             }
         }
-        MinesweeperGame.KeyboardManager.ReadKey();
+        ConsoleGame.KeyboardManager.ReadKey();
     }
     #endregion
 
