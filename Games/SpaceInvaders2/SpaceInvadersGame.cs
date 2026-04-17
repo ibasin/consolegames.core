@@ -7,8 +7,6 @@ public class SpaceInvadersGame : ConsoleGame<SpaceInvadersGame>
     #region Constructors
     public SpaceInvadersGame() : base("Space Invaders 2")
     {
-        Current = this;
-        
         Console.OutputEncoding = System.Text.Encoding.Unicode;
 
         var playerShip = new PlayerShip(Point.Zero);
@@ -23,9 +21,5 @@ public class SpaceInvadersGame : ConsoleGame<SpaceInvadersGame>
 
         //IterationSleep = 250;
     }
-    #endregion
-
-    #region Properties
-    public static SpaceInvadersGame? Current { get; private set; }
     #endregion
 }

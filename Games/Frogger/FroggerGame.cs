@@ -21,7 +21,6 @@ public class FredFroggerGame : ConsoleGame<FredFroggerGame>
         GameObjects.Add(new Car(new Point(Console.WindowWidth / 2 - 8 / 2, Console.WindowHeight - Car.CarHeight - 1)));
         CarGenerator = new CarGenerator();
         GameObjects.Add(CarGenerator);
-        Current = this;
 
         Score = new Score();
         GameObjects.Add(Score);
@@ -33,7 +32,6 @@ public class FredFroggerGame : ConsoleGame<FredFroggerGame>
     #endregion
 
     #region Properties
-    public static FredFroggerGame? Current { get; private set; }
     public Frog Frog { get; private set; }
     public int CarCount { get; set; }
     public Score Score { get; }

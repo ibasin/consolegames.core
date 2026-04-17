@@ -6,8 +6,6 @@ public class GunFightGame : ConsoleGame<GunFightGame>
 {
     public GunFightGame() : base("Gun Fight")
     {
-        Current = this;
-
         IterationSleep = 10;
             
         //set up left player
@@ -54,7 +52,6 @@ public class GunFightGame : ConsoleGame<GunFightGame>
     #endregion
 
     #region Properties
-    public static GunFightGame? Current { get; private set; }
     public LeftPlayer LeftPlayer { get; private set; }
     public RightPlayer RightPlayer { get; private set;}
     #endregion

@@ -21,4 +21,8 @@ public abstract class GraphicGame<TGame> : Game where TGame : GraphicGame<TGame>
     public override int WindowWidth { get; }
     public override int WindowHeight { get; }
     #endregion
+
+    #region Properties
+    public static TGame Current => (TGame)CurrentInternal;
+    #endregion
 }

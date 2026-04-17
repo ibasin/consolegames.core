@@ -7,8 +7,6 @@ public class TetrisGame : ConsoleGame<TetrisGame>
     #region Constructors
     public TetrisGame() : base("Tetris")
     {
-        Current = this;
-
         IterationSleep = 100;
 
         //Block sprite
@@ -46,8 +44,6 @@ public class TetrisGame : ConsoleGame<TetrisGame>
     #endregion
 
     #region Properties
-    public static TetrisGame? Current { get; protected set; }
-
     public static int Score { get; set; }
 
     public SpriteBlock Block { get; set; }

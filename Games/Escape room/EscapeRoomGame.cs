@@ -7,7 +7,6 @@ public class EscapeRoomGame : ConsoleGame<EscapeRoomGame>
     #region Constructors
     public EscapeRoomGame() : base("Escape Room")
     {
-        Current = this;
         IterationSleep = 30;
 
         Escapest = new Escapest();
@@ -19,7 +18,6 @@ public class EscapeRoomGame : ConsoleGame<EscapeRoomGame>
 
     #region Properties
     public Escapest Escapest { get; }
-    public static EscapeRoomGame? Current { get; protected set; }
     //public Point Location { get; set; }
     #endregion
 }

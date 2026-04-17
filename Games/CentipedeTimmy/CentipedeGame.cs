@@ -7,8 +7,6 @@ public class CentipedeGame : ConsoleGame<CentipedeGame>
     #region Constructors
     public CentipedeGame() : base("Centipide Timmy")
     {
-        Current = this;
-
         IterationSleep = 25;
             
         Console.BackgroundColor = ConsoleColor.Black;
@@ -87,7 +85,6 @@ public class CentipedeGame : ConsoleGame<CentipedeGame>
     #endregion
 
     #region Properties
-    public static CentipedeGame? Current { get; private set; }
     public Player Player { get; private set; }
     public int CentipedeCount { get; set; }
     #endregion

@@ -7,8 +7,6 @@ public class RobotronGame : ConsoleGame<RobotronGame>
     #region Constructors
     public RobotronGame() : base("Robotron 2084")
     {
-        Current = this;
-
         LevelManifests.Add(new LevelManifest(3, 1, 0, 0, 30));
         LevelManifests.Add(new LevelManifest(5, 2, 0, 1, 25));
         LevelManifests.Add(new LevelManifest(7, 3, 1, 1, 20));
@@ -69,8 +67,6 @@ public class RobotronGame : ConsoleGame<RobotronGame>
     #endregion
 
     #region Properties
-    public static RobotronGame? Current { get; private set; }
-
     public Player Player { get; }
     public ScoreKeeper ScoreKeeper { get; }
 

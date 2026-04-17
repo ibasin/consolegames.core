@@ -7,8 +7,6 @@ public class FlyDemoGame : ConsoleGame<FlyDemoGame>
     #region Constructors
     public FlyDemoGame() : base("Fly Demo")
     {
-        Current = this;
-
         //Scorekeeper
         var scoreKeeper = new ScoreKeeper();
         GameObjects.Add(scoreKeeper);
@@ -34,7 +32,6 @@ public class FlyDemoGame : ConsoleGame<FlyDemoGame>
     #endregion
 
     #region Properties
-    public static FlyDemoGame? Current { get; private set; }
     public int Score { get; set; }
     #endregion
 }

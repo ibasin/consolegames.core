@@ -11,13 +11,10 @@ public class TronoahGame : ConsoleGame<TronoahGame>
         Player2 = new LightCycle(ConsoleKey.W, ConsoleKey.S, ConsoleKey.A, ConsoleKey.D, new Point(10, 12), DirectionEnum.Right, ConsoleColor.Red);
         GameObjects.Add(Player1);
         GameObjects.Add(Player2);
-        Current = this;
     }
     #endregion
 
     #region Properties
-    public static TronoahGame? Current { get; protected set; }
-
     public LightCycle Player1 { get; }
     public LightCycle Player2 { get; }
     #endregion

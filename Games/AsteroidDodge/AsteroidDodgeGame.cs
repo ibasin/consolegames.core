@@ -12,7 +12,6 @@ public class AsteroidDodgeGame : ConsoleGame<AsteroidDodgeGame>
 
         AsteroidGenerator = new AsteroidGenerator();
         GameObjects.Add(AsteroidGenerator);
-        Current = this;
 
         Score = new Score();
         GameObjects.Add(Score);
@@ -20,7 +19,6 @@ public class AsteroidDodgeGame : ConsoleGame<AsteroidDodgeGame>
     #endregion
 
     #region Properties
-    public static AsteroidDodgeGame? Current { get; private set; }
     public Ship Ship { get; }
     public AsteroidGenerator AsteroidGenerator { get; }
     public Score Score { get; }

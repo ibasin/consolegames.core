@@ -21,14 +21,10 @@ public class BreakoutGame : ConsoleGame<BreakoutGame>
                 GameObjects.Add(block);
             }
         }
-
-        Current = this;
     }
     #endregion
 
     #region Properties
-    public static BreakoutGame? Current { get; private set; }
-
     public Paddle Paddle { get;  }
     public Ball Ball { get; }
     #endregion

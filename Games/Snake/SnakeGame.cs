@@ -7,7 +7,6 @@ public class SnakeGame : ConsoleGame<SnakeGame>
     #region Constructors
     public SnakeGame() : base("Snake")
     {
-        Current = this;
         Snake = new Snake();
         Rabbit = Rabbit.CreateAtRandomLocation();
 
@@ -18,7 +17,6 @@ public class SnakeGame : ConsoleGame<SnakeGame>
     #endregion
 
     #region Properties
-    public static SnakeGame? Current { get; protected set; }
     public static int Score { get; set; }
     public Snake Snake { get; }
     public Rabbit Rabbit { get; set; }

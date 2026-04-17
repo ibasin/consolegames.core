@@ -3,24 +3,20 @@
   "WorkspaceRootPath": "C:\\Projects\\consolegames.core\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\consolesprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\consolesprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|c:\\projects\\consolegames.core\\raylibgames\\spaceinvaders3\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|solutionrelative:raylibgames\\spaceinvaders3\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\consolegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\consolegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BC2743FF-883C-E5F7-9C26-B2F05F944BC0}|Games\\Y3Demo\\Y3Demo.csproj|c:\\projects\\consolegames.core\\games\\y3demo\\stargame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC2743FF-883C-E5F7-9C26-B2F05F944BC0}|Games\\Y3Demo\\Y3Demo.csproj|solutionrelative:games\\y3demo\\stargame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\graphicgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\graphicgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|c:\\projects\\consolegames.core\\games\\-tronoah-\\tronoahgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|solutionrelative:games\\-tronoah-\\tronoahgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{78266914-12C0-4D4A-9835-0E87F38721D5}|Games\\AsteroidDodge\\AsteroidDodge.csproj|c:\\projects\\consolegames.core\\games\\asteroiddodge\\asteroidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78266914-12C0-4D4A-9835-0E87F38721D5}|Games\\AsteroidDodge\\AsteroidDodge.csproj|solutionrelative:games\\asteroiddodge\\asteroidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{37B2ECF9-AA62-40EE-A963-F975CD04EA97}|Games\\Tron4\\Tron4.csproj|c:\\projects\\consolegames.core\\games\\tron4\\tron4game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,20 +35,12 @@
       "RelativeMoniker": "D:0:0:{D80C18FA-785C-299B-DD8F-F476EEFF6995}|Games\\SpaceInvaders2\\SpaceInvaders2.csproj|solutionrelative:games\\spaceinvaders2\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FEB63BAB-6DBC-4C8E-A761-AEF4D96182AE}|Games\\SpaceInvaders\\SpaceInvaders.csproj|c:\\projects\\consolegames.core\\games\\spaceinvaders\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FEB63BAB-6DBC-4C8E-A761-AEF4D96182AE}|Games\\SpaceInvaders\\SpaceInvaders.csproj|solutionrelative:games\\spaceinvaders\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}|Games\\Snake\\Snake.csproj|c:\\projects\\consolegames.core\\games\\snake\\snakegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}|Games\\Snake\\Snake.csproj|solutionrelative:games\\snake\\snakegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5FEB06C1-42AD-468A-8540-9E12209FCEC9}|Games\\Robotron2084\\Robotron2084.csproj|c:\\projects\\consolegames.core\\games\\robotron2084\\robotrongame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5FEB06C1-42AD-468A-8540-9E12209FCEC9}|Games\\Robotron2084\\Robotron2084.csproj|solutionrelative:games\\robotron2084\\robotrongame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2BDDF97-7134-4360-A089-CD3BC07B4D10}|Games\\PingPong\\PingPong.csproj|c:\\projects\\consolegames.core\\games\\pingpong\\pingponggame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2BDDF97-7134-4360-A089-CD3BC07B4D10}|Games\\PingPong\\PingPong.csproj|solutionrelative:games\\pingpong\\pingponggame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FEB63BAB-6DBC-4C8E-A761-AEF4D96182AE}|Games\\SpaceInvaders\\SpaceInvaders.csproj|c:\\projects\\consolegames.core\\games\\spaceinvaders\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB63BAB-6DBC-4C8E-A761-AEF4D96182AE}|Games\\SpaceInvaders\\SpaceInvaders.csproj|solutionrelative:games\\spaceinvaders\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{79DF7AF3-1DC8-4EBF-8228-73B02EEA7B7F}|Games\\Minesweeper\\Minesweeper.csproj|c:\\projects\\consolegames.core\\games\\minesweeper\\minesweepergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -67,28 +55,16 @@
       "RelativeMoniker": "D:0:0:{6823BA13-8ED7-4688-BF30-49684CF1BBE4}|Games\\Frogger\\FredFrogger.csproj|solutionrelative:games\\frogger\\froggergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|c:\\projects\\consolegames.core\\games\\flappybird\\flappybirdgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|solutionrelative:games\\flappybird\\flappybirdgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|c:\\projects\\consolegames.core\\games\\escape room\\escaperoomgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|solutionrelative:games\\escape room\\escaperoomgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{60AD385D-38D9-43C0-859B-8C36EEAB2586}|Games\\DungeonFighter\\DungeonFighter.csproj|c:\\projects\\consolegames.core\\games\\dungeonfighter\\dungeonfightergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{60AD385D-38D9-43C0-859B-8C36EEAB2586}|Games\\DungeonFighter\\DungeonFighter.csproj|solutionrelative:games\\dungeonfighter\\dungeonfightergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|c:\\projects\\consolegames.core\\games\\flappybird\\flappybirdgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DA15A86-E4C4-4B0C-9890-906405DA8F46}|Games\\FlappyBird\\FlappyBird.csproj|solutionrelative:games\\flappybird\\flappybirdgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{32B6DB7A-2BCF-B6D1-0FAC-C039F7F11BD3}|Games\\DotDemo\\DotDemo.csproj|c:\\projects\\consolegames.core\\games\\dotdemo\\flydemogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{32B6DB7A-2BCF-B6D1-0FAC-C039F7F11BD3}|Games\\DotDemo\\DotDemo.csproj|solutionrelative:games\\dotdemo\\flydemogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{32B6DB7A-2BCF-B6D1-0FAC-C039F7F11BD3}|Games\\DotDemo\\DotDemo.csproj|c:\\projects\\consolegames.core\\games\\dotdemo\\dragonfly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{32B6DB7A-2BCF-B6D1-0FAC-C039F7F11BD3}|Games\\DotDemo\\DotDemo.csproj|solutionrelative:games\\dotdemo\\dragonfly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B4BA057-A5B7-4C48-B512-018AD0037DDC}|Games\\CentipedeTimmy\\CentipedeTimmy.csproj|c:\\projects\\consolegames.core\\games\\centipedetimmy\\mushroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5B4BA057-A5B7-4C48-B512-018AD0037DDC}|Games\\CentipedeTimmy\\CentipedeTimmy.csproj|solutionrelative:games\\centipedetimmy\\mushroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5B4BA057-A5B7-4C48-B512-018AD0037DDC}|Games\\CentipedeTimmy\\CentipedeTimmy.csproj|c:\\projects\\consolegames.core\\games\\centipedetimmy\\centipedegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -99,12 +75,60 @@
       "RelativeMoniker": "D:0:0:{4AC44C69-AB09-419B-95B4-1DC14A47D85A}|Games\\Breakout\\Breakout.csproj|solutionrelative:games\\breakout\\breakoutgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{782DCF1A-DF42-4165-9BD5-CA43AF79DDA8}|Games\\Bomber\\Bomber.csproj|c:\\projects\\consolegames.core\\games\\bomber\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{782DCF1A-DF42-4165-9BD5-CA43AF79DDA8}|Games\\Bomber\\Bomber.csproj|solutionrelative:games\\bomber\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|c:\\projects\\consolegames.core\\raylibgames\\spaceinvaders3\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6287C6C9-BA4C-F3BF-8062-CE4CA2C0EE19}|RayLibGames\\SpaceInvaders3\\SpaceInvaders3.csproj|solutionrelative:raylibgames\\spaceinvaders3\\spaceinvadersgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\projects\\consolegames.core\\games\\magame\\asteroidgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\asteroidgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78266914-12C0-4D4A-9835-0E87F38721D5}|Games\\AsteroidDodge\\AsteroidDodge.csproj|c:\\projects\\consolegames.core\\games\\asteroiddodge\\asteroiddodgegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78266914-12C0-4D4A-9835-0E87F38721D5}|Games\\AsteroidDodge\\AsteroidDodge.csproj|solutionrelative:games\\asteroiddodge\\asteroiddodgegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}|Games\\Snake\\Snake.csproj|c:\\projects\\consolegames.core\\games\\snake\\snakegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E77E492E-C93E-426D-BA0B-1B0F1DF848EA}|Games\\Snake\\Snake.csproj|solutionrelative:games\\snake\\snakegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2BDDF97-7134-4360-A089-CD3BC07B4D10}|Games\\PingPong\\PingPong.csproj|c:\\projects\\consolegames.core\\games\\pingpong\\pingponggame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2BDDF97-7134-4360-A089-CD3BC07B4D10}|Games\\PingPong\\PingPong.csproj|solutionrelative:games\\pingpong\\pingponggame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|c:\\projects\\consolegames.core\\games\\escape room\\escaperoomgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FF36CC-36B2-4732-BE50-383409B62389}|Games\\Escape room\\Escape room.csproj|solutionrelative:games\\escape room\\escaperoomgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{782DCF1A-DF42-4165-9BD5-CA43AF79DDA8}|Games\\Bomber\\Bomber.csproj|c:\\projects\\consolegames.core\\games\\bomber\\bombergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{782DCF1A-DF42-4165-9BD5-CA43AF79DDA8}|Games\\Bomber\\Bomber.csproj|solutionrelative:games\\bomber\\bombergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|c:\\projects\\consolegames.core\\games\\-tronoah-\\tronoahgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898E60-91DC-4A47-98E9-1C5220C1EF36}|Games\\-TRONOAH-\\-TRONOAH-.csproj|solutionrelative:games\\-tronoah-\\tronoahgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2743FF-883C-E5F7-9C26-B2F05F944BC0}|Games\\Y3Demo\\Y3Demo.csproj|c:\\projects\\consolegames.core\\games\\y3demo\\stargame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2743FF-883C-E5F7-9C26-B2F05F944BC0}|Games\\Y3Demo\\Y3Demo.csproj|solutionrelative:games\\y3demo\\stargame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B6DB7A-2BCF-B6D1-0FAC-C039F7F11BD3}|Games\\DotDemo\\DotDemo.csproj|c:\\projects\\consolegames.core\\games\\dotdemo\\dragonfly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B6DB7A-2BCF-B6D1-0FAC-C039F7F11BD3}|Games\\DotDemo\\DotDemo.csproj|solutionrelative:games\\dotdemo\\dragonfly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B4BA057-A5B7-4C48-B512-018AD0037DDC}|Games\\CentipedeTimmy\\CentipedeTimmy.csproj|c:\\projects\\consolegames.core\\games\\centipedetimmy\\mushroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B4BA057-A5B7-4C48-B512-018AD0037DDC}|Games\\CentipedeTimmy\\CentipedeTimmy.csproj|solutionrelative:games\\centipedetimmy\\mushroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782DCF1A-DF42-4165-9BD5-CA43AF79DDA8}|Games\\Bomber\\Bomber.csproj|c:\\projects\\consolegames.core\\games\\bomber\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782DCF1A-DF42-4165-9BD5-CA43AF79DDA8}|Games\\Bomber\\Bomber.csproj|solutionrelative:games\\bomber\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\projects\\consolegames.core\\games\\magame\\ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -115,32 +139,8 @@
       "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\asteroidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\projects\\consolegames.core\\games\\magame\\asteroidgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\asteroidgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|c:\\projects\\consolegames.core\\games\\magame\\asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CEA2D377-29D4-4BC8-A9E5-EEB0FBA10F5F}|Games\\MaGame\\Asteroids.csproj|solutionrelative:games\\magame\\asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78266914-12C0-4D4A-9835-0E87F38721D5}|Games\\AsteroidDodge\\AsteroidDodge.csproj|c:\\projects\\consolegames.core\\games\\asteroiddodge\\asteroidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78266914-12C0-4D4A-9835-0E87F38721D5}|Games\\AsteroidDodge\\AsteroidDodge.csproj|solutionrelative:games\\asteroiddodge\\asteroidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78266914-12C0-4D4A-9835-0E87F38721D5}|Games\\AsteroidDodge\\AsteroidDodge.csproj|c:\\projects\\consolegames.core\\games\\asteroiddodge\\asteroiddodgegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78266914-12C0-4D4A-9835-0E87F38721D5}|Games\\AsteroidDodge\\AsteroidDodge.csproj|solutionrelative:games\\asteroiddodge\\asteroiddodgegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\graphicgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\graphicgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\consolegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|solutionrelative:frameworks\\lvivpk01gameengine\\consolegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A5D7C34B-4D11-4DEB-9D74-C367A7EB9512}|Frameworks\\LvivPK01GameEngine\\LvivPK01GameEngine.csproj|c:\\projects\\consolegames.core\\frameworks\\lvivpk01gameengine\\keyboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -166,20 +166,371 @@
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SpaceInvadersGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\SpaceInvaders2\\SpaceInvadersGame.cs",
+              "RelativeDocumentMoniker": "Games\\SpaceInvaders2\\SpaceInvadersGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\SpaceInvaders2\\SpaceInvadersGame.cs",
+              "RelativeToolTip": "Games\\SpaceInvaders2\\SpaceInvadersGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:03:16.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TanksGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Tanks\\TanksGame.cs",
+              "RelativeDocumentMoniker": "Games\\Tanks\\TanksGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Tanks\\TanksGame.cs",
+              "RelativeToolTip": "Games\\Tanks\\TanksGame.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:03:24.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TetrisGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Tetris\\TetrisGame.cs",
+              "RelativeDocumentMoniker": "Games\\Tetris\\TetrisGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Tetris\\TetrisGame.cs",
+              "RelativeToolTip": "Games\\Tetris\\TetrisGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:03:33.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tron4Game.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Tron4\\Tron4Game.cs",
+              "RelativeDocumentMoniker": "Games\\Tron4\\Tron4Game.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Tron4\\Tron4Game.cs",
+              "RelativeToolTip": "Games\\Tron4\\Tron4Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:03:41.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AsteroidGenerator.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\AsteroidDodge\\AsteroidGenerator.cs",
+              "RelativeDocumentMoniker": "Games\\AsteroidDodge\\AsteroidGenerator.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\AsteroidDodge\\AsteroidGenerator.cs",
+              "RelativeToolTip": "Games\\AsteroidDodge\\AsteroidGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:58:41.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "GraphicGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\GraphicGame.cs",
+              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\GraphicGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\GraphicGame.cs",
+              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\GraphicGame.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAawBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:24:39.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\ConsoleGame.cs",
+              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\ConsoleGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\ConsoleGame.cs",
+              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\ConsoleGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:23:40.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleSprite.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\ConsoleSprite.cs",
+              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\ConsoleSprite.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\ConsoleSprite.cs",
+              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\ConsoleSprite.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAawIYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:19:19.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RobotronGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Robotron2084\\RobotronGame.cs",
+              "RelativeDocumentMoniker": "Games\\Robotron2084\\RobotronGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Robotron2084\\RobotronGame.cs",
+              "RelativeToolTip": "Games\\Robotron2084\\RobotronGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:02:46.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SpaceInvadersGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\SpaceInvaders\\SpaceInvadersGame.cs",
+              "RelativeDocumentMoniker": "Games\\SpaceInvaders\\SpaceInvadersGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\SpaceInvaders\\SpaceInvadersGame.cs",
+              "RelativeToolTip": "Games\\SpaceInvaders\\SpaceInvadersGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:03:07.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MinesweeperGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Minesweeper\\MinesweeperGame.cs",
+              "RelativeDocumentMoniker": "Games\\Minesweeper\\MinesweeperGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Minesweeper\\MinesweeperGame.cs",
+              "RelativeToolTip": "Games\\Minesweeper\\MinesweeperGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:02:26.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GunFightGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Gun Fight\\GunFightGame.cs",
+              "RelativeDocumentMoniker": "Games\\Gun Fight\\GunFightGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Gun Fight\\GunFightGame.cs",
+              "RelativeToolTip": "Games\\Gun Fight\\GunFightGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:02:17.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FroggerGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Frogger\\FroggerGame.cs",
+              "RelativeDocumentMoniker": "Games\\Frogger\\FroggerGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Frogger\\FroggerGame.cs",
+              "RelativeToolTip": "Games\\Frogger\\FroggerGame.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:02:07.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DungeonFighterGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\DungeonFighter\\DungeonFighterGame.cs",
+              "RelativeDocumentMoniker": "Games\\DungeonFighter\\DungeonFighterGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\DungeonFighter\\DungeonFighterGame.cs",
+              "RelativeToolTip": "Games\\DungeonFighter\\DungeonFighterGame.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:01:29.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FlappyBirdGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\FlappyBird\\FlappyBirdGame.cs",
+              "RelativeDocumentMoniker": "Games\\FlappyBird\\FlappyBirdGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\FlappyBird\\FlappyBirdGame.cs",
+              "RelativeToolTip": "Games\\FlappyBird\\FlappyBirdGame.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:01:57.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FlyDemoGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\DotDemo\\FlyDemoGame.cs",
+              "RelativeDocumentMoniker": "Games\\DotDemo\\FlyDemoGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\DotDemo\\FlyDemoGame.cs",
+              "RelativeToolTip": "Games\\DotDemo\\FlyDemoGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:01:16.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CentipedeGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\CentipedeTimmy\\CentipedeGame.cs",
+              "RelativeDocumentMoniker": "Games\\CentipedeTimmy\\CentipedeGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\CentipedeTimmy\\CentipedeGame.cs",
+              "RelativeToolTip": "Games\\CentipedeTimmy\\CentipedeGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:00:12.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BreakoutGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Breakout\\BreakoutGame.cs",
+              "RelativeDocumentMoniker": "Games\\Breakout\\BreakoutGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Breakout\\BreakoutGame.cs",
+              "RelativeToolTip": "Games\\Breakout\\BreakoutGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:00:02.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "SpaceInvadersGame.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\RayLibGames\\SpaceInvaders3\\SpaceInvadersGame.cs",
               "RelativeDocumentMoniker": "RayLibGames\\SpaceInvaders3\\SpaceInvadersGame.cs",
               "ToolTip": "C:\\Projects\\consolegames.core\\RayLibGames\\SpaceInvaders3\\SpaceInvadersGame.cs",
               "RelativeToolTip": "RayLibGames\\SpaceInvaders3\\SpaceInvadersGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-17T00:04:28.018Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 19,
+              "Title": "AsteroidGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\MaGame\\AsteroidGame.cs",
+              "RelativeDocumentMoniker": "Games\\MaGame\\AsteroidGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\MaGame\\AsteroidGame.cs",
+              "RelativeToolTip": "Games\\MaGame\\AsteroidGame.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:59:19.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AsteroidDodgeGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\AsteroidDodge\\AsteroidDodgeGame.cs",
+              "RelativeDocumentMoniker": "Games\\AsteroidDodge\\AsteroidDodgeGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\AsteroidDodge\\AsteroidDodgeGame.cs",
+              "RelativeToolTip": "Games\\AsteroidDodge\\AsteroidDodgeGame.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:58:30.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SnakeGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Snake\\SnakeGame.cs",
+              "RelativeDocumentMoniker": "Games\\Snake\\SnakeGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Snake\\SnakeGame.cs",
+              "RelativeToolTip": "Games\\Snake\\SnakeGame.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:02:56.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\Game.cs",
+              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\Game.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\Game.cs",
+              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\Game.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:24:29.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PingPongGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\PingPong\\PingPongGame.cs",
+              "RelativeDocumentMoniker": "Games\\PingPong\\PingPongGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\PingPong\\PingPongGame.cs",
+              "RelativeToolTip": "Games\\PingPong\\PingPongGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:02:35.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EscapeRoomGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Escape room\\EscapeRoomGame.cs",
+              "RelativeDocumentMoniker": "Games\\Escape room\\EscapeRoomGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Escape room\\EscapeRoomGame.cs",
+              "RelativeToolTip": "Games\\Escape room\\EscapeRoomGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:01:40.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BomberGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Bomber\\BomberGame.cs",
+              "RelativeDocumentMoniker": "Games\\Bomber\\BomberGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Bomber\\BomberGame.cs",
+              "RelativeToolTip": "Games\\Bomber\\BomberGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:59:42.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TronoahGame.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\-TRONOAH-\\TronoahGame.cs",
+              "RelativeDocumentMoniker": "Games\\-TRONOAH-\\TronoahGame.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\-TRONOAH-\\TronoahGame.cs",
+              "RelativeToolTip": "Games\\-TRONOAH-\\TronoahGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:03:53.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\Point.cs",
+              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\Point.cs",
+              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\Point.cs",
+              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\Point.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:26:36.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
               "Title": "StarGame.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Y3Demo\\StarGame.cs",
               "RelativeDocumentMoniker": "Games\\Y3Demo\\StarGame.cs",
@@ -192,241 +543,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "TronoahGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\-TRONOAH-\\TronoahGame.cs",
-              "RelativeDocumentMoniker": "Games\\-TRONOAH-\\TronoahGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\-TRONOAH-\\TronoahGame.cs",
-              "RelativeToolTip": "Games\\-TRONOAH-\\TronoahGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:03:53.399Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Tron4Game.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Tron4\\Tron4Game.cs",
-              "RelativeDocumentMoniker": "Games\\Tron4\\Tron4Game.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Tron4\\Tron4Game.cs",
-              "RelativeToolTip": "Games\\Tron4\\Tron4Game.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:03:41.575Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "TetrisGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Tetris\\TetrisGame.cs",
-              "RelativeDocumentMoniker": "Games\\Tetris\\TetrisGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Tetris\\TetrisGame.cs",
-              "RelativeToolTip": "Games\\Tetris\\TetrisGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:03:33.395Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "TanksGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Tanks\\TanksGame.cs",
-              "RelativeDocumentMoniker": "Games\\Tanks\\TanksGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Tanks\\TanksGame.cs",
-              "RelativeToolTip": "Games\\Tanks\\TanksGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:03:24.897Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ConsoleSprite.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\ConsoleSprite.cs",
-              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\ConsoleSprite.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\ConsoleSprite.cs",
-              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\ConsoleSprite.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:19:19.291Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Game.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\Game.cs",
-              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\Game.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\Game.cs",
-              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\Game.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:24:29.491Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "SpaceInvadersGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\SpaceInvaders2\\SpaceInvadersGame.cs",
-              "RelativeDocumentMoniker": "Games\\SpaceInvaders2\\SpaceInvadersGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\SpaceInvaders2\\SpaceInvadersGame.cs",
-              "RelativeToolTip": "Games\\SpaceInvaders2\\SpaceInvadersGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:03:16.023Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "SpaceInvadersGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\SpaceInvaders\\SpaceInvadersGame.cs",
-              "RelativeDocumentMoniker": "Games\\SpaceInvaders\\SpaceInvadersGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\SpaceInvaders\\SpaceInvadersGame.cs",
-              "RelativeToolTip": "Games\\SpaceInvaders\\SpaceInvadersGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:03:07.007Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "SnakeGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Snake\\SnakeGame.cs",
-              "RelativeDocumentMoniker": "Games\\Snake\\SnakeGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Snake\\SnakeGame.cs",
-              "RelativeToolTip": "Games\\Snake\\SnakeGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:02:56.914Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "RobotronGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Robotron2084\\RobotronGame.cs",
-              "RelativeDocumentMoniker": "Games\\Robotron2084\\RobotronGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Robotron2084\\RobotronGame.cs",
-              "RelativeToolTip": "Games\\Robotron2084\\RobotronGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:02:46.544Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "PingPongGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\PingPong\\PingPongGame.cs",
-              "RelativeDocumentMoniker": "Games\\PingPong\\PingPongGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\PingPong\\PingPongGame.cs",
-              "RelativeToolTip": "Games\\PingPong\\PingPongGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:02:35.78Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "MinesweeperGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Minesweeper\\MinesweeperGame.cs",
-              "RelativeDocumentMoniker": "Games\\Minesweeper\\MinesweeperGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Minesweeper\\MinesweeperGame.cs",
-              "RelativeToolTip": "Games\\Minesweeper\\MinesweeperGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:02:26.869Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "GunFightGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Gun Fight\\GunFightGame.cs",
-              "RelativeDocumentMoniker": "Games\\Gun Fight\\GunFightGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Gun Fight\\GunFightGame.cs",
-              "RelativeToolTip": "Games\\Gun Fight\\GunFightGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:02:17.768Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "FroggerGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Frogger\\FroggerGame.cs",
-              "RelativeDocumentMoniker": "Games\\Frogger\\FroggerGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Frogger\\FroggerGame.cs",
-              "RelativeToolTip": "Games\\Frogger\\FroggerGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:02:07.362Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "FlappyBirdGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\FlappyBird\\FlappyBirdGame.cs",
-              "RelativeDocumentMoniker": "Games\\FlappyBird\\FlappyBirdGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\FlappyBird\\FlappyBirdGame.cs",
-              "RelativeToolTip": "Games\\FlappyBird\\FlappyBirdGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:01:57.821Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "EscapeRoomGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Escape room\\EscapeRoomGame.cs",
-              "RelativeDocumentMoniker": "Games\\Escape room\\EscapeRoomGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Escape room\\EscapeRoomGame.cs",
-              "RelativeToolTip": "Games\\Escape room\\EscapeRoomGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:01:40.185Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "DungeonFighterGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\DungeonFighter\\DungeonFighterGame.cs",
-              "RelativeDocumentMoniker": "Games\\DungeonFighter\\DungeonFighterGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\DungeonFighter\\DungeonFighterGame.cs",
-              "RelativeToolTip": "Games\\DungeonFighter\\DungeonFighterGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:01:29.574Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "FlyDemoGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\DotDemo\\FlyDemoGame.cs",
-              "RelativeDocumentMoniker": "Games\\DotDemo\\FlyDemoGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\DotDemo\\FlyDemoGame.cs",
-              "RelativeToolTip": "Games\\DotDemo\\FlyDemoGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:01:16.184Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 29,
               "Title": "DragonFly.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\DotDemo\\DragonFly.cs",
               "RelativeDocumentMoniker": "Games\\DotDemo\\DragonFly.cs",
@@ -439,7 +556,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 30,
               "Title": "Mushroom.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\CentipedeTimmy\\Mushroom.cs",
               "RelativeDocumentMoniker": "Games\\CentipedeTimmy\\Mushroom.cs",
@@ -452,33 +569,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "CentipedeGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\CentipedeTimmy\\CentipedeGame.cs",
-              "RelativeDocumentMoniker": "Games\\CentipedeTimmy\\CentipedeGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\CentipedeTimmy\\CentipedeGame.cs",
-              "RelativeToolTip": "Games\\CentipedeTimmy\\CentipedeGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:00:12.132Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "BreakoutGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Breakout\\BreakoutGame.cs",
-              "RelativeDocumentMoniker": "Games\\Breakout\\BreakoutGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Breakout\\BreakoutGame.cs",
-              "RelativeToolTip": "Games\\Breakout\\BreakoutGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T00:00:02.663Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 31,
               "Title": "Plane.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Bomber\\Plane.cs",
               "RelativeDocumentMoniker": "Games\\Bomber\\Plane.cs",
@@ -491,20 +582,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "BomberGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\Bomber\\BomberGame.cs",
-              "RelativeDocumentMoniker": "Games\\Bomber\\BomberGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\Bomber\\BomberGame.cs",
-              "RelativeToolTip": "Games\\Bomber\\BomberGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:59:42.754Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 32,
               "Title": "Ship.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\MaGame\\Ship.cs",
               "RelativeDocumentMoniker": "Games\\MaGame\\Ship.cs",
@@ -517,7 +595,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 33,
               "Title": "AsteroidGenerator.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\MaGame\\AsteroidGenerator.cs",
               "RelativeDocumentMoniker": "Games\\MaGame\\AsteroidGenerator.cs",
@@ -530,20 +608,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "AsteroidGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\MaGame\\AsteroidGame.cs",
-              "RelativeDocumentMoniker": "Games\\MaGame\\AsteroidGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\MaGame\\AsteroidGame.cs",
-              "RelativeToolTip": "Games\\MaGame\\AsteroidGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:59:19.557Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 34,
               "Title": "Asteroid.cs",
               "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\MaGame\\Asteroid.cs",
               "RelativeDocumentMoniker": "Games\\MaGame\\Asteroid.cs",
@@ -552,32 +617,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-16T23:59:12.494Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "AsteroidGenerator.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\AsteroidDodge\\AsteroidGenerator.cs",
-              "RelativeDocumentMoniker": "Games\\AsteroidDodge\\AsteroidGenerator.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\AsteroidDodge\\AsteroidGenerator.cs",
-              "RelativeToolTip": "Games\\AsteroidDodge\\AsteroidGenerator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:58:41.501Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "AsteroidDodgeGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Games\\AsteroidDodge\\AsteroidDodgeGame.cs",
-              "RelativeDocumentMoniker": "Games\\AsteroidDodge\\AsteroidDodgeGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Games\\AsteroidDodge\\AsteroidDodgeGame.cs",
-              "RelativeToolTip": "Games\\AsteroidDodge\\AsteroidDodgeGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:58:30.447Z",
               "EditorCaption": ""
             },
             {
@@ -591,45 +630,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-16T23:46:45.42Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "Point.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\Point.cs",
-              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\Point.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\Point.cs",
-              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\Point.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:26:36.088Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "GraphicGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\GraphicGame.cs",
-              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\GraphicGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\GraphicGame.cs",
-              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\GraphicGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:24:39.033Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "ConsoleGame.cs",
-              "DocumentMoniker": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\ConsoleGame.cs",
-              "RelativeDocumentMoniker": "Frameworks\\LvivPK01GameEngine\\ConsoleGame.cs",
-              "ToolTip": "C:\\Projects\\consolegames.core\\Frameworks\\LvivPK01GameEngine\\ConsoleGame.cs",
-              "RelativeToolTip": "Frameworks\\LvivPK01GameEngine\\ConsoleGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T23:23:40.168Z",
               "EditorCaption": ""
             },
             {

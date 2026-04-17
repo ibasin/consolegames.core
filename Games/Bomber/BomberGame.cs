@@ -7,8 +7,6 @@ public class BomberGame : ConsoleGame<BomberGame>
     #region Constructors
     public BomberGame() : base("Bomber")
     {
-        Current = this;
-            
         //generate plane
         GameObjects.Add(new Plane());
             
@@ -23,7 +21,6 @@ public class BomberGame : ConsoleGame<BomberGame>
     #endregion
 
     #region Properties
-    public static BomberGame? Current { get; protected set; }
     public List<Building> Buildings { get; } = new();
     #endregion
 }

@@ -12,6 +12,6 @@ public abstract class ConsoleGame<TGame> : Game where TGame : ConsoleGame<TGame>
     #endregion
 
     #region Properties
-    public TGame Current => (TGame)CurrentInternal;
+    public static TGame Current => (TGame)CurrentInternal;
     #endregion
 }

@@ -7,8 +7,6 @@ public class MinesweeperGame : ConsoleGame<MinesweeperGame>
     #region Constructors
     public MinesweeperGame() : base("Minesweeper")
     {
-        Current = this;
-
         var cursor = new Cursor();
         GameObjects.Add(cursor);
 
@@ -364,7 +362,6 @@ public class MinesweeperGame : ConsoleGame<MinesweeperGame>
     #endregion
 
     #region Properties
-    public static MinesweeperGame? Current { get; private set; }
     public static int NumberOfFlagsPlaced { get; set; }
     public static Plot[,] GirdOfPlots { get; } = new Plot[20, 20];
     public static Flag?[] ListOfFlags { get; } = new Flag[70];

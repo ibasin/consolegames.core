@@ -14,13 +14,10 @@ public class AsteroidGame : ConsoleGame<AsteroidGame>
 
         Score = new Score();
         GameObjects.Add(Score);
-         
-        Current = this;
     }
     #endregion
 
     #region Properties
-    public static AsteroidGame? Current { get; private set; }
     public Ship Ship { get; }
     public Score Score { get; set; }
     #endregion

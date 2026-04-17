@@ -7,8 +7,6 @@ public class Tron4Game : ConsoleGame<Tron4Game>
     #region Constructors
     public Tron4Game() : base("Tron4")
     {
-        Current = this;
-            
         var bike1 = new Bike(ConsoleColor.Green, DirectionEnum.Left, ConsoleKey.UpArrow,ConsoleKey.LeftArrow, ConsoleKey.RightArrow, ConsoleKey.DownArrow);
         GameObjects.Add(bike1);
 
@@ -38,8 +36,4 @@ public class Tron4Game : ConsoleGame<Tron4Game>
         throw new Exception("This should never happen!");
     }
     #endregion
-
-    #region Properties
-    public static Tron4Game? Current { get; private set; }
-    #endregion 
 }
