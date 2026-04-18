@@ -1,4 +1,5 @@
-﻿using Raylib_cs;
+﻿using System.Numerics;
+using Raylib_cs;
 
 namespace LvivPK01GameEngine;
 
@@ -13,11 +14,20 @@ public class GraphicSprite
     #endregion
     
     #region Methods
+    public virtual bool Draw(Vector2 location)
+    {
+        return Draw(new Point(location));
+    }
     public virtual bool Draw(Point location)
     {
         var result = IsFullyValidAtLocation(location);
         Raylib.DrawTextureEx(Texture, location.ToVector2(), Rotation, Scale, TintColor);
         return result;
+    }
+
+    public virtual bool Erase(Vector2 location, Color bgColor)
+    {
+        return Erase(new Point(location), bgColor);
     }
     public virtual bool Erase(Point location, Color bgColor)
     {
