@@ -50,6 +50,7 @@ public struct Point : IEquatable<Point>
         Y = y;
         _violations = null;
     }
+    public Point(Vector2 vector) : this((int)Math.Round(vector.X), (int)Math.Round(vector.Y)) { }
     public Point(Point other) : this(other.X, other.Y) { }
 
     public static Point CreateRandom()

@@ -12,7 +12,6 @@ public abstract class GraphicGame : Game
     #region Properties
     public static GraphicKeyboardManager KeyboardManager { get; } = new();
     #endregion
-
 }
 
 public abstract class GraphicGame<TGame> : GraphicGame where TGame : GraphicGame<TGame>
