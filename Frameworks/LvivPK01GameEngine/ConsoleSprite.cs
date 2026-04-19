@@ -1,6 +1,8 @@
 ﻿
 //using Color = Raylib_cs.Color;
 
+using System.Numerics;
+
 namespace LvivPK01GameEngine;
 
 public class ConsoleSprite

@@ -1,4 +1,5 @@
-﻿using Raylib_cs;
+﻿using System.Numerics;
+using Raylib_cs;
 
 namespace LvivPK01GameEngine;
 
@@ -13,17 +14,31 @@ public class GraphicAnimatedSprite
     #endregion
 
     #region Methods
+    public virtual bool Draw(Vector2 location, int frameIdx)
+    {
+        return Draw(new Point(location), frameIdx);
+    }
     public virtual bool Draw(Point location, int frameIdx)
     {
         var result = IsFullyValidAtLocation(location);
         Raylib.DrawTextureEx(Frames[frameIdx], location.ToVector2(), Rotation, Scale, TintColor);
         return result;
     }
+
+    public virtual bool Erase(Vector2 location, Color bgColor)
+    {
+        return Erase(new Point(location), bgColor);
+    }
     public virtual bool Erase(Point location, Color bgColor)
     {
         var result = IsFullyValidAtLocation(location);
         Raylib.DrawRectangle(location.X, location.Y, Size.X, Size.Y, bgColor);
         return result;
+    }
+
+    public virtual bool IsFullyValidAtLocation(Vector2 location)
+    {
+        return IsFullyValidAtLocation(location.ToPoint());
     }
     public virtual bool IsFullyValidAtLocation(Point location)
     {
@@ -38,6 +53,11 @@ public class GraphicAnimatedSprite
 
         return result;
     }
+
+    public virtual bool IsCollidingAtLocation(Vector2 myLocation, Vector2 point)
+    {
+        return IsCollidingAtLocation(myLocation.ToPoint(), point.ToPoint());
+    }    
     public virtual bool IsCollidingAtLocation(Point myLocation, Point point)
     {
         // ReSharper disable once ReplaceWithSingleAssignment.True
@@ -50,6 +70,11 @@ public class GraphicAnimatedSprite
         if (myLocation.Y + Size.X >= point.Y) result = false;
 
         return result;
+    }
+
+    public virtual bool IsCollidingAtLocation(Vector2 myLocation, GraphicSprite otherSprite, Vector2 otherSpriteLocation)
+    {
+        return IsCollidingAtLocation(myLocation.ToPoint(), otherSprite, otherSpriteLocation.ToPoint());
     }
     public virtual bool IsCollidingAtLocation(Point myLocation, GraphicSprite otherSprite, Point otherSpriteLocation)
     {

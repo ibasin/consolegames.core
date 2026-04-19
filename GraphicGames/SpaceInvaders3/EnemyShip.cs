@@ -1,6 +1,5 @@
 ﻿using LvivPK01GameEngine;
 using Raylib_cs;
-using System.Numerics;
 
 namespace SpaceInvaders3;
 
@@ -35,27 +34,27 @@ public class EnemyShip : TangibleGameObject
 
         var random = Random.Shared.Next(250) + 1;
 
-        //Point location = Location;
-        //if (random > 0 && random <= 5) location = location.Move(Go.Up);
-        //if (random > 5 && random <= 25) location = location.Move(Go.Down);
-        //if (random > 25 && random <= 50) location = location.Move(Go.Left);
-        //if (random > 50 && random <= 75) location = location.Move(Go.Right);
-        //#pragma warning disable CS1717 // Assignment made to same variable
-        //if (random > 75 && random <= 250) location = location; //stay in place
-        //#pragma warning restore CS1717 // Assignment made to same variable
+        Point location = Location;
+        if (random > 0 && random <= 5) location = location.Move(Go.Up);
+        if (random > 5 && random <= 25) location = location.Move(Go.Down);
+        if (random > 25 && random <= 50) location = location.Move(Go.Left);
+        if (random > 50 && random <= 75) location = location.Move(Go.Right);
+        #pragma warning disable CS1717 // Assignment made to same variable
+        if (random > 75 && random <= 250) location = location; //stay in place
+        #pragma warning restore CS1717 // Assignment made to same variable
 
-        ActionCooldown--;
-        if (ActionCooldown <= 0)
-        {
-            var directionAngle = Random.Shared.NextSingle() * MathF.PI + 1.5f * MathF.PI;
-            Velocity = new Vector2(MathF.Sin(directionAngle), MathF.Cos(directionAngle)) * (Random.Shared.NextSingle()*1);
+        //ActionCooldown--;
+        //if (ActionCooldown <= 0)
+        //{
+        //    var directionAngle = Random.Shared.NextSingle() * MathF.PI + 1.5f * MathF.PI;
+        //    Velocity = new Vector2(MathF.Sin(directionAngle), MathF.Cos(directionAngle)) * (Random.Shared.NextSingle()*1);
 
-            ActionCooldown = Random.Shared.Next(100) + 100;
-        }
+        //    ActionCooldown = Random.Shared.Next(100) + 100;
+        //}
 
-        var locationVector = Location.ToVector2();
-        locationVector += Velocity;
-        var location = new Point(locationVector);
+        //var locationVector = Location.ToVector2();
+        //locationVector += Velocity;
+        //var location = new Point(locationVector);
 
         if (location.Move(Go.Down, Body.Size.Y).Violations.YPlusViolation)
         {
@@ -130,8 +129,8 @@ public class EnemyShip : TangibleGameObject
     public Point Location { get; set; }
     public GraphicSprite Body { get; }
 
-    public Vector2 Velocity { get; set; }
-    public int ActionCooldown { get; set; }
+    //public Vector2 Velocity { get; set; }
+    //public int ActionCooldown { get; set; }
 
     protected int MissileCooldown { get; set; }
     #endregion

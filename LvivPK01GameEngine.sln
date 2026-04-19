@@ -49,6 +49,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "-TRONOAH-", "ConsoleGames\-
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Warfare", "ConsoleGames\Warfare\Warfare.csproj", "{B3FA7F2B-C289-85A9-39FD-9E2D80A2A4AF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dog", "GraphicGames\Dog\Dog.csproj", "{F6501CB8-AA33-4E1F-98FF-274863E4C25D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -135,6 +137,10 @@ Global
 		{B3FA7F2B-C289-85A9-39FD-9E2D80A2A4AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B3FA7F2B-C289-85A9-39FD-9E2D80A2A4AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B3FA7F2B-C289-85A9-39FD-9E2D80A2A4AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6501CB8-AA33-4E1F-98FF-274863E4C25D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6501CB8-AA33-4E1F-98FF-274863E4C25D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6501CB8-AA33-4E1F-98FF-274863E4C25D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6501CB8-AA33-4E1F-98FF-274863E4C25D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -160,6 +166,7 @@ Global
 		{891318C7-13E6-0D23-6CFE-AAAB5281AA91} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
 		{D0667A68-0503-14C8-C823-B00005B23D4B} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
 		{B3FA7F2B-C289-85A9-39FD-9E2D80A2A4AF} = {FD86B364-21B6-4935-B76A-2FBA1F1E0543}
+		{F6501CB8-AA33-4E1F-98FF-274863E4C25D} = {B69C2D15-B534-4CCC-9611-6991AEA75657}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {964312FF-86DB-465D-ADD3-2A16B0DA2C99}

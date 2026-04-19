@@ -35,6 +35,11 @@ public class GraphicSprite
         Raylib.DrawRectangle(location.X, location.Y, Size.X, Size.Y, bgColor);
         return result;
     }
+
+    public virtual bool IsFullyValidAtLocation(Vector2 location)
+    {
+        return IsFullyValidAtLocation(location.ToPoint());
+    }
     public virtual bool IsFullyValidAtLocation(Point location)
     {
         // ReSharper disable once ReplaceWithSingleAssignment.True
@@ -48,6 +53,11 @@ public class GraphicSprite
 
         return result;
     }
+
+    public virtual bool IsCollidingAtLocation(Vector2 myLocation, Vector2 point)
+    {
+        return IsCollidingAtLocation(myLocation.ToPoint(), point.ToPoint());
+    }
     public virtual bool IsCollidingAtLocation(Point myLocation, Point point)
     {
         // ReSharper disable once ReplaceWithSingleAssignment.True
@@ -60,6 +70,11 @@ public class GraphicSprite
         if (myLocation.Y + Size.X >= point.Y) result = false;
 
         return result;
+    }
+
+    public virtual bool IsCollidingAtLocation(Vector2 myLocation, GraphicSprite otherSprite, Vector2 otherSpriteLocation)
+    {
+        return IsCollidingAtLocation(myLocation.ToPoint(), otherSprite, otherSpriteLocation.ToPoint());
     }
     public virtual bool IsCollidingAtLocation(Point myLocation, GraphicSprite otherSprite, Point otherSpriteLocation)
     {
